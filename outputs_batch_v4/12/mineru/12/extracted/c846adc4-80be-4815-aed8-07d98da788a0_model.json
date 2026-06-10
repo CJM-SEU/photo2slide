@@ -1,0 +1,329 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.045,
+                0.041,
+                0.289,
+                0.101
+            ],
+            "angle": 0,
+            "content": "GPU LUT Mapping"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.086,
+                0.252,
+                0.397,
+                0.306
+            ],
+            "angle": 0,
+            "content": "• Four key improvements",
+            "merge_prev": false
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.094,
+                0.328,
+                0.424,
+                0.376
+            ],
+            "angle": 0,
+            "content": "Impr. 1: Fine-grained Parallelism"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.085,
+                0.385,
+                0.524,
+                0.628
+            ],
+            "angle": 0,
+            "content": "```mermaid\ngraph TD\n    subgraph Level 1\n  A[\"level i - 1\"] --> B[\"1 thd\"]\n  B --> C[\"1 thd\"]\n  C --> D[\"1 thd\"]\n    end\n    subgraph Level 2\n  E[\"level i + 1\"] --> F[\"(C + 1)² thds\"]\n  F --> G[\"(C + 1)² ends\"]\n  G --> H[\"(C + 1)² thds\"]\n    end\n    style Level 1 fill:#f9f,stroke:#333\n    style Level 2 fill:#bbf,stroke:#333\n```",
+            "sub_type": "flowchart"
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.136,
+                0.646,
+                0.26,
+                0.684
+            ],
+            "angle": 0,
+            "content": "Previous work"
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.392,
+                0.644,
+                0.438,
+                0.68
+            ],
+            "angle": 0,
+            "content": "Ours"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.096,
+                0.741,
+                0.448,
+                0.788
+            ],
+            "angle": 0,
+            "content": "Impr. 2: New Cut Evaluation Metric"
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.097,
+                0.796,
+                0.483,
+                0.94
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.097,
+                0.796,
+                0.483,
+                0.837
+            ],
+            "angle": 0,
+            "content": "■ Data race in computation of the old metric",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.097,
+                0.846,
+                0.463,
+                0.939
+            ],
+            "angle": 0,
+            "content": "- Data-race-free and effective new metric provably equivalent to previous one",
+            "merge_prev": false
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.557,
+                0.321,
+                0.967,
+                0.368
+            ],
+            "angle": 0,
+            "content": "Impr. 3: Dedicated Memory Management"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.564,
+                0.372,
+                0.967,
+                0.62
+            ],
+            "angle": 0,
+            "content": "```mermaid\ngraph TD\n  A[\" \"] -->|alloc| B[\" \"]\n  B -->|dealloc| C[\" \"]\n  C -->|defrag| D[\" \"]\n  D -->|alloc| E[\" \"]\n    style A fill:#4CAF50,stroke:#388E3C\n    style B fill:#4CAF50,stroke:#388E3C\n    style C fill:#4CAF50,stroke:#388E3C\n    style D fill:#4CAF50,stroke:#388E3C\n    style E fill:#4CAF50,stroke:#388E3C\n```",
+            "sub_type": "flowchart"
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.624,
+                0.636,
+                0.917,
+                0.676
+            ],
+            "angle": 0,
+            "content": "GPU-based Memory Pool for Cuts"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.557,
+                0.735,
+                0.944,
+                0.783
+            ],
+            "angle": 0,
+            "content": "Impr. 4: Fully-parallel Mapping Engine"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.559,
+                0.789,
+                0.889,
+                0.883
+            ],
+            "angle": 0,
+            "content": "- All subroutines in LUT mapping are parallelized",
+            "merge_prev": false
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.045,
+                0.04,
+                0.288,
+                0.097
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.085,
+                0.25,
+                0.398,
+                0.305
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.623,
+                0.635,
+                0.916,
+                0.673
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.329,
+                0.424,
+                0.373
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.742,
+                0.448,
+                0.784
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.124,
+                0.845,
+                0.463,
+                0.881
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.124,
+                0.893,
+                0.431,
+                0.933
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.558,
+                0.788,
+                0.889,
+                0.829
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.584,
+                0.839,
+                0.689,
+                0.878
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.134,
+                0.645,
+                0.259,
+                0.682
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.39,
+                0.638,
+                0.439,
+                0.682
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.795,
+                0.484,
+                0.835
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.555,
+                0.322,
+                0.967,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.555,
+                0.734,
+                0.945,
+                0.779
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

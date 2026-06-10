@@ -1,0 +1,8 @@
+{"step": "preprocess", "event": "start", "level": "info", "discovered": 3, "valid": 3, "skipped": 0, "ts": "2026-06-11T07:16:31.990", "phase": "preprocess"}
+{"step": "file", "event": "start", "level": "info", "run_id": "12", "ts": "2026-06-11T07:16:31.990", "phase": "preprocess"}
+{"step": "file", "event": "end", "level": "info", "run_id": "12", "ok": true, "confidence": 0.95, "duration_ms": 4952.27, "ts": "2026-06-11T07:16:36.943", "phase": "preprocess"}
+{"step": "file", "event": "start", "level": "info", "run_id": "13", "ts": "2026-06-11T07:16:36.943", "phase": "preprocess"}
+{"step": "file", "event": "end", "level": "info", "run_id": "13", "ok": true, "confidence": 0.92, "duration_ms": 5296.8, "ts": "2026-06-11T07:16:42.240", "phase": "preprocess"}
+{"step": "file", "event": "start", "level": "info", "run_id": "3", "ts": "2026-06-11T07:16:42.240", "phase": "preprocess"}
+{"step": "file", "event": "end", "level": "info", "run_id": "3", "ok": true, "confidence": 0.95, "duration_ms": 5711.09, "ts": "2026-06-11T07:16:47.952", "phase": "preprocess"}
+{"step": "preprocess", "event": "end", "level": "info", "success": 3, "fail": 0, "skip": 0, "ts": "2026-06-11T07:16:47.953", "phase": "preprocess"}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "run_id": "13",
+  "input_image": "/Users/mac/Desktop/P2S/origin_photos/13.jpeg",
+  "output_image": "/Users/mac/Desktop/P2S/Raw_photos/13.jpeg",
+  "source_image_size": [
+    1024,
+    768
+  ],
+  "output_image_size": [
+    1280,
+    720
+  ],
+  "backend": null,
+  "provider": null,
+  "model": null,
+  "vlm_called": true,
+  "parse_ok": true,
+  "boundary_ok": true,
+  "corners_px": {
+    "top_left": [
+      72,
+      158
+    ],
+    "top_right": [
+      848,
+      158
+    ],
+    "bottom_right": [
+      848,
+      577
+    ],
+    "bottom_left": [
+      72,
+      577
+    ]
+  },
+  "confidence": 0.92,
+  "fallback_used": false,
+  "fallback_reason": null,
+  "crop_method": "perspective_warp",
+  "status": "success",
+  "duration_ms": 5296.8,
+  "error_type": null,
+  "error_message": null
+}

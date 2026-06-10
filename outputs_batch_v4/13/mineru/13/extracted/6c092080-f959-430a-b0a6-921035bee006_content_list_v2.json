@@ -1,0 +1,254 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Dynamic Task Scheduling – Two Modes"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                34,
+                100,
+                500,
+                162
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Mode"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                362,
+                100,
+                386
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Cooperative Mode"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                119,
+                351,
+                350,
+                401
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                360,
+                351,
+                386,
+                401
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "GPU handles simulation-friendly pairs level by level; simulation-resistant pairs are pipelined to CPU SAT solvers in parallel."
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                416,
+                695,
+                494
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td>CPU</td><td>idle</td><td>SAT L1</td><td>SAT L2</td><td>SAT L3</td><td>Idle</td></tr><tr><td>GPU</td><td>cut L1</td><td>cut L2</td><td>cut In</td><td>check</td><td>merge</td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                63,
+                517,
+                667,
+                606
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Mode II Competitive Mode"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                58,
+                702,
+                380,
+                760
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Both engines race on the same candidate pairs; result accepted from whichever finishes first — maximizes utilization when simulation stalls."
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                772,
+                669,
+                845
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg"
+                },
+                "content": "CPU SAT on all candidate pairs idle\nGPU cut L1 cut L2 cut Ln check merge",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "sub_type": "text_image",
+            "bbox": [
+                63,
+                864,
+                667,
+                949
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                73,
+                965,
+                89,
+                996
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "First-to-finish wins"
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                965,
+                226,
+                996
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg"
+                },
+                "content": "```mermaid\ngraph TD\n  A[\"Cooperative (Mode I)\"] -->|0 new EQ in this pass| B[\"Competitive (Mode II)\"]\n  B -->|New EQ found!| A\n```",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "Mode Switching Logic"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "sub_type": "flowchart",
+            "bbox": [
+                765,
+                428,
+                960,
+                876
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "System starts in Mode I."
+                    }
+                ]
+            },
+            "bbox": [
+                763,
+                903,
+                913,
+                934
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Switches adaptively based on whether the last pass discount"
+                    }
+                ]
+            },
+            "bbox": [
+                763,
+                938,
+                947,
+                996
+            ]
+        }
+    ]
+]

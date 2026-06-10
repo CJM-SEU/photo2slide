@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v4/12/mineru/12/manifest.json",
+  "layout_json": "/Users/mac/Desktop/P2S/outputs_batch_v4/12/mineru/12/extracted/layout.json",
+  "total_regions": 16,
+  "type_histogram": {
+    "text": 4,
+    "image": 4,
+    "caption": 2,
+    "unknown": 3,
+    "title": 2,
+    "list": 1
+  },
+  "editable_text_region_count": 7,
+  "non_empty_text_field_count": 12,
+  "render_candidate_count": 9,
+  "image_asset_region_count": 2,
+  "table_asset_region_count": 0,
+  "asset_region_count": 2,
+  "list_parent_count": 1,
+  "list_child_count": 2,
+  "image_container_count": 2,
+  "image_content_count": 2,
+  "caption_count": 2,
+  "missing_bbox_count": 0,
+  "invalid_bbox_count": 0,
+  "missing_asset_count": 0,
+  "unknown_block_count": 3,
+  "unknown_block_types": [
+    "image_footnote"
+  ],
+  "table_body_count": 0,
+  "table_body_kept_count": 0,
+  "table_body_dropped_count": 0,
+  "visual_structure_risk": true,
+  "regions_missing_bbox_count": 0,
+  "warning_count": 3,
+  "warning_type_counts": {
+    "unknown_block_type": 3
+  },
+  "page_count": 1,
+  "coord_space": "mineru_page",
+  "page_size": [
+    460.0,
+    259.0
+  ],
+  "source_image_size": [
+    1280,
+    720
+  ],
+  "bbox_scale_to_source": {
+    "scale_x": 2.782608695652174,
+    "scale_y": 2.77992277992278
+  }
+}

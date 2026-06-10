@@ -1,0 +1,14 @@
+```json
+{
+  "schema_version": "slide_boundary_proposal_v1",
+  "image_size": {"width": 1024, "height": 768},
+  "corners_px": {
+    "top_left": [0, 178],
+    "top_right": [1024, 178],
+    "bottom_right": [1024, 737],
+    "bottom_left": [0, 737]
+  },
+  "confidence": 0.95,
+  "reason": "The slide is a projected presentation with clear rectangular boundaries. The top edge is below the chandelier and venue ceiling elements, starting at approximately y=178. The bottom edge is above the visible audience heads at approximately y=737. The left and right edges align with the full width of the image at x=0 and x=1024. The slide includes the conference header banner, all content panels, and extends to the full page margins as visible in the projection."
+}
+```

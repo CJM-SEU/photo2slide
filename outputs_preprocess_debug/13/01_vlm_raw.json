@@ -1,0 +1,27 @@
+{
+  "schema_version": "slide_boundary_proposal_v1",
+  "image_size": {
+    "width": 896,
+    "height": 672
+  },
+  "corners_px": {
+    "top_left": [
+      72,
+      158
+    ],
+    "top_right": [
+      848,
+      158
+    ],
+    "bottom_right": [
+      848,
+      577
+    ],
+    "bottom_left": [
+      72,
+      577
+    ]
+  },
+  "confidence": 0.92,
+  "reason": "The slide is clearly visible as a bright blue rectangle projected on a screen. The boundary includes the full slide page with its blue header bar, all content areas, and margins. The corners are identified where the bright slide area meets the darker surrounding frame/background. The top edge aligns with the blue header, bottom edge is above the audience heads, and side edges are clear against the dark frame."
+}

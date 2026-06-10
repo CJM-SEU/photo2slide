@@ -1,0 +1,37 @@
+{
+  "all_files": [
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list.json",
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list_v2.json",
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_model.json",
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_origin.pdf",
+    "extracted/full.md",
+    "extracted/images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+    "extracted/images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+    "extracted/images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+    "extracted/images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+    "extracted/images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg",
+    "extracted/layout.json"
+  ],
+  "json_files": [
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list.json",
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list_v2.json",
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_model.json",
+    "extracted/layout.json"
+  ],
+  "markdown_files": [
+    "extracted/full.md"
+  ],
+  "image_files": [
+    "extracted/images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+    "extracted/images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+    "extracted/images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+    "extracted/images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+    "extracted/images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg"
+  ],
+  "html_files": [],
+  "docx_files": [],
+  "latex_files": [],
+  "unknown_files": [
+    "extracted/6c092080-f959-430a-b0a6-921035bee006_origin.pdf"
+  ]
+}

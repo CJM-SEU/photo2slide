@@ -1,0 +1,146 @@
+{
+  "ok": true,
+  "input_dir": "/Users/mac/Desktop/P2S/origin_photos",
+  "output_dir": "/Users/mac/Desktop/P2S/Raw_photos",
+  "total_discovered_files": 3,
+  "total_count": 3,
+  "success_count": 3,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "skipped_files": [],
+  "runs": [
+    {
+      "run_id": "12",
+      "ok": true,
+      "status": "success",
+      "input_image": "/Users/mac/Desktop/P2S/origin_photos/12.jpeg",
+      "output_image": "/Users/mac/Desktop/P2S/Raw_photos/12.jpeg",
+      "boundary_ok": true,
+      "confidence": 0.95,
+      "fallback_used": false,
+      "fallback_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "output_image_size": [
+        1280,
+        720
+      ],
+      "vlm_called": true,
+      "parse_ok": true,
+      "crop_method": "perspective_warp",
+      "corners_px": {
+        "top_left": [
+          23,
+          200
+        ],
+        "top_right": [
+          973,
+          200
+        ],
+        "bottom_right": [
+          973,
+          720
+        ],
+        "bottom_left": [
+          23,
+          720
+        ]
+      },
+      "debug_dir": "/Users/mac/Desktop/P2S/outputs_preprocess_debug/12",
+      "duration_ms": 4952.27
+    },
+    {
+      "run_id": "13",
+      "ok": true,
+      "status": "success",
+      "input_image": "/Users/mac/Desktop/P2S/origin_photos/13.jpeg",
+      "output_image": "/Users/mac/Desktop/P2S/Raw_photos/13.jpeg",
+      "boundary_ok": true,
+      "confidence": 0.92,
+      "fallback_used": false,
+      "fallback_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "output_image_size": [
+        1280,
+        720
+      ],
+      "vlm_called": true,
+      "parse_ok": true,
+      "crop_method": "perspective_warp",
+      "corners_px": {
+        "top_left": [
+          72,
+          158
+        ],
+        "top_right": [
+          848,
+          158
+        ],
+        "bottom_right": [
+          848,
+          577
+        ],
+        "bottom_left": [
+          72,
+          577
+        ]
+      },
+      "debug_dir": "/Users/mac/Desktop/P2S/outputs_preprocess_debug/13",
+      "duration_ms": 5296.8
+    },
+    {
+      "run_id": "3",
+      "ok": true,
+      "status": "success",
+      "input_image": "/Users/mac/Desktop/P2S/origin_photos/3.jpeg",
+      "output_image": "/Users/mac/Desktop/P2S/Raw_photos/3.jpeg",
+      "boundary_ok": true,
+      "confidence": 0.95,
+      "fallback_used": false,
+      "fallback_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "output_image_size": [
+        1280,
+        720
+      ],
+      "vlm_called": true,
+      "parse_ok": true,
+      "crop_method": "perspective_warp",
+      "corners_px": {
+        "top_left": [
+          0,
+          178
+        ],
+        "top_right": [
+          1024,
+          178
+        ],
+        "bottom_right": [
+          1024,
+          737
+        ],
+        "bottom_left": [
+          0,
+          737
+        ]
+      },
+      "debug_dir": "/Users/mac/Desktop/P2S/outputs_preprocess_debug/3",
+      "duration_ms": 5711.09
+    }
+  ],
+  "duration_ms": 15962.39
+}

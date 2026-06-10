@@ -1,0 +1,1704 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        10,
+                        30,
+                        125,
+                        41
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                10,
+                                30,
+                                125,
+                                41
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        10,
+                                        30,
+                                        125,
+                                        41
+                                    ],
+                                    "type": "text",
+                                    "content": "Background & Motivation"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        15,
+                        55,
+                        149,
+                        65
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                15,
+                                55,
+                                149,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        15,
+                                        55,
+                                        149,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "AI Hardware Verification Context"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        15,
+                        71,
+                        27,
+                        84
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                15,
+                                71,
+                                27,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        15,
+                                        71,
+                                        27,
+                                        84
+                                    ],
+                                    "type": "text",
+                                    "content": "①"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        31,
+                        67,
+                        182,
+                        90
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                67,
+                                182,
+                                90
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        67,
+                                        182,
+                                        90
+                                    ],
+                                    "type": "text",
+                                    "content": "Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        14,
+                        116,
+                        27,
+                        129
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                14,
+                                116,
+                                27,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        14,
+                                        116,
+                                        27,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "②"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        31,
+                        112,
+                        198,
+                        134
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                112,
+                                198,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        112,
+                                        198,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "PPA optimization → Wallace trees, custom FPx format"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        13,
+                        162,
+                        24,
+                        174
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                13,
+                                162,
+                                24,
+                                174
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        13,
+                                        162,
+                                        24,
+                                        174
+                                    ],
+                                    "type": "text",
+                                    "content": "③"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        29,
+                        157,
+                        176,
+                        181
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                157,
+                                176,
+                                181
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        157,
+                                        176,
+                                        181
+                                    ],
+                                    "type": "text",
+                                    "content": "JasperGold C2RTL: exhaustive formal equivalence: RTL  "
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        157,
+                                        176,
+                                        181
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\leftrightarrow"
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        157,
+                                        176,
+                                        181
+                                    ],
+                                    "type": "text",
+                                    "content": "  C model"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        12,
+                        207,
+                        24,
+                        220
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                207,
+                                24,
+                                220
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        207,
+                                        24,
+                                        220
+                                    ],
+                                    "type": "text",
+                                    "content": "4"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        28,
+                        203,
+                        211,
+                        226
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                28,
+                                203,
+                                211,
+                                226
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        28,
+                                        203,
+                                        211,
+                                        226
+                                    ],
+                                    "type": "text",
+                                    "content": "Structural heterogeneity → state explosion → inconclusive"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        238,
+                        54,
+                        399,
+                        64
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                54,
+                                399,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        54,
+                                        399,
+                                        64
+                                    ],
+                                    "type": "text",
+                                    "content": "Project Scope — Two MPE Generations"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        238,
+                        66,
+                        433,
+                        90
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                66,
+                                433,
+                                90
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        66,
+                                        433,
+                                        90
+                                    ],
+                                    "type": "text",
+                                    "content": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        238,
+                        94,
+                        424,
+                        108
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                94,
+                                424,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        94,
+                                        424,
+                                        108
+                                    ],
+                                    "type": "text",
+                                    "content": "Project 2: All features at doubled lane count"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        238,
+                        116,
+                        419,
+                        139
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                116,
+                                419,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        116,
+                                        419,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "Total: 17 features; all challenging ones inconclusive before optimization"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        241,
+                        154,
+                        253,
+                        167
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                241,
+                                154,
+                                253,
+                                167
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        154,
+                                        253,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                154,
+                                                253,
+                                                167
+                                            ],
+                                            "type": "image",
+                                            "image_path": "e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 19
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "bbox": [
+                        257,
+                        155,
+                        409,
+                        167
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                257,
+                                155,
+                                409,
+                                167
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        257,
+                                        155,
+                                        409,
+                                        167
+                                    ],
+                                    "type": "text",
+                                    "content": "Core Challenge: The Verification Gap"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 20,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        240,
+                        181,
+                        369,
+                        191
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                240,
+                                181,
+                                369,
+                                191
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        181,
+                                        369,
+                                        191
+                                    ],
+                                    "type": "text",
+                                    "content": "RTL: Wallace trees · custom FPx"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        240,
+                        193,
+                        391,
+                        205
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                240,
+                                193,
+                                391,
+                                205
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        193,
+                                        391,
+                                        205
+                                    ],
+                                    "type": "text",
+                                    "content": "C model: clean IEEE 754 step-by-step"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 22,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        241,
+                        219,
+                        396,
+                        256
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 23,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                241,
+                                219,
+                                396,
+                                231
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        219,
+                                        396,
+                                        231
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                219,
+                                                396,
+                                                231
+                                            ],
+                                            "type": "text",
+                                            "content": "→ No automatic equivalence mapping"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 24,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                241,
+                                232,
+                                339,
+                                243
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        232,
+                                        339,
+                                        243
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                232,
+                                                339,
+                                                243
+                                            ],
+                                            "type": "text",
+                                            "content": "→ State space explosion"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 25,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                241,
+                                245,
+                                320,
+                                256
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        245,
+                                        320,
+                                        256
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                245,
+                                                320,
+                                                256
+                                            ],
+                                            "type": "text",
+                                            "content": "→Timeout (>120h)"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 26,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        6,
+                        0,
+                        55,
+                        19
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                0,
+                                55,
+                                19
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        0,
+                                        55,
+                                        19
+                                    ],
+                                    "type": "text",
+                                    "content": "DVCON\nCONFERENCE AND EXHIBITION\nCHINA"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        63,
+                        0,
+                        110,
+                        13
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                0,
+                                110,
+                                13
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        0,
+                                        110,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "accellera"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        66,
+                        15,
+                        107,
+                        20
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                66,
+                                15,
+                                107,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        66,
+                                        15,
+                                        107,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "SYSTEMS INITIATIVE"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        116,
+                        0,
+                        144,
+                        19
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                116,
+                                0,
+                                144,
+                                19
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        116,
+                                        0,
+                                        144,
+                                        19
+                                    ],
+                                    "type": "text",
+                                    "content": "DVRON\nCHINA"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        284,
+                        6,
+                        455,
+                        17
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                284,
+                                6,
+                                455,
+                                17
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        284,
+                                        6,
+                                        455,
+                                        17
+                                    ],
+                                    "type": "text",
+                                    "content": "CONFERENCE AND EXHIBITION"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "page_size": [
+                460,
+                259
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        10,
+                        30,
+                        125,
+                        41
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                10,
+                                30,
+                                125,
+                                41
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        10,
+                                        30,
+                                        125,
+                                        41
+                                    ],
+                                    "type": "text",
+                                    "content": "Background & Motivation"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        15,
+                        55,
+                        149,
+                        65
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                15,
+                                55,
+                                149,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        15,
+                                        55,
+                                        149,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "AI Hardware Verification Context"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        15,
+                        71,
+                        27,
+                        84
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                15,
+                                71,
+                                27,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        15,
+                                        71,
+                                        27,
+                                        84
+                                    ],
+                                    "type": "text",
+                                    "content": "①"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        31,
+                        67,
+                        182,
+                        90
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                67,
+                                182,
+                                90
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        67,
+                                        182,
+                                        90
+                                    ],
+                                    "type": "text",
+                                    "content": "Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        14,
+                        116,
+                        27,
+                        129
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                14,
+                                116,
+                                27,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        14,
+                                        116,
+                                        27,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "②"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        31,
+                        112,
+                        198,
+                        134
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                112,
+                                198,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        112,
+                                        198,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "PPA optimization → Wallace trees, custom FPx format"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        13,
+                        162,
+                        24,
+                        174
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                13,
+                                162,
+                                24,
+                                174
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        13,
+                                        162,
+                                        24,
+                                        174
+                                    ],
+                                    "type": "text",
+                                    "content": "③"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        29,
+                        157,
+                        176,
+                        181
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                157,
+                                176,
+                                181
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        157,
+                                        176,
+                                        181
+                                    ],
+                                    "type": "text",
+                                    "content": "JasperGold C2RTL: exhaustive formal equivalence: RTL  "
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        157,
+                                        176,
+                                        181
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\leftrightarrow"
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        157,
+                                        176,
+                                        181
+                                    ],
+                                    "type": "text",
+                                    "content": "  C model"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        12,
+                        207,
+                        24,
+                        220
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                207,
+                                24,
+                                220
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        207,
+                                        24,
+                                        220
+                                    ],
+                                    "type": "text",
+                                    "content": "4"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        28,
+                        203,
+                        211,
+                        226
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                28,
+                                203,
+                                211,
+                                226
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        28,
+                                        203,
+                                        211,
+                                        226
+                                    ],
+                                    "type": "text",
+                                    "content": "Structural heterogeneity → state explosion → inconclusive"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        238,
+                        54,
+                        399,
+                        64
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                54,
+                                399,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        54,
+                                        399,
+                                        64
+                                    ],
+                                    "type": "text",
+                                    "content": "Project Scope — Two MPE Generations"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        238,
+                        66,
+                        433,
+                        90
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                66,
+                                433,
+                                90
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        66,
+                                        433,
+                                        90
+                                    ],
+                                    "type": "text",
+                                    "content": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        238,
+                        94,
+                        424,
+                        108
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                94,
+                                424,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        94,
+                                        424,
+                                        108
+                                    ],
+                                    "type": "text",
+                                    "content": "Project 2: All features at doubled lane count"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        238,
+                        116,
+                        419,
+                        139
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                238,
+                                116,
+                                419,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        238,
+                                        116,
+                                        419,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "Total: 17 features; all challenging ones inconclusive before optimization"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        241,
+                        154,
+                        253,
+                        167
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                241,
+                                154,
+                                253,
+                                167
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        154,
+                                        253,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                154,
+                                                253,
+                                                167
+                                            ],
+                                            "type": "image",
+                                            "image_path": "e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 19
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "bbox": [
+                        257,
+                        155,
+                        409,
+                        167
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                257,
+                                155,
+                                409,
+                                167
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        257,
+                                        155,
+                                        409,
+                                        167
+                                    ],
+                                    "type": "text",
+                                    "content": "Core Challenge: The Verification Gap"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 20,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        240,
+                        181,
+                        369,
+                        191
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                240,
+                                181,
+                                369,
+                                191
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        181,
+                                        369,
+                                        191
+                                    ],
+                                    "type": "text",
+                                    "content": "RTL: Wallace trees · custom FPx"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        240,
+                        193,
+                        391,
+                        205
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                240,
+                                193,
+                                391,
+                                205
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        193,
+                                        391,
+                                        205
+                                    ],
+                                    "type": "text",
+                                    "content": "C model: clean IEEE 754 step-by-step"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 22,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        241,
+                        219,
+                        396,
+                        256
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 23,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                241,
+                                219,
+                                396,
+                                231
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        219,
+                                        396,
+                                        231
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                219,
+                                                396,
+                                                231
+                                            ],
+                                            "type": "text",
+                                            "content": "→ No automatic equivalence mapping"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 24,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                241,
+                                232,
+                                339,
+                                243
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        232,
+                                        339,
+                                        243
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                232,
+                                                339,
+                                                243
+                                            ],
+                                            "type": "text",
+                                            "content": "→ State space explosion"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 25,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                241,
+                                245,
+                                320,
+                                256
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        245,
+                                        320,
+                                        256
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                245,
+                                                320,
+                                                256
+                                            ],
+                                            "type": "text",
+                                            "content": "→Timeout (>120h)"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 26,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_ocr_enable": true,
+    "_vlm_ocr_enable": true,
+    "_version_name": "3.2.1"
+}

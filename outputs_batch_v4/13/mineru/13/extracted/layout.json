@@ -1,0 +1,1158 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        16,
+                        26,
+                        230,
+                        42
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                16,
+                                26,
+                                230,
+                                42
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        16,
+                                        26,
+                                        230,
+                                        42
+                                    ],
+                                    "type": "text",
+                                    "content": "Dynamic Task Scheduling – Two Modes"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        29,
+                        94,
+                        46,
+                        100
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                94,
+                                46,
+                                100
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        94,
+                                        46,
+                                        100
+                                    ],
+                                    "type": "text",
+                                    "content": "Mode"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        55,
+                        91,
+                        161,
+                        104
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                91,
+                                161,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        91,
+                                        161,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "Cooperative Mode"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        166,
+                        91,
+                        178,
+                        104
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                166,
+                                91,
+                                178,
+                                104
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        166,
+                                        91,
+                                        178,
+                                        104
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                166,
+                                                91,
+                                                178,
+                                                104
+                                            ],
+                                            "type": "image",
+                                            "image_path": "a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        28,
+                        108,
+                        320,
+                        128
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                28,
+                                108,
+                                320,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        28,
+                                        108,
+                                        320,
+                                        128
+                                    ],
+                                    "type": "text",
+                                    "content": "GPU handles simulation-friendly pairs level by level; simulation-resistant pairs are pipelined to CPU SAT solvers in parallel."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        29,
+                        134,
+                        307,
+                        157
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                29,
+                                134,
+                                307,
+                                157
+                            ],
+                            "type": "table_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        134,
+                                        307,
+                                        157
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                29,
+                                                134,
+                                                307,
+                                                157
+                                            ],
+                                            "type": "table",
+                                            "html": "<table><tr><td>CPU</td><td>idle</td><td>SAT L1</td><td>SAT L2</td><td>SAT L3</td><td>Idle</td></tr><tr><td>GPU</td><td>cut L1</td><td>cut L2</td><td>cut In</td><td>check</td><td>merge</td></tr></table>",
+                                            "image_path": "ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "bbox": [
+                        27,
+                        182,
+                        175,
+                        197
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                27,
+                                182,
+                                175,
+                                197
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        27,
+                                        182,
+                                        175,
+                                        197
+                                    ],
+                                    "type": "text",
+                                    "content": "Mode II Competitive Mode"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        29,
+                        200,
+                        308,
+                        219
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                200,
+                                308,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        200,
+                                        308,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "Both engines race on the same candidate pairs; result accepted from whichever finishes first — maximizes utilization when simulation stalls."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        29,
+                        224,
+                        307,
+                        246
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                29,
+                                224,
+                                307,
+                                246
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        224,
+                                        307,
+                                        246
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                29,
+                                                224,
+                                                307,
+                                                246
+                                            ],
+                                            "type": "image",
+                                            "content": "CPU SAT on all candidate pairs idle\nGPU cut L1 cut L2 cut Ln check merge",
+                                            "image_path": "ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 8,
+                    "sub_type": "text_image"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        250,
+                        41,
+                        258
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                34,
+                                250,
+                                41,
+                                258
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        250,
+                                        41,
+                                        258
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                34,
+                                                250,
+                                                41,
+                                                258
+                                            ],
+                                            "type": "image",
+                                            "image_path": "ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "bbox": [
+                        44,
+                        250,
+                        104,
+                        258
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                250,
+                                104,
+                                258
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        250,
+                                        104,
+                                        258
+                                    ],
+                                    "type": "text",
+                                    "content": "First-to-finish wins"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        352,
+                        111,
+                        442,
+                        227
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                352,
+                                94,
+                                442,
+                                106
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        352,
+                                        94,
+                                        442,
+                                        106
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                352,
+                                                94,
+                                                442,
+                                                106
+                                            ],
+                                            "type": "text",
+                                            "content": "Mode Switching Logic"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 11
+                        },
+                        {
+                            "bbox": [
+                                352,
+                                111,
+                                442,
+                                227
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        352,
+                                        111,
+                                        442,
+                                        227
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                352,
+                                                111,
+                                                442,
+                                                227
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph TD\n  A[\"Cooperative (Mode I)\"] -->|0 new EQ in this pass| B[\"Competitive (Mode II)\"]\n  B -->|New EQ found!| A\n```",
+                                            "image_path": "faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        351,
+                        234,
+                        420,
+                        242
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                351,
+                                234,
+                                420,
+                                242
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        351,
+                                        234,
+                                        420,
+                                        242
+                                    ],
+                                    "type": "text",
+                                    "content": "System starts in Mode I."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        351,
+                        243,
+                        436,
+                        258
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                351,
+                                243,
+                                436,
+                                258
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        351,
+                                        243,
+                                        436,
+                                        258
+                                    ],
+                                    "type": "text",
+                                    "content": "Switches adaptively based on whether the last pass discount"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                460,
+                259
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        16,
+                        26,
+                        230,
+                        42
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                16,
+                                26,
+                                230,
+                                42
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        16,
+                                        26,
+                                        230,
+                                        42
+                                    ],
+                                    "type": "text",
+                                    "content": "Dynamic Task Scheduling – Two Modes"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        29,
+                        94,
+                        46,
+                        100
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                94,
+                                46,
+                                100
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        94,
+                                        46,
+                                        100
+                                    ],
+                                    "type": "text",
+                                    "content": "Mode"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        55,
+                        91,
+                        161,
+                        104
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                91,
+                                161,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        91,
+                                        161,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "Cooperative Mode"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        166,
+                        91,
+                        178,
+                        104
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                166,
+                                91,
+                                178,
+                                104
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        166,
+                                        91,
+                                        178,
+                                        104
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                166,
+                                                91,
+                                                178,
+                                                104
+                                            ],
+                                            "type": "image",
+                                            "image_path": "a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        28,
+                        108,
+                        320,
+                        128
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                28,
+                                108,
+                                320,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        28,
+                                        108,
+                                        320,
+                                        128
+                                    ],
+                                    "type": "text",
+                                    "content": "GPU handles simulation-friendly pairs level by level; simulation-resistant pairs are pipelined to CPU SAT solvers in parallel."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        29,
+                        134,
+                        307,
+                        157
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                29,
+                                134,
+                                307,
+                                157
+                            ],
+                            "type": "table_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        134,
+                                        307,
+                                        157
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                29,
+                                                134,
+                                                307,
+                                                157
+                                            ],
+                                            "type": "table",
+                                            "html": "<table><tr><td>CPU</td><td>idle</td><td>SAT L1</td><td>SAT L2</td><td>SAT L3</td><td>Idle</td></tr><tr><td>GPU</td><td>cut L1</td><td>cut L2</td><td>cut In</td><td>check</td><td>merge</td></tr></table>",
+                                            "image_path": "ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "bbox": [
+                        27,
+                        182,
+                        175,
+                        197
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                27,
+                                182,
+                                175,
+                                197
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        27,
+                                        182,
+                                        175,
+                                        197
+                                    ],
+                                    "type": "text",
+                                    "content": "Mode II Competitive Mode"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        29,
+                        200,
+                        308,
+                        219
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                200,
+                                308,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        200,
+                                        308,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "Both engines race on the same candidate pairs; result accepted from whichever finishes first — maximizes utilization when simulation stalls."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        29,
+                        224,
+                        307,
+                        246
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                29,
+                                224,
+                                307,
+                                246
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        224,
+                                        307,
+                                        246
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                29,
+                                                224,
+                                                307,
+                                                246
+                                            ],
+                                            "type": "image",
+                                            "content": "CPU SAT on all candidate pairs idle\nGPU cut L1 cut L2 cut Ln check merge",
+                                            "image_path": "ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 8,
+                    "sub_type": "text_image"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        250,
+                        41,
+                        258
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                34,
+                                250,
+                                41,
+                                258
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        250,
+                                        41,
+                                        258
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                34,
+                                                250,
+                                                41,
+                                                258
+                                            ],
+                                            "type": "image",
+                                            "image_path": "ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "bbox": [
+                        44,
+                        250,
+                        104,
+                        258
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                250,
+                                104,
+                                258
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        250,
+                                        104,
+                                        258
+                                    ],
+                                    "type": "text",
+                                    "content": "First-to-finish wins"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        352,
+                        111,
+                        442,
+                        227
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                352,
+                                94,
+                                442,
+                                106
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        352,
+                                        94,
+                                        442,
+                                        106
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                352,
+                                                94,
+                                                442,
+                                                106
+                                            ],
+                                            "type": "text",
+                                            "content": "Mode Switching Logic"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 11
+                        },
+                        {
+                            "bbox": [
+                                352,
+                                111,
+                                442,
+                                227
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        352,
+                                        111,
+                                        442,
+                                        227
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                352,
+                                                111,
+                                                442,
+                                                227
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph TD\n  A[\"Cooperative (Mode I)\"] -->|0 new EQ in this pass| B[\"Competitive (Mode II)\"]\n  B -->|New EQ found!| A\n```",
+                                            "image_path": "faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        351,
+                        234,
+                        420,
+                        242
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                351,
+                                234,
+                                420,
+                                242
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        351,
+                                        234,
+                                        420,
+                                        242
+                                    ],
+                                    "type": "text",
+                                    "content": "System starts in Mode I."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        351,
+                        243,
+                        436,
+                        258
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                351,
+                                243,
+                                436,
+                                258
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        351,
+                                        243,
+                                        436,
+                                        258
+                                    ],
+                                    "type": "text",
+                                    "content": "Switches adaptively based on whether the last pass discount"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_ocr_enable": true,
+    "_vlm_ocr_enable": true,
+    "_version_name": "3.2.1"
+}

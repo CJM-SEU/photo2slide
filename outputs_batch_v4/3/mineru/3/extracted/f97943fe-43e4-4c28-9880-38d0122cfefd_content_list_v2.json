@@ -1,0 +1,448 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Background & Motivation"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                21,
+                115,
+                271,
+                158
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "AI Hardware Verification Context"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                32,
+                212,
+                323,
+                250
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "①"
+                    }
+                ]
+            },
+            "bbox": [
+                32,
+                274,
+                58,
+                324
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8"
+                    }
+                ]
+            },
+            "bbox": [
+                67,
+                258,
+                395,
+                347
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "②"
+                    }
+                ]
+            },
+            "bbox": [
+                30,
+                447,
+                58,
+                498
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "PPA optimization → Wallace trees, custom FPx format"
+                    }
+                ]
+            },
+            "bbox": [
+                67,
+                432,
+                430,
+                517
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "③"
+                    }
+                ]
+            },
+            "bbox": [
+                28,
+                625,
+                52,
+                671
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "JasperGold C2RTL: exhaustive formal equivalence: RTL   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\leftrightarrow"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  C model"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                606,
+                382,
+                698
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                26,
+                799,
+                52,
+                849
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Structural heterogeneity → state explosion → inconclusive"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                783,
+                458,
+                872
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Project Scope — Two MPE Generations"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                517,
+                208,
+                867,
+                247
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)"
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                254,
+                941,
+                347
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Project 2: All features at doubled lane count"
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                362,
+                921,
+                416
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Total: 17 features; all challenging ones inconclusive before optimization"
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                447,
+                910,
+                536
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                523,
+                594,
+                550,
+                644
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Core Challenge: The Verification Gap"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                558,
+                598,
+                889,
+                644
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "RTL: Wallace trees · custom FPx"
+                    }
+                ]
+            },
+            "bbox": [
+                521,
+                698,
+                802,
+                737
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "C model: clean IEEE 754 step-by-step"
+                    }
+                ]
+            },
+            "bbox": [
+                521,
+                745,
+                850,
+                791
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "→ No automatic equivalence mapping"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "→ State space explosion"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "→Timeout (>120h)"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                523,
+                845,
+                860,
+                988
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "DVCON\nCONFERENCE AND EXHIBITION\nCHINA"
+                    }
+                ]
+            },
+            "bbox": [
+                13,
+                0,
+                119,
+                73
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "accellera"
+                    }
+                ]
+            },
+            "bbox": [
+                136,
+                0,
+                239,
+                50
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "SYSTEMS INITIATIVE"
+                    }
+                ]
+            },
+            "bbox": [
+                143,
+                57,
+                232,
+                77
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "DVRON\nCHINA"
+                    }
+                ]
+            },
+            "bbox": [
+                252,
+                0,
+                313,
+                73
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "CONFERENCE AND EXHIBITION"
+                    }
+                ]
+            },
+            "bbox": [
+                617,
+                23,
+                989,
+                65
+            ]
+        }
+    ]
+]

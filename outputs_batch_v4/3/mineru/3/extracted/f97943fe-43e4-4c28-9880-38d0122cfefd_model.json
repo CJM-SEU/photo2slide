@@ -1,0 +1,691 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.014,
+                0.0,
+                0.12,
+                0.077
+            ],
+            "angle": 0,
+            "content": "DVCON\nCONFERENCE AND EXHIBITION\nCHINA"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.139,
+                0.0,
+                0.24,
+                0.053
+            ],
+            "angle": 0,
+            "content": "accellera"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.145,
+                0.058,
+                0.233,
+                0.078
+            ],
+            "angle": 0,
+            "content": "SYSTEMS INITIATIVE"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.254,
+                0.0,
+                0.315,
+                0.075
+            ],
+            "angle": 0,
+            "content": "DVRON\nCHINA"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.619,
+                0.025,
+                0.99,
+                0.068
+            ],
+            "angle": 0,
+            "content": "CONFERENCE AND EXHIBITION"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.023,
+                0.118,
+                0.273,
+                0.16
+            ],
+            "angle": 0,
+            "content": "Background & Motivation"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.034,
+                0.214,
+                0.325,
+                0.251
+            ],
+            "angle": 0,
+            "content": "AI Hardware Verification Context"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.034,
+                0.277,
+                0.06,
+                0.325
+            ],
+            "angle": 0,
+            "content": "①",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.068,
+                0.262,
+                0.397,
+                0.35
+            ],
+            "angle": 0,
+            "content": "Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.032,
+                0.451,
+                0.059,
+                0.5
+            ],
+            "angle": 0,
+            "content": "②",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.068,
+                0.435,
+                0.432,
+                0.521
+            ],
+            "angle": 0,
+            "content": "PPA optimization → Wallace trees, custom FPx format",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.03,
+                0.626,
+                0.053,
+                0.675
+            ],
+            "angle": 0,
+            "content": "③",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.064,
+                0.61,
+                0.384,
+                0.699
+            ],
+            "angle": 0,
+            "content": "JasperGold C2RTL: exhaustive formal equivalence: RTL  \\( \\leftrightarrow \\)  C model",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.028,
+                0.803,
+                0.054,
+                0.852
+            ],
+            "angle": 0,
+            "content": "4",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.061,
+                0.787,
+                0.46,
+                0.873
+            ],
+            "angle": 0,
+            "content": "Structural heterogeneity → state explosion → inconclusive",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.518,
+                0.209,
+                0.868,
+                0.249
+            ],
+            "angle": 0,
+            "content": "Project Scope — Two MPE Generations"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.518,
+                0.258,
+                0.942,
+                0.349
+            ],
+            "angle": 0,
+            "content": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.518,
+                0.363,
+                0.923,
+                0.417
+            ],
+            "angle": 0,
+            "content": "Project 2: All features at doubled lane count",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.518,
+                0.451,
+                0.911,
+                0.537
+            ],
+            "angle": 0,
+            "content": "Total: 17 features; all challenging ones inconclusive before optimization",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.525,
+                0.595,
+                0.552,
+                0.645
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.56,
+                0.602,
+                0.891,
+                0.645
+            ],
+            "angle": 0,
+            "content": "Core Challenge: The Verification Gap"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.523,
+                0.699,
+                0.804,
+                0.739
+            ],
+            "angle": 0,
+            "content": "RTL: Wallace trees · custom FPx",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.523,
+                0.749,
+                0.85,
+                0.793
+            ],
+            "angle": 0,
+            "content": "C model: clean IEEE 754 step-by-step",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.524,
+                0.848,
+                0.863,
+                0.99
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.524,
+                0.848,
+                0.863,
+                0.894
+            ],
+            "angle": 0,
+            "content": "→ No automatic equivalence mapping",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.524,
+                0.898,
+                0.739,
+                0.939
+            ],
+            "angle": 0,
+            "content": "→ State space explosion",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.524,
+                0.947,
+                0.697,
+                0.989
+            ],
+            "angle": 0,
+            "content": "→Timeout (>120h)",
+            "merge_prev": false
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.014,
+                0.001,
+                0.119,
+                0.031
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.016,
+                0.033,
+                0.034,
+                0.043
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0.046,
+                0.115,
+                0.074
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.138,
+                0,
+                0.237,
+                0.042
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.143,
+                0.054,
+                0.234,
+                0.076
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.255,
+                0,
+                0.315,
+                0.072
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.032,
+                0.272,
+                0.06,
+                0.326
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.029,
+                0.445,
+                0.061,
+                0.502
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.029,
+                0.623,
+                0.053,
+                0.674
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.025,
+                0.796,
+                0.056,
+                0.854
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.619,
+                0.025,
+                0.989,
+                0.067
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.067,
+                0.259,
+                0.398,
+                0.301
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.066,
+                0.304,
+                0.396,
+                0.347
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.434,
+                0.432,
+                0.477
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.067,
+                0.48,
+                0.164,
+                0.521
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.516,
+                0.207,
+                0.869,
+                0.247
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.558,
+                0.599,
+                0.891,
+                0.645
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.746,
+                0.85,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.842,
+                0.863,
+                0.895
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.118,
+                0.273,
+                0.16
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.034,
+                0.214,
+                0.324,
+                0.247
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.062,
+                0.607,
+                0.383,
+                0.648
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.062,
+                0.656,
+                0.322,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.698,
+                0.804,
+                0.735
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.06,
+                0.784,
+                0.459,
+                0.829
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.062,
+                0.834,
+                0.173,
+                0.871
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.515,
+                0.355,
+                0.925,
+                0.422
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.514,
+                0.441,
+                0.616,
+                0.527
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.62,
+                0.449,
+                0.909,
+                0.491
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.619,
+                0.488,
+                0.912,
+                0.538
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.621,
+                0.301,
+                0.809,
+                0.347
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.251,
+                0.943,
+                0.307
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.523,
+                0.897,
+                0.739,
+                0.939
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.523,
+                0.946,
+                0.697,
+                0.988
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

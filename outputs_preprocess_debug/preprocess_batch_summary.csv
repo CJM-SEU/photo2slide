@@ -1,0 +1,4 @@
+run_id,ok,status,input_image,output_image,boundary_ok,confidence,fallback_used,error_type,error_message
+12,True,success,/Users/mac/Desktop/P2S/origin_photos/12.jpeg,/Users/mac/Desktop/P2S/Raw_photos/12.jpeg,True,0.95,False,,
+13,True,success,/Users/mac/Desktop/P2S/origin_photos/13.jpeg,/Users/mac/Desktop/P2S/Raw_photos/13.jpeg,True,0.92,False,,
+3,True,success,/Users/mac/Desktop/P2S/origin_photos/3.jpeg,/Users/mac/Desktop/P2S/Raw_photos/3.jpeg,True,0.95,False,,
