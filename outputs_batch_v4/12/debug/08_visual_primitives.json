@@ -1,0 +1,167 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "12",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "style": {
+        "fill_color": "#7B68EE",
+        "line_color": "#7B68EE",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "purple header bar at top of slide",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          0,
+          0,
+          1280,
+          80
+        ]
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8333
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 1",
+        "vlm_id": "vp_0002",
+        "bbox_px": [
+          80,
+          180,
+          620,
+          480
+        ]
+      },
+      "bbox": {
+        "x": 0.8333,
+        "y": 1.875,
+        "w": 5.625,
+        "h": 3.125
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 3",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          680,
+          180,
+          1220,
+          480
+        ]
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 1.875,
+        "w": 5.625,
+        "h": 3.125
+      },
+      "id": "vp_0003"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 2",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          80,
+          520,
+          620,
+          700
+        ]
+      },
+      "bbox": {
+        "x": 0.8333,
+        "y": 5.4167,
+        "w": 5.625,
+        "h": 1.875
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 4",
+        "vlm_id": "vp_0005",
+        "bbox_px": [
+          680,
+          520,
+          1220,
+          700
+        ]
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 5.4167,
+        "w": 5.625,
+        "h": 1.875
+      },
+      "id": "vp_0005"
+    }
+  ]
+}

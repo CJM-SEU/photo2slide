@@ -1,0 +1,105 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "13",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "style": {
+        "fill_color": "#6B5BCD",
+        "line_color": "#6B5BCD",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "purple gradient header bar across top",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          0,
+          0,
+          1280,
+          80
+        ]
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8333
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F4F8",
+        "line_color": "#E8F4F8",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 2,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel behind Competitive Mode section",
+        "vlm_id": "vp_0002",
+        "bbox_px": [
+          40,
+          280,
+          720,
+          450
+        ]
+      },
+      "bbox": {
+        "x": 0.4167,
+        "y": 2.9167,
+        "w": 7.0833,
+        "h": 1.7708
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F4F8",
+        "line_color": "#E8F4F8",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 2,
+      "confidence": 0.7,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel behind Mode Switching Logic",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          780,
+          280,
+          1250,
+          650
+        ]
+      },
+      "bbox": {
+        "x": 8.125,
+        "y": 2.9167,
+        "w": 4.8958,
+        "h": 3.8542
+      },
+      "id": "vp_0003"
+    }
+  ]
+}

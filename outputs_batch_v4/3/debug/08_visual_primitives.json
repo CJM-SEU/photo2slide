@@ -1,0 +1,299 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "3",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "style": {
+        "fill_color": "#E8E8E8",
+        "line_color": "#000000",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light gray header bar with logos",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          0,
+          0,
+          1280,
+          80
+        ]
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8333
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "line",
+      "role": "divider",
+      "style": {
+        "fill_color": "#000000",
+        "line_color": "#C49400",
+        "line_width": 3.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.88,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "gold horizontal divider below section title",
+        "vlm_id": "vp_0002",
+        "start_px": [
+          20,
+          115
+        ],
+        "end_px": [
+          1260,
+          115
+        ]
+      },
+      "start": {
+        "x": 0.2083,
+        "y": 1.1979
+      },
+      "end": {
+        "x": 13.125,
+        "y": 1.1979
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "style": {
+        "fill_color": "#F0F0F0",
+        "line_color": "#808080",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.82,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "Project Scope panel with gray border",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          500,
+          135,
+          1250,
+          420
+        ]
+      },
+      "bbox": {
+        "x": 5.2083,
+        "y": 1.4062,
+        "w": 7.8125,
+        "h": 2.9688
+      },
+      "id": "vp_0003"
+    },
+    {
+      "primitive_type": "rect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#F5F0E0",
+        "line_color": "#A05030",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 4,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "tan/beige Core Challenge panel with rust border",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          500,
+          445,
+          1250,
+          700
+        ]
+      },
+      "bbox": {
+        "x": 5.2083,
+        "y": 4.6354,
+        "w": 7.8125,
+        "h": 2.6562
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "style": {
+        "fill_color": "#000000",
+        "line_color": "#C49400",
+        "line_width": 3.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.87,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "gold vertical timeline line connecting numbered markers",
+        "vlm_id": "vp_0005",
+        "start_px": [
+          60,
+          160
+        ],
+        "end_px": [
+          60,
+          680
+        ]
+      },
+      "start": {
+        "x": 0.625,
+        "y": 1.6667
+      },
+      "end": {
+        "x": 0.625,
+        "y": 7.0833
+      },
+      "id": "vp_0005"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5E6C8",
+        "line_color": "#C49400",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "circled number 1 marker",
+        "vlm_id": "vp_0006",
+        "bbox_px": [
+          45,
+          160,
+          75,
+          190
+        ]
+      },
+      "bbox": {
+        "x": 0.4687,
+        "y": 1.6667,
+        "w": 0.3125,
+        "h": 0.3125
+      },
+      "id": "vp_0006"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5E6C8",
+        "line_color": "#C49400",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "circled number 2 marker",
+        "vlm_id": "vp_0007",
+        "bbox_px": [
+          45,
+          280,
+          75,
+          310
+        ]
+      },
+      "bbox": {
+        "x": 0.4687,
+        "y": 2.9167,
+        "w": 0.3125,
+        "h": 0.3125
+      },
+      "id": "vp_0007"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5E6C8",
+        "line_color": "#C49400",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "circled number 3 marker",
+        "vlm_id": "vp_0008",
+        "bbox_px": [
+          45,
+          400,
+          75,
+          430
+        ]
+      },
+      "bbox": {
+        "x": 0.4687,
+        "y": 4.1667,
+        "w": 0.3125,
+        "h": 0.3125
+      },
+      "id": "vp_0008"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5E6C8",
+        "line_color": "#C49400",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "circled number 4 marker",
+        "vlm_id": "vp_0009",
+        "bbox_px": [
+          45,
+          520,
+          75,
+          550
+        ]
+      },
+      "bbox": {
+        "x": 0.4687,
+        "y": 5.4167,
+        "w": 0.3125,
+        "h": 0.3125
+      },
+      "id": "vp_0009"
+    }
+  ]
+}

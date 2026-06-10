@@ -1,0 +1,110 @@
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "bbox_px": [
+        0,
+        0,
+        1280,
+        80
+      ],
+      "style": {
+        "fill_color": "#6B5BCD",
+        "line_color": "#6B5BCD",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple gradient header bar across top"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        40,
+        280,
+        720,
+        450
+      ],
+      "style": {
+        "fill_color": "#E8F4F8",
+        "line_color": "#E8F4F8",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 2,
+      "confidence": 0.75,
+      "reason": "light blue panel behind Competitive Mode section"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        780,
+        280,
+        1250,
+        650
+      ],
+      "style": {
+        "fill_color": "#E8F4F8",
+        "line_color": "#E8F4F8",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 2,
+      "confidence": 0.7,
+      "reason": "light blue panel behind Mode Switching Logic"
+    }
+  ],
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#6B5BCD\",\n        \"line_color\": \"#6B5BCD\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple gradient header bar across top\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 280, 720, 450],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#E8F4F8\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue panel behind Competitive Mode section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [780, 280, 1250, 650],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#E8F4F8\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.5\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.70,\n      \"reason\": \"light blue panel behind Mode Switching Logic\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 15856.14,
+  "_vlm_response": {
+    "status_code": 200,
+    "headers": {
+      "Date": "Wed, 10 Jun 2026 23:44:17 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Vary": "Accept-Encoding, Origin",
+      "Msh-Context-Cache-Token-Saved": "463",
+      "Msh-Gid": "free",
+      "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
+      "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
+      "Msh-Request-Id": "4304a41b-6526-11f1-a5b9-7aa66357c4f1",
+      "Msh-Trace-Mode": "on",
+      "Msh-Uid": "d8honagg95gl6p1k7650",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Content-Encoding": "gzip"
+    },
+    "model": "kimi-k2.5",
+    "provider": "kimi",
+    "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 452,
+      "total_tokens": 2116,
+      "cached_tokens": 463,
+      "prompt_tokens_details": {
+        "cached_tokens": 463
+      }
+    },
+    "id": "chatcmpl-6a29f6c371621c4497527354",
+    "message_summary": {
+      "role": "assistant",
+      "content_length": 1380,
+      "reasoning_length": 0
+    }
+  }
+}

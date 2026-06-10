@@ -64,7 +64,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--model", default=None, type=str)
     p.add_argument("--timeout", default=120.0, type=float)
     p.add_argument("--max-retries", default=1, type=int)
-    p.add_argument("--temperature", default=0.0, type=float)
+    p.add_argument("--temperature", default=None, type=float)
     # Misc
     p.add_argument("--run-id", default=None, type=str)
     p.add_argument("--min-confidence", default=0.5, type=float)

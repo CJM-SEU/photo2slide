@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "backend": "vlm",
+  "api_call_ok": true,
+  "parse_ok": true,
+  "validator_ok": true,
+  "raw_primitive_count": 5,
+  "kept_primitive_count": 5,
+  "dropped_primitive_count": 0,
+  "validator_drop_count": 0,
+  "gate_drop_count": 0,
+  "low_confidence_drop_count": 0,
+  "unsupported_primitive_count": 0,
+  "bbox_out_of_bounds_count": 0,
+  "semantic_redraw_blocked_count": 0,
+  "forbidden_region_drop_count": 0,
+  "asset_overlap_drop_count": 0,
+  "role_normalized_count": 0,
+  "style_warning_count": 0,
+  "z_order_adjust_count": 0,
+  "fill_removed_count": 0,
+  "text_overlap_adjust_count": 0,
+  "shape_type_histogram": {
+    "rect": 1,
+    "roundRect": 4
+  },
+  "role_histogram": {
+    "page_header_bg": 1,
+    "panel_background": 4
+  },
+  "warnings": [],
+  "vlm_error": null,
+  "vlm_error_type": null,
+  "vlm_duration_ms": 24068.12,
+  "parse_error": null,
+  "run_id": "12",
+  "provider": "kimi",
+  "model": "kimi-k2.5"
+}

@@ -1,0 +1,409 @@
+{
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch",
+    "aspect_ratio": "16:9",
+    "coord_system": "slide_inch",
+    "source": {
+      "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v4/12/mineru/12/manifest.json",
+      "regions_path": "/Users/mac/Desktop/P2S/outputs_batch_v4/12/debug/01_raw_regions.json",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "source_image_size": [
+        1280,
+        720
+      ],
+      "content_bbox_mineru": [
+        30.9,
+        61.44,
+        452.1,
+        246.56
+      ]
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "elements": [
+    {
+      "id": "el_shape_rect_0000",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0001",
+      "style": {
+        "fill": "#7B68EE",
+        "line": "#7B68EE",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0001",
+        "primitive_type": "rect",
+        "role": "page_header_bg",
+        "confidence": 0.95
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8333
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0001",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0002",
+      "style": {
+        "fill": "#E8F0F8",
+        "line": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0002",
+        "primitive_type": "roundRect",
+        "role": "panel_background",
+        "confidence": 0.85
+      },
+      "bbox": {
+        "x": 0.8333,
+        "y": 1.875,
+        "w": 5.625,
+        "h": 3.125
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0002",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0003",
+      "style": {
+        "fill": "#E8F0F8",
+        "line": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0003",
+        "primitive_type": "roundRect",
+        "role": "panel_background",
+        "confidence": 0.85
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 1.875,
+        "w": 5.625,
+        "h": 3.125
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0003",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0004",
+      "style": {
+        "fill": "#E8F0F8",
+        "line": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0004",
+        "primitive_type": "roundRect",
+        "role": "panel_background",
+        "confidence": 0.85
+      },
+      "bbox": {
+        "x": 0.8333,
+        "y": 5.4167,
+        "w": 5.625,
+        "h": 1.875
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0004",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0005",
+      "style": {
+        "fill": "#E8F0F8",
+        "line": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0005",
+        "primitive_type": "roundRect",
+        "role": "panel_background",
+        "confidence": 0.85
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 5.4167,
+        "w": 5.625,
+        "h": 1.875
+      }
+    },
+    {
+      "id": "el_0001",
+      "source_region_id": "r_0001",
+      "kind": "text",
+      "text": "• Four key improvements",
+      "bbox": {
+        "x": 0.2564102500000009,
+        "y": 0.9326528086419759,
+        "w": 4.52674885802469,
+        "h": 0.4431782098765431
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0002",
+      "source_region_id": "r_0003",
+      "kind": "text",
+      "text": "Impr. 1: Fine-grained Parallelism",
+      "bbox": {
+        "x": 0.3830325956790132,
+        "y": 1.5341089506172843,
+        "w": 4.811649135802468,
+        "h": 0.41152262345679
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0003",
+      "source_region_id": "r_0004",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 0.2564102500000009,
+        "y": 2.0089427469135805,
+        "w": 6.394428456790122,
+        "h": 1.994301944444444
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/a68b592c8d6029749a9cc501fbd4c6352c31de486fdb1876dfa391dbb3704b38.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v4/12/mineru/12/extracted/images/a68b592c8d6029749a9cc501fbd4c6352c31de486fdb1876dfa391dbb3704b38.jpg"
+    },
+    {
+      "id": "el_0004",
+      "source_region_id": "r_0007",
+      "kind": "text",
+      "text": "Impr. 2: New Cut Evaluation Metric",
+      "bbox": {
+        "x": 0.4146881820987663,
+        "y": 4.921256697530864,
+        "w": 5.128204999999999,
+        "h": 0.41152262345679
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0005",
+      "source_region_id": "r_0009",
+      "kind": "text",
+      "text": "■ Data race in computation of the old metric",
+      "bbox": {
+        "x": 0.4146881820987663,
+        "y": 5.39609049382716,
+        "w": 5.634694382716048,
+        "h": 0.3165558641975308
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0006",
+      "source_region_id": "r_0010",
+      "kind": "text",
+      "text": "- Data-race-free and effective new metric provably equivalent to previous one",
+      "bbox": {
+        "x": 0.4146881820987663,
+        "y": 5.80761311728395,
+        "w": 5.318138518518517,
+        "h": 0.7597340740740739
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0007",
+      "source_region_id": "r_0012",
+      "kind": "text",
+      "text": "Impr. 3: Dedicated Memory Management",
+      "bbox": {
+        "x": 7.1256725030864185,
+        "y": 1.5024533641975313,
+        "w": 5.951250246913579,
+        "h": 0.37986703703703695
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0008",
+      "source_region_id": "r_0013",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 7.220639262345678,
+        "y": 1.9139759876543212,
+        "w": 5.85628348765432,
+        "h": 2.025957530864197
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/7008067f2de70851cc842a4dd58a96abcd431a79f82c0810db8753cf0be9ac53.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v4/12/mineru/12/extracted/images/7008067f2de70851cc842a4dd58a96abcd431a79f82c0810db8753cf0be9ac53.jpg"
+    },
+    {
+      "id": "el_0009",
+      "source_region_id": "r_0015",
+      "kind": "text",
+      "text": "Impr. 4: Fully-parallel Mapping Engine",
+      "bbox": {
+        "x": 7.1256725030864185,
+        "y": 4.88960111111111,
+        "w": 5.634694382716048,
+        "h": 0.37986703703703695
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0010",
+      "source_region_id": "r_0016",
+      "kind": "text",
+      "text": "- All subroutines in LUT mapping are parallelized",
+      "bbox": {
+        "x": 7.157328089506172,
+        "y": 5.332779320987654,
+        "w": 4.779993549382715,
+        "h": 0.7597340740740739
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    }
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "metadata": {
+    "phase5a_visual_primitives_applied": true
+  }
+}

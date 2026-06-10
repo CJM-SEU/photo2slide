@@ -95,8 +95,14 @@ def call_kimi_vision(
     base_url = (base_url or os.getenv("P2S_VLM_BASE_URL", DEFAULT_BASE_URL)).rstrip("/")
     api_key = api_key or _resolve_api_key()
     model = model or os.getenv("P2S_VLM_MODEL", DEFAULT_MODEL)
+    # Only use explicitly set temperature or explicitly set env var.
+    # Do NOT inject a default temperature=0.0 — some models (Kimi k2.5)
+    # reject it. Omit `temperature` from the body when not configured.
     if temperature is None:
-        temperature = float(os.getenv("P2S_VLM_TEMPERATURE", str(DEFAULT_TEMPERATURE)))
+        env_temp = os.getenv("P2S_VLM_TEMPERATURE")
+        if env_temp is not None:
+            temperature = float(env_temp)
+        # else: keep None → omit from body
 
     if not api_key:
         return {"ok": False, "raw_text": "", "raw_response": {},
@@ -112,9 +118,11 @@ def call_kimi_vision(
 
     body: dict[str, Any] = {
         "model": model, "messages": messages,
-        "temperature": temperature, "max_tokens": 4096,
+        "max_tokens": 4096,
         "thinking": {"type": "disabled"},
     }
+    if temperature is not None:
+        body["temperature"] = temperature
 
     t0 = time.perf_counter()
     try:
@@ -247,7 +255,10 @@ def _call_and_parse(
 
 
 def _load_default_prompt() -> str:
-    prompt_path = Path(__file__).resolve().parent.parent / "prompts" / "kimi_visual_primitive_proposal.md"
+    # Prefer new prompt file; fall back to legacy
+    prompt_path = Path(__file__).resolve().parent.parent / "prompts" / "kimi_visual_primitives.md"
+    if not prompt_path.exists():
+        prompt_path = Path(__file__).resolve().parent.parent / "prompts" / "kimi_visual_primitive_proposal.md"
     if prompt_path.exists():
         return prompt_path.read_text(encoding="utf-8")
     return "Extract visual primitives from this slide image. Return JSON only."

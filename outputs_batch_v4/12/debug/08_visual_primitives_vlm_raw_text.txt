@@ -1,0 +1,88 @@
+```json
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {"width": 1280, "height": 720},
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "bbox_px": [0, 0, 1280, 80],
+      "style": {
+        "fill_color": "#7B68EE",
+        "line_color": "#7B68EE",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple header bar at top of slide"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [80, 180, 620, 480],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 1"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [680, 180, 1220, 480],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 3"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [80, 520, 620, 700],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 2"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [680, 520, 1220, 700],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 4"
+    }
+  ]
+}
+```

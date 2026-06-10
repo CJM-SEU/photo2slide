@@ -79,8 +79,7 @@ def propose_and_validate(
     final_kept = gate_report.get("final_kept_count", vp_report.get("kept_primitive_count", 0))
 
     report = {
-        "ok": (vp_report.get("ok", True) and not vlm_error
-               and gate_drop == 0),
+        "ok": (not vlm_error and not parse_error),
         "backend": backend,
         "api_call_ok": not vlm_error,
         "parse_ok": not parse_error,
@@ -93,13 +92,14 @@ def propose_and_validate(
         "low_confidence_drop_count": vp_report.get("low_confidence_drop_count", 0),
         "unsupported_primitive_count": vp_report.get("unsupported_primitive_count", 0),
         "bbox_out_of_bounds_count": vp_report.get("bbox_out_of_bounds_count", 0),
+        "semantic_redraw_blocked_count": vp_report.get("semantic_redraw_blocked_count", 0),
+        "forbidden_region_drop_count": vp_report.get("forbidden_region_drop_count", 0),
         "asset_overlap_drop_count": gate_report.get("asset_overlap_drop_count", 0),
         "role_normalized_count": vp_report.get("role_normalized_count", 0),
         "style_warning_count": vp_report.get("style_warning_count", 0),
         "z_order_adjust_count": gate_report.get("z_order_adjust_count", 0),
         "fill_removed_count": gate_report.get("fill_removed_count", 0),
         "text_overlap_adjust_count": gate_report.get("text_overlap_adjust_count", 0),
-        # Fix 7: gate-recomputed histograms
         "shape_type_histogram": gate_report.get("final_shape_type_histogram",
                                                  vp_report.get("shape_type_histogram", {})),
         "role_histogram": gate_report.get("final_role_histogram",

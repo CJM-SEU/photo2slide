@@ -1,0 +1,56 @@
+```json
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {"width": 1280, "height": 720},
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "bbox_px": [0, 0, 1280, 80],
+      "style": {
+        "fill_color": "#6B5BCD",
+        "line_color": "#6B5BCD",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple gradient header bar across top"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [40, 280, 720, 450],
+      "style": {
+        "fill_color": "#E8F4F8",
+        "line_color": "#E8F4F8",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 2,
+      "confidence": 0.75,
+      "reason": "light blue panel behind Competitive Mode section"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [780, 280, 1250, 650],
+      "style": {
+        "fill_color": "#E8F4F8",
+        "line_color": "#E8F4F8",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 2,
+      "confidence": 0.70,
+      "reason": "light blue panel behind Mode Switching Logic"
+    }
+  ]
+}
+```

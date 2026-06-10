@@ -108,7 +108,7 @@ def test_normalizes_unknown_role():
                        "style": {}, "confidence": 0.8}])
     vp_ir, report = validate_and_convert_vlm_proposal_to_visual_ir(raw)
     assert report["role_normalized_count"] == 1
-    assert vp_ir["primitives"][0]["role"] == "unknown_visual"
+    assert vp_ir["primitives"][0]["role"] == "decorative_block"
 
 
 def test_normalizes_short_hex_color():
@@ -195,3 +195,63 @@ def test_mock_proposal_validates_all():
     for p in vp_ir["primitives"]:
         assert p["id"].startswith("vp_")
         assert "style" in p
+
+
+# ---------------------------------------------------------------------------
+# Semantic redraw gate
+# ---------------------------------------------------------------------------
+
+
+def test_blocks_semantic_redraw_role_table_grid():
+    raw = _base_raw([{"id": "tg1", "primitive_type": "rect", "role": "table_grid_candidate",
+                       "bbox_px": [100, 200, 500, 400],
+                       "style": {}, "confidence": 0.8}])
+    _, report = validate_and_convert_vlm_proposal_to_visual_ir(raw)
+    assert report["semantic_redraw_blocked_count"] == 1
+    assert report["kept_primitive_count"] == 0
+
+
+def test_blocks_semantic_redraw_role_unknown_visual():
+    raw = _base_raw([{"id": "uv1", "primitive_type": "rect", "role": "unknown_visual",
+                       "bbox_px": [10, 10, 500, 300],
+                       "style": {}, "confidence": 0.8}])
+    _, report = validate_and_convert_vlm_proposal_to_visual_ir(raw)
+    assert report["semantic_redraw_blocked_count"] == 1
+
+
+def test_blocks_semantic_redraw_role_chart_bar():
+    raw = _base_raw([{"id": "cb1", "primitive_type": "rect", "role": "chart_bar",
+                       "bbox_px": [100, 100, 200, 500],
+                       "style": {}, "confidence": 0.9}])
+    _, report = validate_and_convert_vlm_proposal_to_visual_ir(raw)
+    assert report["semantic_redraw_blocked_count"] == 1
+
+
+def test_blocks_semantic_redraw_role_diagram_arrow():
+    raw = _base_raw([{"id": "da1", "primitive_type": "line", "role": "diagram_arrow",
+                       "start_px": [100, 100], "end_px": [500, 500],
+                       "style": {}, "confidence": 0.8}])
+    _, report = validate_and_convert_vlm_proposal_to_visual_ir(raw)
+    assert report["semantic_redraw_blocked_count"] == 1
+
+
+# ---------------------------------------------------------------------------
+# Allowed roles still pass
+# ---------------------------------------------------------------------------
+
+
+def test_allowed_roles_pass():
+    for role in ("page_header_bg", "section_header_bg", "panel_background",
+                 "panel_border", "divider", "vertical_rule",
+                 "number_marker", "bullet_marker", "decorative_block"):
+        prims = [{"id": f"r_{role}", "primitive_type": "rect", "role": role,
+                  "bbox_px": [50, 50, 500, 200],
+                  "style": {}, "confidence": 0.75}]
+        if role in ("vertical_rule", "divider"):
+            prims[0]["primitive_type"] = "line"
+            del prims[0]["bbox_px"]
+            prims[0]["start_px"] = [50, 50]; prims[0]["end_px"] = [50, 200]
+        raw = _base_raw(prims)
+        _, report = validate_and_convert_vlm_proposal_to_visual_ir(raw)
+        assert report["kept_primitive_count"] == 1, f"role {role!r} should be allowed"
+        assert report["semantic_redraw_blocked_count"] == 0

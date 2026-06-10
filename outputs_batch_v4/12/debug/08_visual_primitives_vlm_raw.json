@@ -1,0 +1,152 @@
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "bbox_px": [
+        0,
+        0,
+        1280,
+        80
+      ],
+      "style": {
+        "fill_color": "#7B68EE",
+        "line_color": "#7B68EE",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple header bar at top of slide"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        80,
+        180,
+        620,
+        480
+      ],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 1"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        680,
+        180,
+        1220,
+        480
+      ],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 3"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        80,
+        520,
+        620,
+        700
+      ],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 2"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        680,
+        520,
+        1220,
+        700
+      ],
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C4DE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "light blue panel for Impr. 4"
+    }
+  ],
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#7B68EE\",\n        \"line_color\": \"#7B68EE\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple header bar at top of slide\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [80, 180, 620, 480],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C4DE\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"light blue panel for Impr. 1\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [680, 180, 1220, 480],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C4DE\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"light blue panel for Impr. 3\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [80, 520, 620, 700],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C4DE\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"light blue panel for Impr. 2\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [680, 520, 1220, 700],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C4DE\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"light blue panel for Impr. 4\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 24068.12,
+  "_vlm_response": {
+    "status_code": 200,
+    "headers": {
+      "Date": "Wed, 10 Jun 2026 23:44:01 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Vary": "Accept-Encoding, Origin",
+      "Msh-Context-Cache-Token-Saved": "463",
+      "Msh-Gid": "free",
+      "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
+      "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
+      "Msh-Request-Id": "34c6ebaa-6526-11f1-a5b9-7aa66357c4f1",
+      "Msh-Trace-Mode": "on",
+      "Msh-Uid": "d8honagg95gl6p1k7650",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Content-Encoding": "gzip"
+    },
+    "model": "kimi-k2.5",
+    "provider": "kimi",
+    "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 731,
+      "total_tokens": 2395,
+      "cached_tokens": 463,
+      "prompt_tokens_details": {
+        "cached_tokens": 463
+      }
+    },
+    "id": "chatcmpl-6a29f6ab71621c449752734f",
+    "message_summary": {
+      "role": "assistant",
+      "content_length": 2152,
+      "reasoning_length": 0
+    }
+  }
+}

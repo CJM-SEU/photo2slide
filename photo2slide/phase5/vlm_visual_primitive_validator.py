@@ -15,13 +15,24 @@ logger = logging.getLogger(__name__)
 
 VISUAL_PRIMITIVE_SCHEMA = "visual_primitive_ir_v1"
 RAW_SCHEMA = "vlm_visual_primitive_proposal_v1"
+# Also accepted as raw (VLM may output the target schema directly)
+ACCEPTED_RAW_SCHEMAS = {RAW_SCHEMA, "visual_primitive_ir_v1"}
 
 SUPPORTED_TYPES = {"rect", "roundRect", "ellipse", "line"}
 
 ROLE_WHITELIST = {
-    "panel_border", "background_block", "section_header_bg",
-    "divider", "vertical_rule", "number_marker",
-    "table_grid_candidate", "unknown_visual",
+    "page_header_bg", "section_header_bg",
+    "panel_background", "panel_border",
+    "divider", "vertical_rule",
+    "number_marker", "bullet_marker",
+    "decorative_block",
+    "background_block",       # legacy alias
+}
+
+SEMANTIC_REDRAW_ROLES = {
+    "diagram_arrow", "logic_block", "flow_node", "legend_block",
+    "table_grid_candidate", "chart_bar", "chart_line",
+    "image_internal_block", "unknown_visual",
 }
 
 
@@ -79,13 +90,15 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
         "raw_primitive_count": 0, "kept_primitive_count": 0,
         "dropped_primitive_count": 0, "low_confidence_drop_count": 0,
         "unsupported_primitive_count": 0, "bbox_out_of_bounds_count": 0,
-        "role_normalized_count": 0, "style_warning_count": 0,
+        "role_normalized_count": 0, "semantic_redraw_blocked_count": 0,
+        "forbidden_region_drop_count": 0, "style_warning_count": 0,
         "shape_type_histogram": {}, "role_histogram": {}, "warnings": [],
     }
 
-    if raw_proposal.get("schema_version") != RAW_SCHEMA:
+    raw_schema = raw_proposal.get("schema_version", "")
+    if raw_schema not in ACCEPTED_RAW_SCHEMAS:
         report["ok"] = False
-        report["error"] = f"unsupported raw schema: {raw_proposal.get('schema_version')}"
+        report["error"] = f"unsupported raw schema: {raw_schema!r}"
         return _empty_ir(), report
 
     img_size = raw_proposal.get("image_size", {})
@@ -103,7 +116,7 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
     kept: list[dict[str, Any]] = []
     for i, rp in enumerate(raw_prims):
         pid = rp.get("id", f"vp_raw_{i:04d}")
-        ptype = rp.get("primitive_type", "")
+        ptype = rp.get("primitive_type") or rp.get("type", "")  # tolerate "type" alias
         drop: str | None = None
 
         # -- type whitelist --
@@ -122,8 +135,17 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
 
         # -- role --
         role = rp.get("role", "unknown_visual")
+
+        # Semantic redraw gate: block roles that indicate diagram/chart/table
+        # internal reconstruction
+        if role in SEMANTIC_REDRAW_ROLES:
+            report["semantic_redraw_blocked_count"] += 1
+            report["dropped_primitive_count"] += 1
+            report["warnings"].append({"type": "semantic_redraw_blocked", "primitive_id": pid, "role": role})
+            continue
+
         if role not in ROLE_WHITELIST:
-            role = "unknown_visual"
+            role = "decorative_block"
             report["role_normalized_count"] += 1
 
         # -- style --
