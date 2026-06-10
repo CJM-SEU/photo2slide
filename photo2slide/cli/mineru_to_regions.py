@@ -17,9 +17,10 @@ import argparse
 import json
 import logging
 import sys
+import time as _time
 from pathlib import Path
 
-# Load .env (optional, for any future API dependencies)
+# Load .env (optional)
 try:
     from dotenv import load_dotenv, find_dotenv
     load_dotenv(find_dotenv(usecwd=True), override=False)
@@ -30,6 +31,7 @@ from photo2slide.adapters.mineru_json_adapter import (
     MinerUJsonAdapter,
     MinerUJsonAdapterConfig,
 )
+from photo2slide.utils.pipeline_logger import PipelineLogger
 
 
 def _bool_arg(value: str) -> bool:
@@ -84,6 +86,11 @@ def main(argv: list[str] | None = None) -> int:
     output_path = Path(args.output)
     debug_dir = Path(args.debug_dir) if args.debug_dir else output_path.parent
 
+    # Pipeline logger (Phase 1)
+    plog = PipelineLogger("phase1", debug_dir / "phase1_pipeline.jsonl", verbose=args.verbose)
+    t0 = _time.perf_counter()
+    plog.event("phase1", "start", manifest=str(args.manifest), output=str(output_path))
+
     config = MinerUJsonAdapterConfig(
         manifest_path=Path(args.manifest),
         output_path=output_path,
@@ -93,15 +100,22 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     adapter = MinerUJsonAdapter(config)
+    adapter.plog = plog  # wire granular Phase 1 logging
 
     try:
         result = adapter.run()
     except FileNotFoundError as exc:
         logging.error("File not found: %s", exc)
+        plog.error("phase1", str(exc), exc=exc)
         return 5
     except Exception as exc:
         logging.error("Error: %s", exc, exc_info=args.verbose)
+        plog.error("phase1", str(exc), exc=exc)
         return 99
+
+    duration_ms = (_time.perf_counter() - t0) * 1000.0
+    plog.event("phase1", "end", duration_ms=round(duration_ms, 2),
+               ok=result.get("ok"), regions=result.get("total_regions", 0))
 
     if args.verbose:
         print(json.dumps(result, indent=2, ensure_ascii=False, default=str), file=sys.stderr)

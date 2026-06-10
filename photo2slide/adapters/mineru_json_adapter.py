@@ -115,6 +115,7 @@ class MinerUJsonAdapter:
         self._counter: int = 0
         self._manifest_dir: Path | None = None
         self._child_regions: list[dict[str, Any]] = []
+        self.plog = None  # optional PipelineLogger set by CLI
 
     # ------------------------------------------------------------------
     # Public entry point  (Fix 1: draw_bboxes before stats/warnings)
@@ -122,15 +123,23 @@ class MinerUJsonAdapter:
 
     def run(self) -> dict[str, Any]:
         cfg = self.config
+        plog = getattr(self, 'plog', None)
 
         logger.info("[mineru-json] manifest: %s", cfg.manifest_path)
         self._manifest_dir = cfg.manifest_path.parent
 
+        if plog: plog.event("load_manifest", "start")
         manifest = self.load_manifest()
+        if plog: plog.event("load_manifest", "end")
+
+        if plog: plog.event("resolve_layout_json", "start")
         layout_path = self.resolve_layout_json_path(manifest)
         logger.info("[mineru-json] layout_json: %s", layout_path)
+        if plog: plog.event("resolve_layout_json", "end", path=str(layout_path))
 
+        if plog: plog.event("load_layout_json", "start")
         layout = self.load_layout_json(layout_path)
+        if plog: plog.event("load_layout_json", "end")
 
         pages = layout.get("pdf_info", [])
         psize_list = pages[0].get("page_size") if pages else None
@@ -139,22 +148,32 @@ class MinerUJsonAdapter:
             page_size = (float(psize_list[0]), float(psize_list[1]))
 
         # ---- 1. Convert ----------------------------------------------------
+        if plog: plog.event("convert_regions", "start")
         regions = self.convert_layout_to_regions(layout, manifest)
         logger.info("[mineru-json] regions: %d", len(regions))
+        if plog: plog.event("convert_regions", "end", count=len(regions))
 
+        if plog: plog.event("write_regions", "start")
         from photo2slide.schema.region_ir import dump_regions
         dump_regions(regions, cfg.output_path)
+        if plog: plog.event("write_regions", "end", path=str(cfg.output_path))
 
         # ---- 2. Draw bboxes (before stats, so warnings are included) -------
         if cfg.draw_bboxes:
+            if plog: plog.event("draw_raw_bboxes", "start")
             self._try_draw_bboxes(manifest, page_size)
+            if plog: plog.event("draw_raw_bboxes", "end")
 
         # ---- 3. Build stats (after draw bbox, captures all warnings) ------
+        if plog: plog.event("write_stats", "start")
         stats = self.build_stats(regions, manifest, layout_path, page_size)
         self._write_json(cfg.debug_dir / "01_adapter_stats.json", stats)
+        if plog: plog.event("write_stats", "end")
 
         # ---- 4. Flush warnings (last, captures everything) -----------------
+        if plog: plog.event("write_warnings", "start")
         self._flush_warnings(cfg.debug_dir / "01_adapter_warnings.jsonl")
+        if plog: plog.event("write_warnings", "end", count=len(self._warnings))
 
         return {
             "regions_path": str(cfg.output_path),
