@@ -1,0 +1,566 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.014,
+                0.197,
+                0.126,
+                0.289
+            ],
+            "angle": 0,
+            "content": "2026\nDESIGN AND VERIFICATION™\nDVCON\nCONFERENCE AND EXHIBITION\nCHINA"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.139,
+                0.206,
+                0.242,
+                0.27
+            ],
+            "angle": 0,
+            "content": "accellera"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.145,
+                0.274,
+                0.233,
+                0.288
+            ],
+            "angle": 0,
+            "content": "SYSTEMS INITIATIVE"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.254,
+                0.202,
+                0.315,
+                0.286
+            ],
+            "angle": 0,
+            "content": "2017-2020\n40\nCHINA"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.645,
+                0.202,
+                0.994,
+                0.237
+            ],
+            "angle": 0,
+            "content": "DESIGN AND VERIFICATION™"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.62,
+                0.248,
+                0.992,
+                0.283
+            ],
+            "angle": 0,
+            "content": "CONFERENCE AND EXHIBITION"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.023,
+                0.317,
+                0.275,
+                0.351
+            ],
+            "angle": 0,
+            "content": "Background & Motivation"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.034,
+                0.387,
+                0.327,
+                0.416
+            ],
+            "angle": 0,
+            "content": "AI Hardware Verification Context"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.034,
+                0.421,
+                0.4,
+                0.49
+            ],
+            "angle": 0,
+            "content": "① Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.032,
+                0.548,
+                0.434,
+                0.614
+            ],
+            "angle": 0,
+            "content": "② PPA optimization → Wallace trees, custom FPx format",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.03,
+                0.674,
+                0.385,
+                0.743
+            ],
+            "angle": 0,
+            "content": "③ JasperGold C2RTL: exhaustive formal equivalence: RTL ↔ C model",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.029,
+                0.803,
+                0.46,
+                0.87
+            ],
+            "angle": 0,
+            "content": "4 Structural heterogeneity → state explosion → inconclusive",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.029,
+                0.421,
+                0.46,
+                0.87
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.518,
+                0.383,
+                0.869,
+                0.415
+            ],
+            "angle": 0,
+            "content": "Project Scope — Two MPE Generations"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.518,
+                0.421,
+                0.943,
+                0.486
+            ],
+            "angle": 0,
+            "content": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.518,
+                0.495,
+                0.924,
+                0.535
+            ],
+            "angle": 0,
+            "content": "Project 2: All features at doubled lane count",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.518,
+                0.556,
+                0.911,
+                0.625
+            ],
+            "angle": 0,
+            "content": "Total: 17 features; all challenging ones inconclusive before optimization",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.525,
+                0.664,
+                0.892,
+                0.703
+            ],
+            "angle": 0,
+            "content": "4 Core Challenge: The Verification Gap"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.522,
+                0.74,
+                0.804,
+                0.77
+            ],
+            "angle": 0,
+            "content": "RTL: Wallace trees · custom FPx",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.523,
+                0.776,
+                0.851,
+                0.81
+            ],
+            "angle": 0,
+            "content": "C model: clean IEEE 754 step-by-step",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.522,
+                0.848,
+                0.865,
+                0.883
+            ],
+            "angle": 0,
+            "content": "→ No automatic equivalence mapping",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.523,
+                0.885,
+                0.74,
+                0.916
+            ],
+            "angle": 0,
+            "content": "→ State space explosion",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.523,
+                0.92,
+                0.698,
+                0.952
+            ],
+            "angle": 0,
+            "content": "→Timeout (>120h)",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.522,
+                0.848,
+                0.865,
+                0.952
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.074,
+                0.202,
+                0.119,
+                0.225
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.019,
+                0.237,
+                0.077,
+                0.251
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.137,
+                0.204,
+                0.243,
+                0.272
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.143,
+                0.271,
+                0.233,
+                0.288
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.251,
+                0.198,
+                0.318,
+                0.288
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.645,
+                0.203,
+                0.991,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.618,
+                0.247,
+                0.99,
+                0.281
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.383,
+                0.868,
+                0.413
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.52,
+                0.845,
+                0.864,
+                0.883
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.316,
+                0.273,
+                0.348
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.883,
+                0.74,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.032,
+                0.385,
+                0.327,
+                0.415
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.741,
+                0.803,
+                0.767
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.52,
+                0.772,
+                0.852,
+                0.81
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.034,
+                0.422,
+                0.4,
+                0.487
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.031,
+                0.547,
+                0.432,
+                0.611
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.029,
+                0.674,
+                0.384,
+                0.738
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.518,
+                0.561,
+                0.579,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.618,
+                0.555,
+                0.909,
+                0.587
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.619,
+                0.587,
+                0.91,
+                0.624
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.523,
+                0.658,
+                0.894,
+                0.704
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.027,
+                0.802,
+                0.459,
+                0.866
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.616,
+                0.452,
+                0.81,
+                0.483
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.417,
+                0.943,
+                0.453
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.515,
+                0.491,
+                0.925,
+                0.539
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.917,
+                0.7,
+                0.952
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

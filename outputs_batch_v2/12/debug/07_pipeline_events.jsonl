@@ -1,0 +1,12 @@
+{"step": "pipeline", "event": "start", "level": "info", "input": "/Users/mac/Desktop/P2S/Raw_photos/12.jpeg", "run_id": "12", "stop_at": "eval", "ts": "2026-06-11T01:36:48.408", "phase": "pipeline"}
+{"step": "phase0", "event": "start", "level": "info", "ts": "2026-06-11T01:36:48.408", "phase": "pipeline", "run_id": "12"}
+{"step": "phase0", "event": "end", "level": "info", "ok": true, "duration_ms": 17660.96, "ts": "2026-06-11T01:37:06.069", "phase": "pipeline", "run_id": "12"}
+{"step": "phase1", "event": "start", "level": "info", "ts": "2026-06-11T01:37:06.070", "phase": "pipeline", "run_id": "12"}
+{"step": "phase1", "event": "end", "level": "info", "ok": true, "duration_ms": 242.77, "ts": "2026-06-11T01:37:06.312", "phase": "pipeline", "run_id": "12"}
+{"step": "phase2", "event": "start", "level": "info", "ts": "2026-06-11T01:37:06.312", "phase": "pipeline", "run_id": "12"}
+{"step": "phase2", "event": "end", "level": "info", "ok": true, "duration_ms": 538.22, "ts": "2026-06-11T01:37:06.851", "phase": "pipeline", "run_id": "12"}
+{"step": "phase3", "event": "start", "level": "info", "ts": "2026-06-11T01:37:06.851", "phase": "pipeline", "run_id": "12"}
+{"step": "phase3", "event": "end", "level": "info", "ok": true, "duration_ms": 106.13, "ts": "2026-06-11T01:37:06.957", "phase": "pipeline", "run_id": "12"}
+{"step": "phase4_eval", "event": "start", "level": "info", "ts": "2026-06-11T01:37:06.957", "phase": "pipeline", "run_id": "12"}
+{"step": "phase4_eval", "event": "end", "level": "info", "ok": true, "duration_ms": 164.66, "ts": "2026-06-11T01:37:07.122", "phase": "pipeline", "run_id": "12"}
+{"step": "pipeline", "event": "end", "level": "info", "duration_ms": 18713.7, "ok": true, "ts": "2026-06-11T01:37:07.122", "phase": "pipeline", "run_id": "12"}

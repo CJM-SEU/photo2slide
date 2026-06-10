@@ -1,0 +1,125 @@
+{
+  "run_id": "3",
+  "artifacts": [
+    {
+      "name": "manifest",
+      "phase": "phase0",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/mineru/3/manifest.json",
+      "path": "mineru/3/manifest.json",
+      "exists": true,
+      "size_bytes": 1981
+    },
+    {
+      "name": "layout_json",
+      "phase": "phase0",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/mineru/3/extracted/layout.json",
+      "path": "mineru/3/extracted/layout.json",
+      "exists": true,
+      "size_bytes": 51502
+    },
+    {
+      "name": "raw_regions",
+      "phase": "phase1",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/01_raw_regions.json",
+      "path": "debug/01_raw_regions.json",
+      "exists": true,
+      "size_bytes": 17637
+    },
+    {
+      "name": "phase1_stats",
+      "phase": "phase1",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/01_adapter_stats.json",
+      "path": "debug/01_adapter_stats.json",
+      "exists": true,
+      "size_bytes": 1209
+    },
+    {
+      "name": "phase2_report",
+      "phase": "phase2",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/05_phase2_report.json",
+      "path": "debug/05_phase2_report.json",
+      "exists": true,
+      "size_bytes": 2332
+    },
+    {
+      "name": "slide_ir",
+      "phase": "phase2",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/05_slide_ir.json",
+      "path": "debug/05_slide_ir.json",
+      "exists": true,
+      "size_bytes": 9682
+    },
+    {
+      "name": "pptx",
+      "phase": "phase3",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/3_v1.pptx",
+      "path": "3_v1.pptx",
+      "exists": true,
+      "size_bytes": 29349
+    },
+    {
+      "name": "render_report",
+      "phase": "phase3",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/06_render_report.json",
+      "path": "debug/06_render_report.json",
+      "exists": true,
+      "size_bytes": 14052
+    },
+    {
+      "name": "pptx_elements",
+      "phase": "phase3",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/06_pptx_elements.json",
+      "path": "debug/06_pptx_elements.json",
+      "exists": true,
+      "size_bytes": 12087
+    },
+    {
+      "name": "rendered_png",
+      "phase": "phase3",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/06_rendered_pptx.png",
+      "path": "debug/06_rendered_pptx.png",
+      "exists": false,
+      "size_bytes": null
+    },
+    {
+      "name": "render_overlay",
+      "phase": "phase3",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/06_render_overlay.png",
+      "path": "debug/06_render_overlay.png",
+      "exists": false,
+      "size_bytes": null
+    },
+    {
+      "name": "pipeline_report",
+      "phase": "phase4",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/07_pipeline_report.json",
+      "path": "debug/07_pipeline_report.json",
+      "exists": true,
+      "size_bytes": 3866
+    },
+    {
+      "name": "eval_report",
+      "phase": "phase4",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/07_eval_report.json",
+      "path": "debug/07_eval_report.json",
+      "exists": true,
+      "size_bytes": 1116
+    },
+    {
+      "name": "side_by_side",
+      "phase": "phase4",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/07_side_by_side.png",
+      "path": "debug/07_side_by_side.png",
+      "exists": false,
+      "size_bytes": null
+    },
+    {
+      "name": "visual_diff",
+      "phase": "phase4",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/07_visual_diff.png",
+      "path": "debug/07_visual_diff.png",
+      "exists": false,
+      "size_bytes": null
+    }
+  ]
+}

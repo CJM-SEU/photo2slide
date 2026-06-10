@@ -1,0 +1,18 @@
+{
+  "status_code": 200,
+  "ok": true,
+  "headers": {
+    "Server": "AliyunOSS",
+    "Date": "Wed, 10 Jun 2026 17:37:23 GMT",
+    "Content-Length": "0",
+    "Connection": "keep-alive",
+    "x-oss-request-id": "6A29A0D3DC97B33931B1A743",
+    "Vary": "Origin",
+    "ETag": "\"0549A37DF37C660699B3A05C619CE828\"",
+    "x-oss-hash-crc64ecma": "10545838728345759708",
+    "Content-MD5": "BUmjffN8ZgaZs6BcYZzoKA==",
+    "x-oss-server-time": "23"
+  },
+  "text": "",
+  "url_used": "https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-06-11/eb3bb324-a2f0-49ed-896e-d663b8675487/97053c02-a006-4d85-8b27-6c3f6870fa69.jpeg?Expires=1781199442&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=Qon1u5qiEh4COKnDHkBIDNypcj4%3D"
+}

@@ -20,7 +20,7 @@ def assign_render_policy(region: dict[str, Any]) -> str:
 
     if rt in ("title", "text", "list", "caption"):
         return "editable_text"
-    elif rt == "image" and role == "content":
+    elif rt in ("image", "table", "formula") and role == "content":
         asset = region.get("asset")
         if asset and asset.get("exists"):
             return "image_asset"

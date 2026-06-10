@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "run_id": "12",
+  "input": {
+    "path": "input/12.jpeg",
+    "file_name": "12.jpeg",
+    "sha256": "3cbe974af029bde11855d5b8fe543b5ae36157bd4511f9b2987394563648bdde",
+    "size_bytes": 201943,
+    "suffix": ".jpeg"
+  },
+  "mineru": {
+    "api_mode": "precise_file_upload",
+    "model_version": "vlm",
+    "language": "en",
+    "enable_formula": true,
+    "enable_table": true,
+    "is_ocr": true,
+    "batch_id": "8823d254-8398-4495-ad46-3dfe73b7fe91",
+    "data_id": "12",
+    "state": "done",
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-06-10/47587825-0034-4c46-8467-c3fe42965aeb.zip"
+  },
+  "outputs": {
+    "root_dir": "outputs_batch_v2/12/mineru/12",
+    "zip_path": "outputs_batch_v2/12/mineru/12/raw/full.zip",
+    "extract_dir": "outputs_batch_v2/12/mineru/12/extracted",
+    "markdown_files": [
+      "extracted/full.md"
+    ],
+    "json_files": [
+      "extracted/06c38318-2b1e-4025-8e2b-a25a812fdf45_content_list.json",
+      "extracted/06c38318-2b1e-4025-8e2b-a25a812fdf45_content_list_v2.json",
+      "extracted/06c38318-2b1e-4025-8e2b-a25a812fdf45_model.json",
+      "extracted/layout.json"
+    ],
+    "asset_files": [
+      "extracted/images/4f8fdb7e6c8baf56de73c9b3f2d721c999e3b96150ed88ca6f514ec14a2bb784.jpg",
+      "extracted/images/a711fcc441341c68be16e161a07b0287be634e06ecd6758d206bcc1ce3e94ce9.jpg"
+    ],
+    "primary_json": "extracted/06c38318-2b1e-4025-8e2b-a25a812fdf45_content_list.json",
+    "middle_json": "extracted/layout.json",
+    "model_json": "extracted/06c38318-2b1e-4025-8e2b-a25a812fdf45_model.json",
+    "full_md": "extracted/full.md"
+  },
+  "debug": {
+    "request_json": "outputs_batch_v2/12/mineru/12/debug/00_request.json",
+    "apply_upload_response": "outputs_batch_v2/12/mineru/12/debug/01_apply_upload_response.json",
+    "upload_result": "outputs_batch_v2/12/mineru/12/debug/02_upload_result.json",
+    "poll_history": "outputs_batch_v2/12/mineru/12/debug/03_poll_history.jsonl",
+    "final_result": "outputs_batch_v2/12/mineru/12/debug/04_final_result.json",
+    "file_index": "outputs_batch_v2/12/mineru/12/debug/05_file_index.json",
+    "warnings": "outputs_batch_v2/12/mineru/12/debug/warnings.jsonl"
+  }
+}

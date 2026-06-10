@@ -1,0 +1,204 @@
+[
+    {
+        "type": "text",
+        "text": "Background & Motivation",
+        "text_level": 2,
+        "bbox": [
+            21,
+            315,
+            274,
+            347
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "AI Hardware Verification Context",
+        "text_level": 2,
+        "bbox": [
+            32,
+            384,
+            326,
+            413
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "① Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8",
+            "② PPA optimization → Wallace trees, custom FPx format",
+            "③ JasperGold C2RTL: exhaustive formal equivalence: RTL ↔ C model",
+            "4 Structural heterogeneity → state explosion → inconclusive"
+        ],
+        "bbox": [
+            27,
+            420,
+            459,
+            869
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Project Scope — Two MPE Generations",
+        "text_level": 2,
+        "bbox": [
+            516,
+            380,
+            866,
+            413
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)",
+        "bbox": [
+            516,
+            420,
+            942,
+            485
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Project 2: All features at doubled lane count",
+        "bbox": [
+            516,
+            492,
+            923,
+            532
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Total: 17 features; all challenging ones inconclusive before optimization",
+        "bbox": [
+            516,
+            554,
+            910,
+            623
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4 Core Challenge: The Verification Gap",
+        "text_level": 2,
+        "bbox": [
+            524,
+            663,
+            891,
+            702
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "RTL: Wallace trees · custom FPx",
+        "bbox": [
+            521,
+            739,
+            801,
+            768
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "C model: clean IEEE 754 step-by-step",
+        "bbox": [
+            521,
+            775,
+            850,
+            807
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "→ No automatic equivalence mapping",
+            "→ State space explosion",
+            "→Timeout (>120h)"
+        ],
+        "bbox": [
+            521,
+            847,
+            864,
+            949
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "2026\nDESIGN AND VERIFICATION™\nDVCON\nCONFERENCE AND EXHIBITION\nCHINA",
+        "bbox": [
+            13,
+            195,
+            125,
+            286
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "accellera",
+        "bbox": [
+            138,
+            202,
+            241,
+            268
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "SYSTEMS INITIATIVE",
+        "bbox": [
+            144,
+            271,
+            230,
+            286
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "2017-2020\n40\nCHINA",
+        "bbox": [
+            252,
+            199,
+            312,
+            282
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "DESIGN AND VERIFICATION™",
+        "bbox": [
+            644,
+            199,
+            991,
+            235
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "CONFERENCE AND EXHIBITION",
+        "bbox": [
+            619,
+            246,
+            991,
+            282
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,22 @@
+{
+  "crop_to_content": true,
+  "page_size": [
+    368.0,
+    276.0
+  ],
+  "content_bbox_mineru": [
+    16.7,
+    75.64,
+    344.3,
+    250.36
+  ],
+  "padding_ratio": 0.02,
+  "content_width": 327.6,
+  "content_height": 174.72000000000003,
+  "content_aspect_ratio": 1.8749999999999998,
+  "target_slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "aspect_ratio": "16:9"
+  }
+}

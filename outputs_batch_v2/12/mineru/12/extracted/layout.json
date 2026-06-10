@@ -1,0 +1,910 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        23,
+                        79,
+                        106,
+                        90
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                79,
+                                106,
+                                90
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        79,
+                                        106,
+                                        90
+                                    ],
+                                    "type": "text",
+                                    "content": "GPU LUT Mapping"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 1
+                },
+                {
+                    "bbox": [
+                        39,
+                        118,
+                        142,
+                        128
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                118,
+                                142,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        118,
+                                        142,
+                                        128
+                                    ],
+                                    "type": "text",
+                                    "content": "• Four key improvements"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        39,
+                        143,
+                        185,
+                        200
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                40,
+                                133,
+                                152,
+                                142
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        133,
+                                        152,
+                                        142
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                40,
+                                                133,
+                                                152,
+                                                142
+                                            ],
+                                            "type": "text",
+                                            "content": "Impr. 1: Fine-grained Parallelism"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                143,
+                                185,
+                                200
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        143,
+                                        185,
+                                        200
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                143,
+                                                185,
+                                                200
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph TD\n    subgraph Previous_work[\"'Previous work'\"]\n  A1[\"level i + 1\"] --> B1[\"1 thd\"]\n  A2[\"level i\"] --> B2[\"1 thd\"]\n  A3[\"level i - 1\"] --> B3[\"1 thd\"]\n    end\n    subgraph Ours[\"'Ours'\"]\n  C1[\"level i + 1\"] --> D1[\"(c + 1)thds\"]\n  C2[\"level i\"] --> D2[\"(c + 1)thds\"]\n  C3[\"level i - 1\"] --> D3[\"(c + 1)thds\"]\n    end\n  A1 --> B1\n  A2 --> B2\n  A3 --> B3\n    style A1 fill:#f9f,stroke:#333\n    style A2 fill:#f9f,stroke:#333\n    style A3 fill:#f9f,stroke:#333\n    style C1 fill:#ccf,stroke:#333\n    style C2 fill:#ccf,stroke:#333\n    style C3 fill:#ccf,stroke:#333\n```",
+                                            "image_path": "a711fcc441341c68be16e161a07b0287be634e06ecd6758d206bcc1ce3e94ce9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        41,
+                        210,
+                        160,
+                        219
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                210,
+                                160,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        210,
+                                        160,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "Impr. 2: New Cut Evaluation Metric"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        41,
+                        220,
+                        172,
+                        247
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 5,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                41,
+                                220,
+                                172,
+                                227
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        220,
+                                        172,
+                                        227
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                41,
+                                                220,
+                                                172,
+                                                227
+                                            ],
+                                            "type": "text",
+                                            "content": "■ Data race in computation of the old metric"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                41,
+                                229,
+                                165,
+                                247
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        229,
+                                        165,
+                                        247
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                41,
+                                                229,
+                                                165,
+                                                247
+                                            ],
+                                            "type": "text",
+                                            "content": "- Data-race-free and effective new metric provably equivalent to previous one"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        200,
+                        141,
+                        338,
+                        187
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                198,
+                                131,
+                                338,
+                                140
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        198,
+                                        131,
+                                        338,
+                                        140
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                198,
+                                                131,
+                                                338,
+                                                140
+                                            ],
+                                            "type": "text",
+                                            "content": "Impr. 3: Dedicated Memory Management"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8
+                        },
+                        {
+                            "bbox": [
+                                200,
+                                141,
+                                338,
+                                187
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        200,
+                                        141,
+                                        338,
+                                        187
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                200,
+                                                141,
+                                                338,
+                                                187
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph TD\n  A[\" \"] -->|alloc| B[\" \"]\n  B -->|dealloc| C[\" \"]\n  C -->|defrag| D[\" \"]\n  D -->|alloc| E[\" \"]\n    style A fill:#4CAF50,stroke:#333\n    style B fill:#4CAF50,stroke:#333\n    style C fill:#4CAF50,stroke:#333\n    style D fill:#4CAF50,stroke:#333\n    style E fill:#4CAF50,stroke:#333\n```",
+                                            "image_path": "4f8fdb7e6c8baf56de73c9b3f2d721c999e3b96150ed88ca6f514ec14a2bb784.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        },
+                        {
+                            "bbox": [
+                                221,
+                                190,
+                                321,
+                                198
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        221,
+                                        190,
+                                        321,
+                                        198
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                221,
+                                                190,
+                                                321,
+                                                198
+                                            ],
+                                            "type": "text",
+                                            "content": "GPU-based Memory Pool for Cuts"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 9,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        199,
+                        208,
+                        330,
+                        218
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                199,
+                                208,
+                                330,
+                                218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        199,
+                                        208,
+                                        330,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": "Impr. 4: Fully-parallel Mapping Engine"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        199,
+                        219,
+                        311,
+                        236
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                199,
+                                219,
+                                311,
+                                236
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        199,
+                                        219,
+                                        311,
+                                        236
+                                    ],
+                                    "type": "text",
+                                    "content": "- All subroutines in LUT mapping are parallelized"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                368,
+                276
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        23,
+                        79,
+                        106,
+                        90
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                79,
+                                106,
+                                90
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        79,
+                                        106,
+                                        90
+                                    ],
+                                    "type": "text",
+                                    "content": "GPU LUT Mapping"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 1
+                },
+                {
+                    "bbox": [
+                        39,
+                        118,
+                        142,
+                        128
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                118,
+                                142,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        118,
+                                        142,
+                                        128
+                                    ],
+                                    "type": "text",
+                                    "content": "• Four key improvements"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        39,
+                        143,
+                        185,
+                        200
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                40,
+                                133,
+                                152,
+                                142
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        133,
+                                        152,
+                                        142
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                40,
+                                                133,
+                                                152,
+                                                142
+                                            ],
+                                            "type": "text",
+                                            "content": "Impr. 1: Fine-grained Parallelism"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                143,
+                                185,
+                                200
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        143,
+                                        185,
+                                        200
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                143,
+                                                185,
+                                                200
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph TD\n    subgraph Previous_work[\"'Previous work'\"]\n  A1[\"level i + 1\"] --> B1[\"1 thd\"]\n  A2[\"level i\"] --> B2[\"1 thd\"]\n  A3[\"level i - 1\"] --> B3[\"1 thd\"]\n    end\n    subgraph Ours[\"'Ours'\"]\n  C1[\"level i + 1\"] --> D1[\"(c + 1)thds\"]\n  C2[\"level i\"] --> D2[\"(c + 1)thds\"]\n  C3[\"level i - 1\"] --> D3[\"(c + 1)thds\"]\n    end\n  A1 --> B1\n  A2 --> B2\n  A3 --> B3\n    style A1 fill:#f9f,stroke:#333\n    style A2 fill:#f9f,stroke:#333\n    style A3 fill:#f9f,stroke:#333\n    style C1 fill:#ccf,stroke:#333\n    style C2 fill:#ccf,stroke:#333\n    style C3 fill:#ccf,stroke:#333\n```",
+                                            "image_path": "a711fcc441341c68be16e161a07b0287be634e06ecd6758d206bcc1ce3e94ce9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        41,
+                        210,
+                        160,
+                        219
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                210,
+                                160,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        210,
+                                        160,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "Impr. 2: New Cut Evaluation Metric"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        41,
+                        220,
+                        172,
+                        247
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 5,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                41,
+                                220,
+                                172,
+                                227
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        220,
+                                        172,
+                                        227
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                41,
+                                                220,
+                                                172,
+                                                227
+                                            ],
+                                            "type": "text",
+                                            "content": "■ Data race in computation of the old metric"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                41,
+                                229,
+                                165,
+                                247
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        229,
+                                        165,
+                                        247
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                41,
+                                                229,
+                                                165,
+                                                247
+                                            ],
+                                            "type": "text",
+                                            "content": "- Data-race-free and effective new metric provably equivalent to previous one"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        200,
+                        141,
+                        338,
+                        187
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                198,
+                                131,
+                                338,
+                                140
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        198,
+                                        131,
+                                        338,
+                                        140
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                198,
+                                                131,
+                                                338,
+                                                140
+                                            ],
+                                            "type": "text",
+                                            "content": "Impr. 3: Dedicated Memory Management"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8
+                        },
+                        {
+                            "bbox": [
+                                200,
+                                141,
+                                338,
+                                187
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        200,
+                                        141,
+                                        338,
+                                        187
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                200,
+                                                141,
+                                                338,
+                                                187
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph TD\n  A[\" \"] -->|alloc| B[\" \"]\n  B -->|dealloc| C[\" \"]\n  C -->|defrag| D[\" \"]\n  D -->|alloc| E[\" \"]\n    style A fill:#4CAF50,stroke:#333\n    style B fill:#4CAF50,stroke:#333\n    style C fill:#4CAF50,stroke:#333\n    style D fill:#4CAF50,stroke:#333\n    style E fill:#4CAF50,stroke:#333\n```",
+                                            "image_path": "4f8fdb7e6c8baf56de73c9b3f2d721c999e3b96150ed88ca6f514ec14a2bb784.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        },
+                        {
+                            "bbox": [
+                                221,
+                                190,
+                                321,
+                                198
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        221,
+                                        190,
+                                        321,
+                                        198
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                221,
+                                                190,
+                                                321,
+                                                198
+                                            ],
+                                            "type": "text",
+                                            "content": "GPU-based Memory Pool for Cuts"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 9,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        199,
+                        208,
+                        330,
+                        218
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                199,
+                                208,
+                                330,
+                                218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        199,
+                                        208,
+                                        330,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": "Impr. 4: Fully-parallel Mapping Engine"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        199,
+                        219,
+                        311,
+                        236
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                199,
+                                219,
+                                311,
+                                236
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        199,
+                                        219,
+                                        311,
+                                        236
+                                    ],
+                                    "type": "text",
+                                    "content": "- All subroutines in LUT mapping are parallelized"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_ocr_enable": true,
+    "_vlm_ocr_enable": true,
+    "_version_name": "3.2.1"
+}

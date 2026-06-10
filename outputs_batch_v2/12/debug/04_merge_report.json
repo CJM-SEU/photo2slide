@@ -1,0 +1,14 @@
+{
+  "input_region_count": 12,
+  "output_region_count": 12,
+  "merge_actions": [],
+  "kept_policy": {
+    "list_parent": "keep",
+    "list_child": "drop_before_merge",
+    "image_body": "keep",
+    "image_container": "drop_before_merge",
+    "caption": "keep",
+    "title": "keep",
+    "text": "keep"
+  }
+}

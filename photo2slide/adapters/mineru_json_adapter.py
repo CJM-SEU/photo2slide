@@ -37,6 +37,7 @@ MINERU_TYPE_TO_REGION_TYPE: dict[str, str] = {
     "image_caption": "caption",
     "image_body": "image",
     "table": "table",
+    "table_body": "table",
     "formula": "formula",
     "header": "header",
     "footer": "footer",
@@ -469,7 +470,7 @@ class MinerUJsonAdapter:
                 if asset:
                     metadata["image_path"] = image_path_raw
 
-        # -- Mermaid --------------------------------------------------------
+        # -- Mermaid / table_html ------------------------------------------
         if raw_type in ("image_body", "image"):
             mermaid = self._extract_mermaid(block)
             if mermaid:
@@ -479,6 +480,30 @@ class MinerUJsonAdapter:
                 metadata["raw_content"] = text.strip()
                 if raw_type == "image_body":
                     text = None
+
+        if raw_type == "table_body":
+            # Only warn for actual table_body nodes (not parent "table" containers)
+            html = (block.get("html") or block.get("table_html")
+                    or self._extract_table_html(block))
+            if html:
+                metadata["table_html"] = html
+                metadata["has_table_html"] = True
+            has_img = bool(block.get("image_path") or self._extract_image_path(block))
+            if has_img:
+                metadata["has_asset_image"] = True
+                metadata["asset_source"] = "mineru_table_body_image"
+            if not has_img and not html:
+                self._add_warning(
+                    "table_body_without_image_asset",
+                    f"table_body at {mineru_path} has no image_path and no html",
+                    mineru_path=mineru_path,
+                )
+        elif raw_type == "table":
+            # Parent table — just preserve html if present
+            html = block.get("html") or block.get("table_html") or self._extract_table_html(block)
+            if html:
+                metadata["table_html"] = html
+                metadata["has_table_html"] = True
 
         # -- unknown --------------------------------------------------------
         if region_type == "unknown":
@@ -620,6 +645,19 @@ class MinerUJsonAdapter:
                     return content.strip()
         return None
 
+    def _extract_table_html(self, block: dict[str, Any]) -> str | None:
+        """Extract <table>...</table> HTML content from table/table_body spans."""
+        for span in block.get("spans", []):
+            content = span.get("content") or ""
+            if "<table" in content.lower() or "<td" in content.lower():
+                return content.strip()
+        for line in block.get("lines", []):
+            for span in line.get("spans", []):
+                content = span.get("content") or ""
+                if "<table" in content.lower() or "<td" in content.lower():
+                    return content.strip()
+        return None
+
     # Fix 3: resolve_asset_path accepts mineru_path and writes warning on miss
     def resolve_asset_path(
         self,
@@ -713,6 +751,8 @@ class MinerUJsonAdapter:
         non_empty_text_count = 0
         render_candidate_count = 0
         image_asset_count = 0
+        table_asset_region_count = 0
+        all_asset_region_count = 0
         list_parent_count = 0
         list_child_count = 0
         image_container_count = 0
@@ -720,6 +760,11 @@ class MinerUJsonAdapter:
         caption_count = 0
         # Regions-level bbox count (for reference only)
         regions_missing_bbox = 0
+
+        table_body_count = 0
+        table_body_kept_count = 0
+        table_body_dropped_count = 0
+        unknown_block_types: list[str] = []
 
         src_w, src_h = 0, 0
         source_img = self._resolve_source_image(manifest)
@@ -753,6 +798,14 @@ class MinerUJsonAdapter:
                 if asset and asset.get("exists"):
                     image_asset_count += 1
 
+            # P1: total asset count + table_asset count
+            if rc and role == "content":
+                asset = r.get("asset")
+                if asset and asset.get("exists"):
+                    all_asset_region_count += 1
+                    if rt == "table":
+                        table_asset_region_count += 1
+
             if rt == "list":
                 list_parent_count += 1
             if meta.get("is_child") and role == "text_child":
@@ -763,6 +816,20 @@ class MinerUJsonAdapter:
                 image_content_count += 1
             if rt == "caption":
                 caption_count += 1
+
+            # table_body tracking
+            st = r.get("source_type", "")
+            if st == "table_body":
+                table_body_count += 1
+                if meta.get("render_candidate"):
+                    table_body_kept_count += 1
+                else:
+                    table_body_dropped_count += 1
+
+            # unknown_block_types
+            raw_bt = meta.get("raw_block_type", "unknown")
+            if rt == "unknown" and raw_bt not in unknown_block_types:
+                unknown_block_types.append(raw_bt)
 
             if not r.get("bbox_px"):
                 regions_missing_bbox += 1
@@ -790,6 +857,8 @@ class MinerUJsonAdapter:
             "non_empty_text_field_count": non_empty_text_count,
             "render_candidate_count": render_candidate_count,
             "image_asset_region_count": image_asset_count,
+            "table_asset_region_count": table_asset_region_count,
+            "asset_region_count": all_asset_region_count,
             "list_parent_count": list_parent_count,
             "list_child_count": list_child_count,
             "image_container_count": image_container_count,
@@ -800,6 +869,11 @@ class MinerUJsonAdapter:
             "invalid_bbox_count": wc.get("invalid_bbox", 0),
             "missing_asset_count": wc.get("asset_not_found", 0),
             "unknown_block_count": wc.get("unknown_block_type", 0),
+            "unknown_block_types": unknown_block_types,
+            "table_body_count": table_body_count,
+            "table_body_kept_count": table_body_kept_count,
+            "table_body_dropped_count": table_body_dropped_count,
+            "visual_structure_risk": (table_body_dropped_count > 0 or len(unknown_block_types) > 0),
             "regions_missing_bbox_count": regions_missing_bbox,
             "warning_count": len(self._warnings),
             "warning_type_counts": wc,

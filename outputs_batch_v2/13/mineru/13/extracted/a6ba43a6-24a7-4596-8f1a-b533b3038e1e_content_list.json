@@ -1,0 +1,281 @@
+[
+    {
+        "type": "text",
+        "text": "Dynamic Task Scheduling – Two Modes",
+        "text_level": 1,
+        "bbox": [
+            95,
+            260,
+            448,
+            293
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Mode I",
+        "text_level": 2,
+        "bbox": [
+            116,
+            398,
+            146,
+            420
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Cooperative Mode",
+        "text_level": 2,
+        "bbox": [
+            157,
+            394,
+            336,
+            423
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/dc4c867863f37ae01e9ad5131576d32992ffd7cd4fc9b7e212d9a6786a652749.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            342,
+            394,
+            364,
+            423
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "GPU handles simulation-friendly pairs level by level; simulation-resistant pairs are pipelined to CPU SAT solvers in parallel.",
+        "bbox": [
+            116,
+            434,
+            595,
+            471
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/d1c87def4bae04a84f8e627558858f9af344d3737a80818a381605e2e142a1ca.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>CPU</td><td>idle</td><td>SAT L1</td><td>SAT L2</td><td>SAT L3</td><td>idle</td></tr><tr><td>GPU</td><td>cut L1</td><td>cut L2</td><td>cut Ln</td><td>check</td><td>merge</td></tr></table>",
+        "bbox": [
+            116,
+            485,
+            576,
+            536
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Mode II",
+        "text_level": 2,
+        "bbox": [
+            114,
+            590,
+            146,
+            615
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Competitive Mode",
+        "text_level": 2,
+        "bbox": [
+            157,
+            586,
+            334,
+            619
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/2755da5b99aca5e4952b10b7f1d224e763dcb6e58469b52d484441d1c49294d4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            345,
+            586,
+            358,
+            615
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Both engines race on the same candidate pairs; result accepted from whichever finishes first — maximizes utilization when simulation stalls.",
+        "bbox": [
+            114,
+            626,
+            576,
+            666
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/eba846a0ac4b7f3992479b3e4aa32e02540516285825ff49502244f5fd027f19.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>CPU</td><td colspan=\"4\">SAT on all candidate pairs</td><td>idhe</td></tr><tr><td>GPU</td><td>cut L1</td><td>cut L2</td><td>cut In</td><td>check</td><td>merge</td></tr></table>",
+        "bbox": [
+            116,
+            677,
+            573,
+            721
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7266a89648c6a1e6b7d6d37bc13a695d302c6b7129ed450cb7ba04300dbecd3b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            127,
+            731,
+            138,
+            750
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "First-to-finish wins",
+        "bbox": [
+            141,
+            731,
+            241,
+            750
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "SAT solving",
+        "bbox": [
+            95,
+            775,
+            149,
+            793
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Cut Generation",
+        "bbox": [
+            154,
+            775,
+            222,
+            789
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Checking",
+        "bbox": [
+            230,
+            775,
+            277,
+            789
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Status Merge",
+        "bbox": [
+            282,
+            775,
+            345,
+            789
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Idle",
+        "bbox": [
+            350,
+            775,
+            377,
+            789
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/38f911c34217a21fbed821a919e684f10977ed418d7ede01f55a026e27f172bc.jpg",
+        "image_caption": [
+            "Mode Switching Logic"
+        ],
+        "image_footnote": [],
+        "content": "```mermaid\ngraph TD\n  A[\"Cooperative (Mode I)\"] -->|New EQ found!| B[\"Competitive (Mode II)\"]\n  B -->|0 new EQ in this pass| A\n```",
+        "sub_type": "flowchart",
+        "bbox": [
+            646,
+            438,
+            798,
+            684
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "System starts in Mode I.",
+        "bbox": [
+            646,
+            695,
+            760,
+            713
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Switches adaptively based",
+        "bbox": [
+            646,
+            713,
+            777,
+            731
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "whether the last pass disco",
+        "bbox": [
+            649,
+            731,
+            777,
+            750
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "new equivalences.",
+        "bbox": [
+            649,
+            750,
+            736,
+            768
+        ],
+        "page_idx": 0
+    }
+]

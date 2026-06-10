@@ -557,3 +557,85 @@ class TestWithRealOutput:
         assert wc.get("missing_bbox", 0) == 0
         assert wc.get("invalid_bbox", 0) == 0
         assert wc.get("asset_not_found", 0) == 0
+
+
+# ---------------------------------------------------------------------------
+# P0-1: table_body → table mapping
+# ---------------------------------------------------------------------------
+
+def test_table_body_mapped_to_table(tmp_workdir: Path):
+    """table_body is mapped to region_type='table' with image_asset policy."""
+    from photo2slide.adapters.mineru_json_adapter import MINERU_TYPE_TO_REGION_TYPE, MinerUJsonAdapter, MinerUJsonAdapterConfig
+
+    assert MINERU_TYPE_TO_REGION_TYPE.get("table_body") == "table", \
+        "table_body must map to 'table' in MINERU_TYPE_TO_REGION_TYPE"
+
+    # Build a minimal pipeline to exercise table_body conversion
+    mdir = Path("outputs/mineru/test_tb")
+    extract_dir = mdir / "extracted"
+    (extract_dir / "images").mkdir(parents=True)
+    # Create a small fake asset image
+    from PIL import Image
+    img_path = extract_dir / "images" / "table_snap.jpg"
+    Image.new("RGB", (100, 50), color=(200, 200, 200)).save(img_path)
+
+    layout = {
+        "pdf_info": [{"page_idx": 0, "page_size": [368, 276],
+                       "preproc_blocks": [
+                           {"type": "table_body", "bbox": [10, 20, 200, 80],
+                            "html": "<table><tr><td>cell</td></tr></table>",
+                            "lines": [{"bbox": [10, 20, 200, 80], "spans": [
+                                {"bbox": [10, 20, 200, 80], "type": "image",
+                                 "image_path": "table_snap.jpg",
+                                 "content": "<table>...</table>"}
+                            ]}], "index": 0},
+                       ]}],
+        "_backend": "hybrid",
+    }
+    (extract_dir / "layout.json").write_text(json.dumps(layout))
+
+    manifest = {
+        "ok": True, "run_id": "test_tb",
+        "input": {"path": "input/test.jpg", "file_name": "test.jpg"},
+        "outputs": {
+            "root_dir": str(mdir), "extract_dir": "extracted",
+            "middle_json": "extracted/layout.json",
+            "json_files": ["extracted/layout.json"],
+            "asset_files": ["extracted/images/table_snap.jpg"],
+        },
+    }
+    manifest_path = mdir / "manifest.json"
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    manifest_path.write_text(json.dumps(manifest))
+    (mdir / "input").mkdir(parents=True, exist_ok=True)
+    Image.new("RGB", (100, 100)).save(mdir / "input" / "test.jpg")
+
+    cfg = MinerUJsonAdapterConfig(
+        manifest_path=manifest_path,
+        output_path=Path("out.json"),
+        debug_dir=Path("debug"),
+        draw_bboxes=False,
+    )
+    adapter = MinerUJsonAdapter(cfg)
+    result = adapter.run()
+
+    regions = json.loads(open("out.json").read())
+    table = [r for r in regions if r["source_type"] == "table_body"]
+    assert len(table) >= 1, f"Expected table_body region, got {len(table)}"
+
+    tb = table[0]
+    assert tb["region_type"] == "table", f"Expected region_type='table', got {tb['region_type']}"
+    assert tb["metadata"]["render_candidate"] is True, "table_body must be render_candidate"
+    assert tb["metadata"]["policy_hint"] == "image_asset"
+    assert tb["asset"] is not None
+    assert tb["asset"]["exists"] is True
+    assert tb["metadata"]["has_table_html"] is True
+    assert tb["metadata"]["has_asset_image"] is True
+    assert tb["metadata"]["asset_source"] == "mineru_table_body_image"
+
+    # Stats should reflect table_body
+    stats = json.loads(open("debug/01_adapter_stats.json").read())
+    assert stats["table_body_count"] >= 1
+    assert stats["table_body_kept_count"] >= 1
+    assert stats["table_body_dropped_count"] == 0
+

@@ -1,0 +1,26 @@
+{
+  "all_files": [
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_content_list.json",
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_content_list_v2.json",
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_model.json",
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_origin.pdf",
+    "extracted/full.md",
+    "extracted/layout.json"
+  ],
+  "json_files": [
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_content_list.json",
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_content_list_v2.json",
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_model.json",
+    "extracted/layout.json"
+  ],
+  "markdown_files": [
+    "extracted/full.md"
+  ],
+  "image_files": [],
+  "html_files": [],
+  "docx_files": [],
+  "latex_files": [],
+  "unknown_files": [
+    "extracted/8ade8595-ca2f-4e07-a889-0c790a40488b_origin.pdf"
+  ]
+}

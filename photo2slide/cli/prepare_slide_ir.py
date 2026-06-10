@@ -432,6 +432,10 @@ def main(argv: list[str] | None = None) -> int:
     # P1-4: ok not hardcoded
     phase2_ok = len(errors) == 0 and bbox_oob == 0 and missing_asset == 0
 
+    # P1: include list fallback stats from filter report
+    list_parent_replaced_count = filter_report.get("list_parent_replaced_count", 0)
+    list_child_rendered_count = filter_report.get("list_child_rendered_count", 0)
+
     report = {
         "phase2": {
             "ok": phase2_ok,
@@ -448,6 +452,8 @@ def main(argv: list[str] | None = None) -> int:
             "validation_errors": errors,
             "warning_count": len(slide_warnings),
             "warnings": slide_warnings,
+            "list_parent_replaced_count": list_parent_replaced_count,
+            "list_child_rendered_count": list_child_rendered_count,
             "outputs": report_outputs,
             "overlays": overlay_status,
         }

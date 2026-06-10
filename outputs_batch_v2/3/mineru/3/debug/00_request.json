@@ -1,0 +1,20 @@
+{
+  "url": "https://mineru.net/api/v4/file-urls/batch",
+  "method": "POST",
+  "headers": {
+    "Authorization": "Bearer ***"
+  },
+  "body": {
+    "files": [
+      {
+        "name": "3.jpeg",
+        "data_id": "3",
+        "is_ocr": true
+      }
+    ],
+    "model_version": "vlm",
+    "enable_formula": true,
+    "enable_table": true,
+    "language": "en"
+  }
+}

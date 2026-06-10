@@ -1,0 +1,601 @@
+{
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch",
+    "aspect_ratio": "16:9",
+    "coord_system": "slide_inch",
+    "source": {
+      "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/manifest.json",
+      "regions_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/debug/01_raw_regions.json",
+      "page_size": [
+        368.0,
+        276.0
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "content_bbox_mineru": [
+        29.82,
+        69.06,
+        299.18,
+        221.94
+      ]
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "elements": [
+    {
+      "id": "el_0001",
+      "source_region_id": "r_0001",
+      "kind": "text",
+      "text": "Dynamic Task Scheduling – Two Modes",
+      "bbox": {
+        "x": 0.3136445219780213,
+        "y": 0.14423076923076913,
+        "w": 6.377551020408164,
+        "h": 0.4415227629513344
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0002",
+      "source_region_id": "r_0002",
+      "kind": "text",
+      "text": "Mode I",
+      "bbox": {
+        "x": 0.7061092001569852,
+        "y": 2.008437990580848,
+        "w": 0.5396389324960754,
+        "h": 0.2943485086342229
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0003",
+      "source_region_id": "r_0003",
+      "kind": "text",
+      "text": "Cooperative Mode",
+      "bbox": {
+        "x": 1.4419804717425426,
+        "y": 1.9593799058084773,
+        "w": 3.2378335949764523,
+        "h": 0.3924646781789639
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0004",
+      "source_region_id": "r_0005",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 4.777930236263736,
+        "y": 1.9593799058084773,
+        "w": 0.3924646781789639,
+        "h": 0.3924646781789639
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/dc4c867863f37ae01e9ad5131576d32992ffd7cd4fc9b7e212d9a6786a652749.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/images/dc4c867863f37ae01e9ad5131576d32992ffd7cd4fc9b7e212d9a6786a652749.jpg"
+    },
+    {
+      "id": "el_0005",
+      "source_region_id": "r_0006",
+      "kind": "text",
+      "text": "GPU handles simulation-friendly pairs level by level; simulation-resistant pairs are pipelined to CPU SAT solvers in parallel.",
+      "bbox": {
+        "x": 0.7061092001569852,
+        "y": 2.4990188383045524,
+        "w": 8.634222919937207,
+        "h": 0.4905808477237049
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0006",
+      "source_region_id": "r_0008",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 0.7061092001569852,
+        "y": 3.1858320251177394,
+        "w": 8.290816326530612,
+        "h": 0.6868131868131868
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "table_body",
+        "region_type": "table"
+      },
+      "asset_path": "extracted/images/d1c87def4bae04a84f8e627558858f9af344d3737a80818a381605e2e142a1ca.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/images/d1c87def4bae04a84f8e627558858f9af344d3737a80818a381605e2e142a1ca.jpg"
+    },
+    {
+      "id": "el_0007",
+      "source_region_id": "r_0009",
+      "kind": "text",
+      "text": "Mode II",
+      "bbox": {
+        "x": 0.6570511153846147,
+        "y": 4.608516483516484,
+        "w": 0.5886970172684458,
+        "h": 0.3434065934065934
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0008",
+      "source_region_id": "r_0010",
+      "kind": "text",
+      "text": "Competitive Mode",
+      "bbox": {
+        "x": 1.4419804717425426,
+        "y": 4.5594583987441135,
+        "w": 3.188775510204082,
+        "h": 0.4415227629513344
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0009",
+      "source_region_id": "r_0012",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 4.826988321036106,
+        "y": 4.5594583987441135,
+        "w": 0.24529042386185246,
+        "h": 0.3924646781789639
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/2755da5b99aca5e4952b10b7f1d224e763dcb6e58469b52d484441d1c49294d4.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/images/2755da5b99aca5e4952b10b7f1d224e763dcb6e58469b52d484441d1c49294d4.jpg"
+    },
+    {
+      "id": "el_0010",
+      "source_region_id": "r_0013",
+      "kind": "text",
+      "text": "Both engines race on the same candidate pairs; result accepted from whichever finishes first — maximizes utilization when simulation stalls.",
+      "bbox": {
+        "x": 0.6570511153846147,
+        "y": 5.099097331240189,
+        "w": 8.339874411302983,
+        "h": 0.5396389324960754
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0011",
+      "source_region_id": "r_0015",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 0.7061092001569852,
+        "y": 5.785910518053376,
+        "w": 8.241758241758243,
+        "h": 0.5886970172684458
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "table_body",
+        "region_type": "table"
+      },
+      "asset_path": "extracted/images/eba846a0ac4b7f3992479b3e4aa32e02540516285825ff49502244f5fd027f19.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/images/eba846a0ac4b7f3992479b3e4aa32e02540516285825ff49502244f5fd027f19.jpg"
+    },
+    {
+      "id": "el_0012",
+      "source_region_id": "r_0017",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 0.9023415392464672,
+        "y": 6.521781789638933,
+        "w": 0.19623233908948196,
+        "h": 0.24529042386185246
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/7266a89648c6a1e6b7d6d37bc13a695d302c6b7129ed450cb7ba04300dbecd3b.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/images/7266a89648c6a1e6b7d6d37bc13a695d302c6b7129ed450cb7ba04300dbecd3b.jpg"
+    },
+    {
+      "id": "el_0013",
+      "source_region_id": "r_0018",
+      "kind": "text",
+      "text": "First-to-finish wins",
+      "bbox": {
+        "x": 1.1476319631083196,
+        "y": 6.521781789638933,
+        "w": 1.8151491365777082,
+        "h": 0.24529042386185246
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0014",
+      "source_region_id": "r_0019",
+      "kind": "text",
+      "text": "SAT solving",
+      "bbox": {
+        "x": 0.3136445219780213,
+        "y": 7.110478806907379,
+        "w": 0.9811616954474098,
+        "h": 0.24529042386185246
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0015",
+      "source_region_id": "r_0020",
+      "kind": "text",
+      "text": "Cut Generation",
+      "bbox": {
+        "x": 1.3929223869701721,
+        "y": 7.110478806907379,
+        "w": 1.2264521193092621,
+        "h": 0.19623233908948196
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0016",
+      "source_region_id": "r_0021",
+      "kind": "text",
+      "text": "- Checking",
+      "bbox": {
+        "x": 2.7665487605965455,
+        "y": 7.110478806907379,
+        "w": 0.8339874411302983,
+        "h": 0.19623233908948196
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0017",
+      "source_region_id": "r_0022",
+      "kind": "text",
+      "text": "Status Merge",
+      "bbox": {
+        "x": 3.6986523712715855,
+        "y": 7.110478806907379,
+        "w": 1.1283359497645213,
+        "h": 0.19623233908948196
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0018",
+      "source_region_id": "r_0023",
+      "kind": "text",
+      "text": "Idle",
+      "bbox": {
+        "x": 4.925104490580847,
+        "y": 7.110478806907379,
+        "w": 0.4905808477237049,
+        "h": 0.19623233908948196
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0019",
+      "source_region_id": "r_0025",
+      "kind": "text",
+      "text": "Mode Switching Logic",
+      "bbox": {
+        "x": 10.3214938155416,
+        "y": 2.0574960753532183,
+        "w": 2.6981946624803768,
+        "h": 0.3434065934065934
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0020",
+      "source_region_id": "r_0026",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 10.272435730769232,
+        "y": 2.548076923076923,
+        "w": 2.7472527472527473,
+        "h": 3.3359497645211933
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/38f911c34217a21fbed821a919e684f10977ed418d7ede01f55a026e27f172bc.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/images/38f911c34217a21fbed821a919e684f10977ed418d7ede01f55a026e27f172bc.jpg"
+    },
+    {
+      "id": "el_0021",
+      "source_region_id": "r_0027",
+      "kind": "text",
+      "text": "System starts in Mode I.",
+      "bbox": {
+        "x": 10.272435730769232,
+        "y": 6.031200941915228,
+        "w": 2.0604395604395607,
+        "h": 0.24529042386185246
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0022",
+      "source_region_id": "r_0028",
+      "kind": "text",
+      "text": "Switches adaptively based",
+      "bbox": {
+        "x": 10.272435730769232,
+        "y": 6.276491365777081,
+        "w": 2.3547880690737832,
+        "h": 0.24529042386185246
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0023",
+      "source_region_id": "r_0029",
+      "kind": "text",
+      "text": "whether the last pass disco",
+      "bbox": {
+        "x": 10.3214938155416,
+        "y": 6.521781789638933,
+        "w": 2.305729984301413,
+        "h": 0.24529042386185246
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0024",
+      "source_region_id": "r_0030",
+      "kind": "text",
+      "text": "new equivalences.",
+      "bbox": {
+        "x": 10.3214938155416,
+        "y": 6.767072213500785,
+        "w": 1.5698587127158556,
+        "h": 0.24529042386185246
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    }
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  }
+}
