@@ -63,38 +63,34 @@ def validate_slide_ir(slide_ir: dict[str, Any]) -> list[str]:
 
         kind = el.get("kind")
 
-        # bbox validation
-        bbox = el.get("bbox")
-        if isinstance(bbox, dict):
-            bx, by, bw, bh = (
-                float(bbox.get("x", 0)),
-                float(bbox.get("y", 0)),
-                float(bbox.get("w", 0)),
-                float(bbox.get("h", 0)),
-            )
-            if bw <= 0:
-                errors.append(f"element {eid}: bbox.w must be > 0")
-            if bh <= 0:
-                errors.append(f"element {eid}: bbox.h must be > 0")
-            if bx < -ASPECT_TOLERANCE:
-                errors.append(f"element {eid}: bbox.x ({bx}) < 0")
-            if by < -ASPECT_TOLERANCE:
-                errors.append(f"element {eid}: bbox.y ({by}) < 0")
-            if w > 0 and bx + bw > w + ASPECT_TOLERANCE:
-                errors.append(f"element {eid}: bbox out of slide right ({bx + bw:.4f} > {w})")
-            if h > 0 and by + bh > h + ASPECT_TOLERANCE:
-                errors.append(f"element {eid}: bbox out of slide bottom ({by + bh:.4f} > {h})")
+        # shape elements: line uses start/end, others use bbox
+        if kind == "shape":
+            shape_type = el.get("shape_type")
+            if not shape_type:
+                errors.append(f"element {eid}: shape element requires 'shape_type'")
+            if shape_type == "line":
+                start = el.get("start", {})
+                end_ = el.get("end", {})
+                sx, sy = float(start.get("x", 0)), float(start.get("y", 0))
+                ex, ey = float(end_.get("x", 0)), float(end_.get("y", 0))
+                if sx < -ASPECT_TOLERANCE or sy < -ASPECT_TOLERANCE:
+                    errors.append(f"element {eid}: line start out of bounds")
+                if ex > w + ASPECT_TOLERANCE or ey > h + ASPECT_TOLERANCE:
+                    errors.append(f"element {eid}: line end out of bounds")
+            else:
+                _check_bbox(errors, el, eid, w, h)
         else:
-            errors.append(f"element {eid or '?'}: 'bbox' must be a dict")
+            _check_bbox(errors, el, eid, w, h)
 
         # kind-specific checks
         if kind == "text":
-            text = el.get("text")
-            if not text:
+            if not el.get("text"):
                 errors.append(f"element {eid}: text element requires non-empty 'text'")
         elif kind == "image":
             if not (el.get("asset_path") or el.get("asset_abs_path")):
                 errors.append(f"element {eid}: image element requires 'asset_path' or 'asset_abs_path'")
+        elif kind == "shape":
+            pass  # already validated shape_type + bbox/start-end above
         else:
             errors.append(f"element {eid}: unknown kind {kind!r}")
 
@@ -104,6 +100,25 @@ def validate_slide_ir(slide_ir: dict[str, Any]) -> list[str]:
 # ---------------------------------------------------------------------------
 # Serialisation
 # ---------------------------------------------------------------------------
+
+
+def _check_bbox(errors: list[str], el: dict[str, Any], eid: str,
+                slide_w: float, slide_h: float) -> None:
+    """Validate bbox for non-line elements."""
+    bbox = el.get("bbox")
+    if not isinstance(bbox, dict):
+        errors.append(f"element {eid}: 'bbox' must be a dict")
+        return
+    bx = float(bbox.get("x", 0)); by = float(bbox.get("y", 0))
+    bw = float(bbox.get("w", 0)); bh = float(bbox.get("h", 0))
+    if bw <= 0: errors.append(f"element {eid}: bbox.w must be > 0")
+    if bh <= 0: errors.append(f"element {eid}: bbox.h must be > 0")
+    if bx < -ASPECT_TOLERANCE: errors.append(f"element {eid}: bbox.x ({bx}) < 0")
+    if by < -ASPECT_TOLERANCE: errors.append(f"element {eid}: bbox.y ({by}) < 0")
+    if slide_w > 0 and bx + bw > slide_w + ASPECT_TOLERANCE:
+        errors.append(f"element {eid}: bbox out of slide right ({bx+bw:.4f} > {slide_w})")
+    if slide_h > 0 and by + bh > slide_h + ASPECT_TOLERANCE:
+        errors.append(f"element {eid}: bbox out of slide bottom ({by+bh:.4f} > {slide_h})")
 
 
 def dump_slide_ir(slide_ir: dict[str, Any], output_path: Path) -> None:

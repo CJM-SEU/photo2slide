@@ -1,0 +1,286 @@
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox_px": [
+        15,
+        95,
+        640,
+        705
+      ],
+      "style": {
+        "fill_color": "#E8E8E8",
+        "line_color": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.3
+      },
+      "z_order": 1,
+      "confidence": 0.9,
+      "reason": "left panel containing AI Hardware Verification Context with numbered list"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox_px": [
+        655,
+        95,
+        1265,
+        385
+      ],
+      "style": {
+        "fill_color": "#E8E8E8",
+        "line_color": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.3
+      },
+      "z_order": 1,
+      "confidence": 0.9,
+      "reason": "top-right panel for Project Scope section"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox_px": [
+        655,
+        400,
+        1265,
+        705
+      ],
+      "style": {
+        "fill_color": "#FFF8E7",
+        "line_color": "#D4A574",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.9
+      },
+      "z_order": 2,
+      "confidence": 0.88,
+      "reason": "bottom-right highlighted panel with orange left border for Core Challenge"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        35,
+        155,
+        75,
+        195
+      ],
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "reason": "orange circular marker with number 1"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        35,
+        295,
+        75,
+        335
+      ],
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "reason": "orange circular marker with number 2"
+    },
+    {
+      "id": "vp_0006",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        35,
+        435,
+        75,
+        475
+      ],
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "reason": "orange circular marker with number 3"
+    },
+    {
+      "id": "vp_0007",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        35,
+        575,
+        75,
+        615
+      ],
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "reason": "orange circular marker with number 4"
+    },
+    {
+      "id": "vp_0008",
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "start_px": [
+        55,
+        195
+      ],
+      "end_px": [
+        55,
+        295
+      ],
+      "style": {
+        "fill_color": null,
+        "line_color": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "confidence": 0.75,
+      "reason": "vertical connecting line between marker 1 and 2"
+    },
+    {
+      "id": "vp_0009",
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "start_px": [
+        55,
+        335
+      ],
+      "end_px": [
+        55,
+        435
+      ],
+      "style": {
+        "fill_color": null,
+        "line_color": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "confidence": 0.75,
+      "reason": "vertical connecting line between marker 2 and 3"
+    },
+    {
+      "id": "vp_0010",
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "start_px": [
+        55,
+        475
+      ],
+      "end_px": [
+        55,
+        575
+      ],
+      "style": {
+        "fill_color": null,
+        "line_color": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "confidence": 0.75,
+      "reason": "vertical connecting line between marker 3 and 4"
+    },
+    {
+      "id": "vp_0011",
+      "primitive_type": "line",
+      "role": "divider",
+      "start_px": [
+        655,
+        385
+      ],
+      "end_px": [
+        1265,
+        385
+      ],
+      "style": {
+        "fill_color": null,
+        "line_color": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 3,
+      "confidence": 0.7,
+      "reason": "horizontal divider between top-right and bottom-right panels"
+    }
+  ],
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_border\",\n      \"bbox_px\": [15, 95, 640, 705],\n      \"style\": {\n        \"fill_color\": \"#E8E8E8\",\n        \"line_color\": \"#B8B8B8\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.3\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.90,\n      \"reason\": \"left panel containing AI Hardware Verification Context with numbered list\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_border\",\n      \"bbox_px\": [655, 95, 1265, 385],\n      \"style\": {\n        \"fill_color\": \"#E8E8E8\",\n        \"line_color\": \"#B8B8B8\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.3\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.90,\n      \"reason\": \"top-right panel for Project Scope section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_border\",\n      \"bbox_px\": [655, 400, 1265, 705],\n      \"style\": {\n        \"fill_color\": \"#FFF8E7\",\n        \"line_color\": \"#D4A574\",\n        \"line_width\": 2.0,\n        \"dash\": false,\n        \"opacity\": 0.9\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.88,\n      \"reason\": \"bottom-right highlighted panel with orange left border for Core Challenge\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [35, 155, 75, 195],\n      \"style\": {\n        \"fill_color\": \"#F5A623\",\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 10,\n      \"confidence\": 0.92,\n      \"reason\": \"orange circular marker with number 1\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [35, 295, 75, 335],\n      \"style\": {\n        \"fill_color\": \"#F5A623\",\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 10,\n      \"confidence\": 0.92,\n      \"reason\": \"orange circular marker with number 2\"\n    },\n    {\n      \"id\": \"vp_0006\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [35, 435, 75, 475],\n      \"style\": {\n        \"fill_color\": \"#F5A623\",\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 10,\n      \"confidence\": 0.92,\n      \"reason\": \"orange circular marker with number 3\"\n    },\n    {\n      \"id\": \"vp_0007\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [35, 575, 75, 615],\n      \"style\": {\n        \"fill_color\": \"#F5A623\",\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 10,\n      \"confidence\": 0.92,\n      \"reason\": \"orange circular marker with number 4\"\n    },\n    {\n      \"id\": \"vp_0008\",\n      \"primitive_type\": \"line\",\n      \"role\": \"vertical_rule\",\n      \"start_px\": [55, 195],\n      \"end_px\": [55, 295],\n      \"style\": {\n        \"fill_color\": null,\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 2.0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 5,\n      \"confidence\": 0.75,\n      \"reason\": \"vertical connecting line between marker 1 and 2\"\n    },\n    {\n      \"id\": \"vp_0009\",\n      \"primitive_type\": \"line\",\n      \"role\": \"vertical_rule\",\n      \"start_px\": [55, 335],\n      \"end_px\": [55, 435],\n      \"style\": {\n        \"fill_color\": null,\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 2.0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 5,\n      \"confidence\": 0.75,\n      \"reason\": \"vertical connecting line between marker 2 and 3\"\n    },\n    {\n      \"id\": \"vp_0010\",\n      \"primitive_type\": \"line\",\n      \"role\": \"vertical_rule\",\n      \"start_px\": [55, 475],\n      \"end_px\": [55, 575],\n      \"style\": {\n        \"fill_color\": null,\n        \"line_color\": \"#F5A623\",\n        \"line_width\": 2.0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 5,\n      \"confidence\": 0.75,\n      \"reason\": \"vertical connecting line between marker 3 and 4\"\n    },\n    {\n      \"id\": \"vp_0011\",\n      \"primitive_type\": \"line\",\n      \"role\": \"divider\",\n      \"start_px\": [655, 385],\n      \"end_px\": [1265, 385],\n      \"style\": {\n        \"fill_color\": null,\n        \"line_color\": \"#B8B8B8\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.5\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.70,\n      \"reason\": \"horizontal divider between top-right and bottom-right panels\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 31044.22,
+  "_vlm_response": {
+    "status_code": 200,
+    "headers": {
+      "Date": "Wed, 10 Jun 2026 21:02:46 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Vary": "Accept-Encoding, Origin",
+      "Msh-Context-Cache-Token-Saved": "1637",
+      "Msh-Gid": "free",
+      "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
+      "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
+      "Msh-Request-Id": "aa76c15c-650f-11f1-a5b9-7aa66357c4f1",
+      "Msh-Trace-Mode": "on",
+      "Msh-Uid": "d8honagg95gl6p1k7650",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Content-Encoding": "gzip"
+    },
+    "model": "kimi-k2.5",
+    "provider": "kimi",
+    "usage": {
+      "prompt_tokens": 1637,
+      "completion_tokens": 1525,
+      "total_tokens": 3162,
+      "cached_tokens": 1637,
+      "prompt_tokens_details": {
+        "cached_tokens": 1637
+      }
+    },
+    "id": "chatcmpl-6a29d0dadd10a3dbc08cad02",
+    "message_summary": {
+      "role": "assistant",
+      "content_length": 4769,
+      "reasoning_length": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+```json
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {"width": 1280, "height": 720},
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "section_header_bg",
+      "bbox_px": [0, 0, 1280, 80],
+      "style": {
+        "fill_color": "#6B5B95",
+        "line_color": "#6B5B95",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple header bar spanning full width at top"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "panel_border",
+      "bbox_px": [50, 180, 620, 420],
+      "style": {
+        "fill_color": "transparent",
+        "line_color": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.88,
+      "reason": "rounded border around Impr. 1 panel with diagram"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "panel_border",
+      "bbox_px": [660, 180, 1230, 420],
+      "style": {
+        "fill_color": "transparent",
+        "line_color": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.88,
+      "reason": "rounded border around Impr. 3 panel with memory diagram"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "roundRect",
+      "role": "panel_border",
+      "bbox_px": [50, 440, 620, 680],
+      "style": {
+        "fill_color": "transparent",
+        "line_color": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.88,
+      "reason": "rounded border around Impr. 2 panel with bullet points"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "roundRect",
+      "role": "panel_border",
+      "bbox_px": [660, 440, 1230, 680],
+      "style": {
+        "fill_color": "transparent",
+        "line_color": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.88,
+      "reason": "rounded border around Impr. 4 panel with bullet points"
+    },
+    {
+      "id": "vp_0006",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox_px": [70, 340, 290, 400],
+      "style": {
+        "fill_color": "#C4A77D",
+        "line_color": "#C4A77D",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.75,
+      "reason": "tan/beige background block in Previous work diagram"
+    },
+    {
+      "id": "vp_0007",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox_px": [380, 340, 600, 400],
+      "style": {
+        "fill_color": "#C4A77D",
+        "line_color": "#C4A77D",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.75,
+      "reason": "tan/beige background block in Ours diagram"
+    },
+    {
+      "id": "vp_0008",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox_px": [680, 220, 780, 260],
+      "style": {
+        "fill_color": "#5B7C99",
+        "line_color": "#5B7C99",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.80,
+      "reason": "blue unallocated memory block in memory pool diagram"
+    },
+    {
+      "id": "vp_0009",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox_px": [680, 380, 730, 420],
+      "style": {
+        "fill_color": "#5B7C99",
+        "line_color": "#5B7C99",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.80,
+      "reason": "blue unallocated legend block"
+    },
+    {
+      "id": "vp_0010",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox_px": [680, 430, 730, 470],
+      "style": {
+        "fill_color": "#C4A77D",
+        "line_color": "#C4A77D",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.80,
+      "reason": "tan active legend block"
+    },
+    {
+      "id": "vp_0011",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox_px": [680, 480, 730, 520],
+      "style": {
+        "fill_color": "#9B9B9B",
+        "line_color": "#9B9B9B",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.80,
+      "reason": "gray inactive legend block"
+    },
+    {
+      "id": "vp_0012",
+      "primitive_type": "line",
+      "role": "divider",
+      "start_px": [640, 180],
+      "end_px": [640, 680],
+      "style": {
+        "fill_color": "transparent",
+        "line_color": "#4A4A4A",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 4,
+      "confidence": 0.70,
+      "reason": "implied vertical division between left and right column panels"
+    }
+  ]
+}
+```

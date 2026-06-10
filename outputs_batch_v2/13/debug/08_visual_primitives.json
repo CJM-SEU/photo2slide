@@ -1,0 +1,264 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "13",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "section_header_bg",
+      "style": {
+        "fill_color": "#6366F1",
+        "line_color": "#6366F1",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 0.95,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "purple header bar spanning full width",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          0,
+          0,
+          1280,
+          85
+        ]
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8854
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "style": {
+        "fill_color": "#E0F2FE",
+        "line_color": "#E0F2FE",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 0,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue background area behind Cooperative Mode section",
+        "vlm_id": "vp_0002",
+        "bbox_px": [
+          40,
+          160,
+          750,
+          380
+        ]
+      },
+      "bbox": {
+        "x": 0.4167,
+        "y": 1.6667,
+        "w": 7.3958,
+        "h": 2.2917
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "style": {
+        "fill_color": "#E0F2FE",
+        "line_color": "#E0F2FE",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 0,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue background area behind Competitive Mode section",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          40,
+          420,
+          750,
+          640
+        ]
+      },
+      "bbox": {
+        "x": 0.4167,
+        "y": 4.375,
+        "w": 7.3958,
+        "h": 2.2917
+      },
+      "id": "vp_0003"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#84CC16",
+        "line_color": "#84CC16",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "green rounded pill label with 'Mode I' text",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          55,
+          195,
+          105,
+          225
+        ]
+      },
+      "bbox": {
+        "x": 0.5729,
+        "y": 2.0312,
+        "w": 0.5208,
+        "h": 0.3125
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#3B82F6",
+        "line_color": "#3B82F6",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "blue rounded pill label with 'Mode II' text",
+        "vlm_id": "vp_0005",
+        "bbox_px": [
+          55,
+          455,
+          105,
+          485
+        ]
+      },
+      "bbox": {
+        "x": 0.5729,
+        "y": 4.7396,
+        "w": 0.5208,
+        "h": 0.3125
+      },
+      "id": "vp_0005"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "style": {
+        "fill_color": "#84CC16",
+        "line_color": "#84CC16",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 0.8,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "green rounded rectangle for Cooperative (Mode I) in switching logic",
+        "vlm_id": "vp_0006",
+        "bbox_px": [
+          860,
+          260,
+          1000,
+          340
+        ]
+      },
+      "bbox": {
+        "x": 8.9583,
+        "y": 2.7083,
+        "w": 1.4583,
+        "h": 0.8333
+      },
+      "id": "vp_0006"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "style": {
+        "fill_color": "#3B82F6",
+        "line_color": "#3B82F6",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 0.8,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "blue rounded rectangle for Competitive (Mode II) in switching logic",
+        "vlm_id": "vp_0007",
+        "bbox_px": [
+          860,
+          500,
+          1000,
+          580
+        ]
+      },
+      "bbox": {
+        "x": 8.9583,
+        "y": 5.2083,
+        "w": 1.4583,
+        "h": 0.8333
+      },
+      "id": "vp_0007"
+    },
+    {
+      "primitive_type": "line",
+      "role": "divider",
+      "style": {
+        "fill_color": null,
+        "line_color": "#BFDBFE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 5,
+      "confidence": 0.7,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "subtle vertical divider between left content and right switching logic panel",
+        "vlm_id": "vp_0008",
+        "start_px": [
+          780,
+          120
+        ],
+        "end_px": [
+          780,
+          680
+        ]
+      },
+      "start": {
+        "x": 8.125,
+        "y": 1.25
+      },
+      "end": {
+        "x": 8.125,
+        "y": 7.0833
+      },
+      "id": "vp_0008"
+    }
+  ]
+}

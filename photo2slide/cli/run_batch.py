@@ -144,7 +144,7 @@ def main(argv: list[str] | None = None) -> int:
         "quality_flags",
         "structure_score", "visual_score",
         "phase0_duration_ms", "phase1_duration_ms", "phase2_duration_ms",
-        "phase3_duration_ms", "phase4_duration_ms", "duration_ms",
+        "phase3_duration_ms", "phase4_eval_duration_ms", "duration_ms",
         "slow_phase", "slow_phase_duration_ms",
         "first_failed_phase", "error_message",
         "output_dir", "pptx_path", "pipeline_report_path",

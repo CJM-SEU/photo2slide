@@ -1,0 +1,217 @@
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "section_header_bg",
+      "bbox_px": [
+        0,
+        0,
+        1280,
+        85
+      ],
+      "style": {
+        "fill_color": "#6366F1",
+        "line_color": "#6366F1",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple header bar spanning full width"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "bbox_px": [
+        40,
+        160,
+        750,
+        380
+      ],
+      "style": {
+        "fill_color": "#E0F2FE",
+        "line_color": "#E0F2FE",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 2,
+      "confidence": 0.75,
+      "reason": "light blue background area behind Cooperative Mode section"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "bbox_px": [
+        40,
+        420,
+        750,
+        640
+      ],
+      "style": {
+        "fill_color": "#E0F2FE",
+        "line_color": "#E0F2FE",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 2,
+      "confidence": 0.75,
+      "reason": "light blue background area behind Competitive Mode section"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "roundRect",
+      "role": "number_marker",
+      "bbox_px": [
+        55,
+        195,
+        105,
+        225
+      ],
+      "style": {
+        "fill_color": "#84CC16",
+        "line_color": "#84CC16",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.85,
+      "reason": "green rounded pill label with 'Mode I' text"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "roundRect",
+      "role": "number_marker",
+      "bbox_px": [
+        55,
+        455,
+        105,
+        485
+      ],
+      "style": {
+        "fill_color": "#3B82F6",
+        "line_color": "#3B82F6",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.85,
+      "reason": "blue rounded pill label with 'Mode II' text"
+    },
+    {
+      "id": "vp_0006",
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "bbox_px": [
+        860,
+        260,
+        1000,
+        340
+      ],
+      "style": {
+        "fill_color": "#84CC16",
+        "line_color": "#84CC16",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.8,
+      "reason": "green rounded rectangle for Cooperative (Mode I) in switching logic"
+    },
+    {
+      "id": "vp_0007",
+      "primitive_type": "roundRect",
+      "role": "background_block",
+      "bbox_px": [
+        860,
+        500,
+        1000,
+        580
+      ],
+      "style": {
+        "fill_color": "#3B82F6",
+        "line_color": "#3B82F6",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 0.8,
+      "reason": "blue rounded rectangle for Competitive (Mode II) in switching logic"
+    },
+    {
+      "id": "vp_0008",
+      "primitive_type": "line",
+      "role": "divider",
+      "start_px": [
+        780,
+        120
+      ],
+      "end_px": [
+        780,
+        680
+      ],
+      "style": {
+        "fill_color": null,
+        "line_color": "#BFDBFE",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 3,
+      "confidence": 0.7,
+      "reason": "subtle vertical divider between left content and right switching logic panel"
+    }
+  ],
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"section_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 85],\n      \"style\": {\n        \"fill_color\": \"#6366F1\",\n        \"line_color\": \"#6366F1\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple header bar spanning full width\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"background_block\",\n      \"bbox_px\": [40, 160, 750, 380],\n      \"style\": {\n        \"fill_color\": \"#E0F2FE\",\n        \"line_color\": \"#E0F2FE\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue background area behind Cooperative Mode section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"background_block\",\n      \"bbox_px\": [40, 420, 750, 640],\n      \"style\": {\n        \"fill_color\": \"#E0F2FE\",\n        \"line_color\": \"#E0F2FE\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue background area behind Competitive Mode section\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [55, 195, 105, 225],\n      \"style\": {\n        \"fill_color\": \"#84CC16\",\n        \"line_color\": \"#84CC16\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 10,\n      \"confidence\": 0.85,\n      \"reason\": \"green rounded pill label with 'Mode I' text\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [55, 455, 105, 485],\n      \"style\": {\n        \"fill_color\": \"#3B82F6\",\n        \"line_color\": \"#3B82F6\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 10,\n      \"confidence\": 0.85,\n      \"reason\": \"blue rounded pill label with 'Mode II' text\"\n    },\n    {\n      \"id\": \"vp_0006\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"background_block\",\n      \"bbox_px\": [860, 260, 1000, 340],\n      \"style\": {\n        \"fill_color\": \"#84CC16\",\n        \"line_color\": \"#84CC16\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 5,\n      \"confidence\": 0.80,\n      \"reason\": \"green rounded rectangle for Cooperative (Mode I) in switching logic\"\n    },\n    {\n      \"id\": \"vp_0007\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"background_block\",\n      \"bbox_px\": [860, 500, 1000, 580],\n      \"style\": {\n        \"fill_color\": \"#3B82F6\",\n        \"line_color\": \"#3B82F6\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 5,\n      \"confidence\": 0.80,\n      \"reason\": \"blue rounded rectangle for Competitive (Mode II) in switching logic\"\n    },\n    {\n      \"id\": \"vp_0008\",\n      \"primitive_type\": \"line\",\n      \"role\": \"divider\",\n      \"start_px\": [780, 120],\n      \"end_px\": [780, 680],\n      \"style\": {\n        \"fill_color\": null,\n        \"line_color\": \"#BFDBFE\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.5\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.70,\n      \"reason\": \"subtle vertical divider between left content and right switching logic panel\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 24158.48,
+  "_vlm_response": {
+    "status_code": 200,
+    "headers": {
+      "Date": "Wed, 10 Jun 2026 21:03:42 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Vary": "Accept-Encoding, Origin",
+      "Msh-Context-Cache-Token-Saved": "1637",
+      "Msh-Gid": "free",
+      "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
+      "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
+      "Msh-Request-Id": "cf94df1f-650f-11f1-a5b9-7aa66357c4f1",
+      "Msh-Trace-Mode": "on",
+      "Msh-Uid": "d8honagg95gl6p1k7650",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Content-Encoding": "gzip"
+    },
+    "model": "kimi-k2.5",
+    "provider": "kimi",
+    "usage": {
+      "prompt_tokens": 1637,
+      "completion_tokens": 1123,
+      "total_tokens": 2760,
+      "cached_tokens": 1637,
+      "prompt_tokens_details": {
+        "cached_tokens": 1637
+      }
+    },
+    "id": "chatcmpl-6a29d118dd10a3dbc08cad1e",
+    "message_summary": {
+      "role": "assistant",
+      "content_length": 3573,
+      "reasoning_length": 0
+    }
+  }
+}

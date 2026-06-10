@@ -1,18 +1,18 @@
-{"step": "phase1", "event": "start", "level": "info", "manifest": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/manifest.json", "output": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/debug/01_raw_regions.json", "ts": "2026-06-11T01:37:21.463", "phase": "phase1"}
-{"step": "load_manifest", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.464", "phase": "phase1"}
-{"step": "load_manifest", "event": "end", "level": "info", "ts": "2026-06-11T01:37:21.464", "phase": "phase1"}
-{"step": "resolve_layout_json", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.464", "phase": "phase1"}
-{"step": "resolve_layout_json", "event": "end", "level": "info", "path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/layout.json", "ts": "2026-06-11T01:37:21.464", "phase": "phase1"}
-{"step": "load_layout_json", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.464", "phase": "phase1"}
-{"step": "load_layout_json", "event": "end", "level": "info", "ts": "2026-06-11T01:37:21.465", "phase": "phase1"}
-{"step": "convert_regions", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.465", "phase": "phase1"}
-{"step": "convert_regions", "event": "end", "level": "info", "count": 30, "ts": "2026-06-11T01:37:21.469", "phase": "phase1"}
-{"step": "write_regions", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.469", "phase": "phase1"}
-{"step": "write_regions", "event": "end", "level": "info", "path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/debug/01_raw_regions.json", "ts": "2026-06-11T01:37:21.469", "phase": "phase1"}
-{"step": "draw_raw_bboxes", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.470", "phase": "phase1"}
-{"step": "draw_raw_bboxes", "event": "end", "level": "info", "ts": "2026-06-11T01:37:21.668", "phase": "phase1"}
-{"step": "write_stats", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.668", "phase": "phase1"}
-{"step": "write_stats", "event": "end", "level": "info", "ts": "2026-06-11T01:37:21.669", "phase": "phase1"}
-{"step": "write_warnings", "event": "start", "level": "info", "ts": "2026-06-11T01:37:21.669", "phase": "phase1"}
-{"step": "write_warnings", "event": "end", "level": "info", "count": 0, "ts": "2026-06-11T01:37:21.669", "phase": "phase1"}
-{"step": "phase1", "event": "end", "level": "info", "duration_ms": 206.18, "ok": true, "regions": 30, "ts": "2026-06-11T01:37:21.670", "phase": "phase1"}
+{"step": "phase1", "event": "start", "level": "info", "manifest": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/manifest.json", "output": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/debug/01_raw_regions.json", "ts": "2026-06-11T04:30:12.153", "phase": "phase1"}
+{"step": "load_manifest", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.153", "phase": "phase1"}
+{"step": "load_manifest", "event": "end", "level": "info", "ts": "2026-06-11T04:30:12.153", "phase": "phase1"}
+{"step": "resolve_layout_json", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.153", "phase": "phase1"}
+{"step": "resolve_layout_json", "event": "end", "level": "info", "path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/mineru/13/extracted/layout.json", "ts": "2026-06-11T04:30:12.153", "phase": "phase1"}
+{"step": "load_layout_json", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.153", "phase": "phase1"}
+{"step": "load_layout_json", "event": "end", "level": "info", "ts": "2026-06-11T04:30:12.154", "phase": "phase1"}
+{"step": "convert_regions", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.154", "phase": "phase1"}
+{"step": "convert_regions", "event": "end", "level": "info", "count": 30, "ts": "2026-06-11T04:30:12.155", "phase": "phase1"}
+{"step": "write_regions", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.155", "phase": "phase1"}
+{"step": "write_regions", "event": "end", "level": "info", "path": "/Users/mac/Desktop/P2S/outputs_batch_v2/13/debug/01_raw_regions.json", "ts": "2026-06-11T04:30:12.155", "phase": "phase1"}
+{"step": "draw_raw_bboxes", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.155", "phase": "phase1"}
+{"step": "draw_raw_bboxes", "event": "end", "level": "info", "ts": "2026-06-11T04:30:12.434", "phase": "phase1"}
+{"step": "write_stats", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.434", "phase": "phase1"}
+{"step": "write_stats", "event": "end", "level": "info", "ts": "2026-06-11T04:30:12.435", "phase": "phase1"}
+{"step": "write_warnings", "event": "start", "level": "info", "ts": "2026-06-11T04:30:12.435", "phase": "phase1"}
+{"step": "write_warnings", "event": "end", "level": "info", "count": 0, "ts": "2026-06-11T04:30:12.435", "phase": "phase1"}
+{"step": "phase1", "event": "end", "level": "info", "duration_ms": 282.46, "ok": true, "regions": 30, "ts": "2026-06-11T04:30:12.435", "phase": "phase1"}

@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "input_image": "Raw_photos/3.jpeg",
+  "output_size": [
+    1280,
+    720
+  ],
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "warnings": [],
+  "input_image_size": [
+    1024,
+    768
+  ],
+  "mapping_source": "phase2_crop_info",
+  "mapping": {
+    "page_size": [
+      368.0,
+      276.0
+    ],
+    "content_bbox_mineru": [
+      1.2199999999999998,
+      83.5,
+      353.78,
+      265.5
+    ],
+    "content_width": 352.55999999999995,
+    "content_height": 182.0
+  },
+  "output_image": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/08_vlm_input_slide.png",
+  "overlay_image": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/08_vlm_input_slide_with_boxes.png",
+  "bbox_overlay_count": 16
+}

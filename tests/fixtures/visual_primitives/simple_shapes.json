@@ -1,0 +1,114 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "fixture_simple_shapes",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "id": "vp_rect_border",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {"x": 0.8, "y": 1.0, "w": 3.5, "h": 2.0},
+      "style": {
+        "fill_color": null,
+        "line_color": "#D9A300",
+        "line_width": 1.2,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 1.0,
+      "source": "manual_fixture",
+      "metadata": {}
+    },
+    {
+      "id": "vp_rect_filled",
+      "primitive_type": "rect",
+      "role": "background_block",
+      "bbox": {"x": 4.6, "y": 1.0, "w": 3.5, "h": 2.0},
+      "style": {
+        "fill_color": "#FFF2CC",
+        "line_color": "#D6B656",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 1.0,
+      "source": "manual_fixture",
+      "metadata": {}
+    },
+    {
+      "id": "vp_round_rect",
+      "primitive_type": "roundRect",
+      "role": "callout_box",
+      "bbox": {"x": 8.4, "y": 1.0, "w": 3.5, "h": 2.0},
+      "style": {
+        "fill_color": "#E2F0D9",
+        "line_color": "#70AD47",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 1.0,
+      "source": "manual_fixture",
+      "metadata": {}
+    },
+    {
+      "id": "vp_ellipse",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox": {"x": 1.0, "y": 4.0, "w": 0.4, "h": 0.4},
+      "style": {
+        "fill_color": "#F2C94C",
+        "line_color": "#F2C94C",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 1.0,
+      "source": "manual_fixture",
+      "metadata": {}
+    },
+    {
+      "id": "vp_solid_line",
+      "primitive_type": "line",
+      "role": "divider",
+      "start": {"x": 2.0, "y": 4.2},
+      "end": {"x": 6.0, "y": 4.2},
+      "style": {
+        "line_color": "#333333",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 1.0,
+      "source": "manual_fixture",
+      "metadata": {}
+    },
+    {
+      "id": "vp_dashed_line",
+      "primitive_type": "line",
+      "role": "dashed_divider",
+      "start": {"x": 2.0, "y": 4.8},
+      "end": {"x": 6.0, "y": 4.8},
+      "style": {
+        "line_color": "#666666",
+        "line_width": 1.0,
+        "dash": true,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "confidence": 1.0,
+      "source": "manual_fixture",
+      "metadata": {}
+    }
+  ]
+}

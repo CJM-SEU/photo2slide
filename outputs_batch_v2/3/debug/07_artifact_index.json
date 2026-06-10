@@ -63,7 +63,7 @@
       "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/06_render_report.json",
       "path": "debug/06_render_report.json",
       "exists": true,
-      "size_bytes": 14052
+      "size_bytes": 14231
     },
     {
       "name": "pptx_elements",
@@ -95,7 +95,7 @@
       "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/07_pipeline_report.json",
       "path": "debug/07_pipeline_report.json",
       "exists": true,
-      "size_bytes": 3866
+      "size_bytes": 3881
     },
     {
       "name": "eval_report",

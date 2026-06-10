@@ -1,0 +1,713 @@
+{
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch",
+    "aspect_ratio": "16:9",
+    "coord_system": "slide_inch",
+    "source": {
+      "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/mineru/3/manifest.json",
+      "regions_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/01_raw_regions.json",
+      "page_size": [
+        368.0,
+        276.0
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "content_bbox_mineru": [
+        1.2199999999999998,
+        83.5,
+        353.78,
+        265.5
+      ]
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "elements": [
+    {
+      "id": "el_shape_rect_0000",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0001",
+      "style": {
+        "fill": "#E8E8E8",
+        "line": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.3
+      },
+      "z_order": 1,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0001",
+        "primitive_type": "rect",
+        "role": "panel_border",
+        "confidence": 0.9
+      },
+      "bbox": {
+        "x": 0.1562,
+        "y": 0.9896,
+        "w": 6.5104,
+        "h": 6.3542
+      }
+    },
+    {
+      "id": "el_shape_rect_0001",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0002",
+      "style": {
+        "fill": "#E8E8E8",
+        "line": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.3
+      },
+      "z_order": 1,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0002",
+        "primitive_type": "rect",
+        "role": "panel_border",
+        "confidence": 0.9
+      },
+      "bbox": {
+        "x": 6.8229,
+        "y": 0.9896,
+        "w": 6.3542,
+        "h": 3.0208
+      }
+    },
+    {
+      "id": "el_shape_rect_0002",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0003",
+      "style": {
+        "fill": "#FFF8E7",
+        "line": "#D4A574",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.9
+      },
+      "z_order": 2,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0003",
+        "primitive_type": "rect",
+        "role": "panel_border",
+        "confidence": 0.88
+      },
+      "bbox": {
+        "x": 6.8229,
+        "y": 4.1667,
+        "w": 6.3542,
+        "h": 3.1771
+      }
+    },
+    {
+      "id": "el_shape_line_0007",
+      "kind": "shape",
+      "shape_type": "line",
+      "source_region_id": "vp_0008",
+      "style": {
+        "fill": null,
+        "line": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0008",
+        "primitive_type": "line",
+        "role": "vertical_rule",
+        "confidence": 0.75
+      },
+      "start": {
+        "x": 0.5729,
+        "y": 2.0312
+      },
+      "end": {
+        "x": 0.5729,
+        "y": 3.0729
+      }
+    },
+    {
+      "id": "el_shape_line_0008",
+      "kind": "shape",
+      "shape_type": "line",
+      "source_region_id": "vp_0009",
+      "style": {
+        "fill": null,
+        "line": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0009",
+        "primitive_type": "line",
+        "role": "vertical_rule",
+        "confidence": 0.75
+      },
+      "start": {
+        "x": 0.5729,
+        "y": 3.4896
+      },
+      "end": {
+        "x": 0.5729,
+        "y": 4.5312
+      }
+    },
+    {
+      "id": "el_shape_line_0009",
+      "kind": "shape",
+      "shape_type": "line",
+      "source_region_id": "vp_0010",
+      "style": {
+        "fill": null,
+        "line": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0010",
+        "primitive_type": "line",
+        "role": "vertical_rule",
+        "confidence": 0.75
+      },
+      "start": {
+        "x": 0.5729,
+        "y": 4.9479
+      },
+      "end": {
+        "x": 0.5729,
+        "y": 5.9896
+      }
+    },
+    {
+      "id": "el_shape_line_0010",
+      "kind": "shape",
+      "shape_type": "line",
+      "source_region_id": "vp_0011",
+      "style": {
+        "fill": null,
+        "line": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0011",
+        "primitive_type": "line",
+        "role": "divider",
+        "confidence": 0.7
+      },
+      "start": {
+        "x": 6.8229,
+        "y": 4.0104
+      },
+      "end": {
+        "x": 13.1771,
+        "y": 4.0104
+      }
+    },
+    {
+      "id": "el_shape_ellipse_0003",
+      "kind": "shape",
+      "shape_type": "ellipse",
+      "source_region_id": "vp_0004",
+      "style": {
+        "fill": "#F5A623",
+        "line": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0004",
+        "primitive_type": "ellipse",
+        "role": "number_marker",
+        "confidence": 0.92
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 1.6146,
+        "w": 0.4167,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_ellipse_0004",
+      "kind": "shape",
+      "shape_type": "ellipse",
+      "source_region_id": "vp_0005",
+      "style": {
+        "fill": "#F5A623",
+        "line": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0005",
+        "primitive_type": "ellipse",
+        "role": "number_marker",
+        "confidence": 0.92
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 3.0729,
+        "w": 0.4167,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_ellipse_0005",
+      "kind": "shape",
+      "shape_type": "ellipse",
+      "source_region_id": "vp_0006",
+      "style": {
+        "fill": "#F5A623",
+        "line": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0006",
+        "primitive_type": "ellipse",
+        "role": "number_marker",
+        "confidence": 0.92
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 4.5312,
+        "w": 0.4167,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_ellipse_0006",
+      "kind": "shape",
+      "shape_type": "ellipse",
+      "source_region_id": "vp_0007",
+      "style": {
+        "fill": "#F5A623",
+        "line": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0007",
+        "primitive_type": "ellipse",
+        "role": "number_marker",
+        "confidence": 0.92
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 5.9896,
+        "w": 0.4167,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_0001",
+      "source_region_id": "r_0001",
+      "kind": "text",
+      "text": "Background & Motivation",
+      "bbox": {
+        "x": 0.25641025000000006,
+        "y": 0.44087066740412906,
+        "w": 3.5171317477876114,
+        "h": 0.3403675884955753
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0002",
+      "source_region_id": "r_0002",
+      "kind": "text",
+      "text": "AI Hardware Verification Context",
+      "bbox": {
+        "x": 0.4076847337758113,
+        "y": 1.1594244653392325,
+        "w": 4.084411061946903,
+        "h": 0.30254896755162247
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0003",
+      "source_region_id": "r_0004",
+      "kind": "text",
+      "text": "① Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8",
+      "bbox": {
+        "x": 0.4076847337758113,
+        "y": 1.5376106747787606,
+        "w": 5.105513827433629,
+        "h": 0.7185537979351033
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0004",
+      "source_region_id": "r_0005",
+      "kind": "text",
+      "text": "② PPA optimization → Wallace trees, custom FPx format",
+      "bbox": {
+        "x": 0.3698661128318585,
+        "y": 2.861262407817109,
+        "w": 5.597155899705016,
+        "h": 0.6807351769911506
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0005",
+      "source_region_id": "r_0006",
+      "kind": "text",
+      "text": "③ JasperGold C2RTL: exhaustive formal equivalence: RTL ↔ C model",
+      "bbox": {
+        "x": 0.3698661128318585,
+        "y": 4.184914140855457,
+        "w": 4.916420722713865,
+        "h": 0.7185537979351033
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0006",
+      "source_region_id": "r_0007",
+      "kind": "text",
+      "text": "4 Structural heterogeneity → state explosion → inconclusive",
+      "bbox": {
+        "x": 0.3320474918879057,
+        "y": 5.508565873893805,
+        "w": 6.013160730088496,
+        "h": 0.7185537979351033
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0007",
+      "source_region_id": "r_0008",
+      "kind": "text",
+      "text": "Project Scope — Two MPE Generations",
+      "bbox": {
+        "x": 7.1393992617994115,
+        "y": 1.1216058443952797,
+        "w": 4.878602101769912,
+        "h": 0.3403675884955753
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0008",
+      "source_region_id": "r_0009",
+      "kind": "text",
+      "text": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)",
+      "bbox": {
+        "x": 7.1393992617994115,
+        "y": 1.5376106747787606,
+        "w": 5.937523488200591,
+        "h": 0.6807351769911506
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0009",
+      "source_region_id": "r_0010",
+      "kind": "text",
+      "text": "Project 2: All features at doubled lane count",
+      "bbox": {
+        "x": 7.1393992617994115,
+        "y": 2.2939830936578165,
+        "w": 5.672793141592921,
+        "h": 0.4160048303834809
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0010",
+      "source_region_id": "r_0011",
+      "kind": "text",
+      "text": "Total: 17 features; all challenging ones inconclusive before optimization",
+      "bbox": {
+        "x": 7.1393992617994115,
+        "y": 2.9368996497050146,
+        "w": 5.483700036873158,
+        "h": 0.7185537979351033
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0011",
+      "source_region_id": "r_0012",
+      "kind": "text",
+      "text": "4 Core Challenge: The Verification Gap",
+      "bbox": {
+        "x": 7.25285512463127,
+        "y": 4.071458278023599,
+        "w": 5.105513827433629,
+        "h": 0.4160048303834809
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0012",
+      "source_region_id": "r_0013",
+      "kind": "text",
+      "text": "RTL: Wallace trees · custom FPx",
+      "bbox": {
+        "x": 7.215036503687317,
+        "y": 4.865649317846608,
+        "w": 3.8953179572271392,
+        "h": 0.30254896755162247
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0013",
+      "source_region_id": "r_0014",
+      "kind": "text",
+      "text": "C model: clean IEEE 754 step-by-step",
+      "bbox": {
+        "x": 7.215036503687317,
+        "y": 5.2438355272861354,
+        "w": 4.57605313421829,
+        "h": 0.3403675884955753
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0014",
+      "source_region_id": "r_0016",
+      "kind": "text",
+      "text": "→ No automatic equivalence mapping",
+      "bbox": {
+        "x": 7.215036503687317,
+        "y": 6.000207946165192,
+        "w": 4.765146238938054,
+        "h": 0.3403675884955753
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0015",
+      "source_region_id": "r_0017",
+      "kind": "text",
+      "text": "→ State space explosion",
+      "bbox": {
+        "x": 7.215036503687317,
+        "y": 6.37839415560472,
+        "w": 3.0254896755162246,
+        "h": 0.30254896755162247
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0016",
+      "source_region_id": "r_0018",
+      "kind": "text",
+      "text": "→Timeout (>120h)",
+      "bbox": {
+        "x": 7.215036503687317,
+        "y": 6.718761744100296,
+        "w": 2.4203917404129798,
+        "h": 0.3403675884955753
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    }
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "metadata": {
+    "phase5a_visual_primitives_applied": true
+  }
+}

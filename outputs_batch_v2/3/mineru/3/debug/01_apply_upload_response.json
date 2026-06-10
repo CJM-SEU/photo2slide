@@ -1,11 +1,11 @@
 {
   "code": 0,
   "msg": "ok",
-  "trace_id": "75c6e46752c8a0c8fa028e91b7d62105",
+  "trace_id": "e213250001e59cef976b235016e06b50",
   "data": {
-    "batch_id": "eb3bb324-a2f0-49ed-896e-d663b8675487",
+    "batch_id": "17f009dd-6aab-4526-b35a-3745da09d20e",
     "file_urls": [
-      "https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-06-11/eb3bb324-a2f0-49ed-896e-d663b8675487/97053c02-a006-4d85-8b27-6c3f6870fa69.jpeg?Expires=1781199442&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=Qon1u5qiEh4COKnDHkBIDNypcj4%3D"
+      "https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-06-11/17f009dd-6aab-4526-b35a-3745da09d20e/ba783960-c89b-4bca-8c42-67cab3c38617.jpeg?Expires=1781206290&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=OhVG9Z%2BsRFmn8%2F%2B3lQpIo71t6%2FY%3D"
     ]
   }
 }

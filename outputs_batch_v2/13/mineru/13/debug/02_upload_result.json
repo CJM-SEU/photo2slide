@@ -3,16 +3,16 @@
   "ok": true,
   "headers": {
     "Server": "AliyunOSS",
-    "Date": "Wed, 10 Jun 2026 17:37:10 GMT",
+    "Date": "Wed, 10 Jun 2026 19:31:25 GMT",
     "Content-Length": "0",
     "Connection": "keep-alive",
-    "x-oss-request-id": "6A29A0C576ADAE3231F0EAF5",
+    "x-oss-request-id": "6A29BB8D2BFAFA33382EA728",
     "Vary": "Origin",
     "ETag": "\"E71189E8255B124D4A0BD87A33613054\"",
     "x-oss-hash-crc64ecma": "14219753768050929500",
     "Content-MD5": "5xGJ6CVbEk1KC9h6M2EwVA==",
-    "x-oss-server-time": "9"
+    "x-oss-server-time": "11"
   },
   "text": "",
-  "url_used": "https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-06-11/45fa8daa-67d1-4a61-8247-7f61fb82ebf7/208a3af0-998b-458f-bcb0-9e8d67cf9d7a.jpeg?Expires=1781199427&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=GSh7STL9LDELHQqDZa0niIcUw3M%3D"
+  "url_used": "https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-06-11/edd86282-0004-42fb-ba99-33aa0618a622/1576cfa9-164a-4b6d-b442-188c04ba3dae.jpeg?Expires=1781206285&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=NySknPZd5BuULFgaUwKSegeZIC8%3D"
 }

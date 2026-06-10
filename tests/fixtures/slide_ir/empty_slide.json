@@ -1,0 +1,11 @@
+{
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch",
+    "aspect_ratio": "16:9",
+    "coord_system": "slide_inch"
+  },
+  "elements": [],
+  "background": {"type": "solid", "color": "#FFFFFF"}
+}

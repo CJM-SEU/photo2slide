@@ -1,0 +1,72 @@
+{"step": "phase3", "event": "start", "level": "info", "slide_ir": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/debug/08_visual_enriched_slide_ir.json", "output": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/3_phase5a_vlm.pptx", "ts": "2026-06-11T05:02:47.025", "phase": "phase3"}
+{"step": "load_slide_ir", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "load_slide_ir", "event": "end", "level": "info", "duration_ms": 0.17, "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "load_manifest", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "load_manifest", "event": "end", "level": "info", "duration_ms": 0.0, "has_manifest": false, "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "validate_slide_ir", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "validate_slide_ir", "event": "end", "level": "info", "duration_ms": 0.03, "errors": 0, "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "create_presentation", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.026", "phase": "phase3"}
+{"step": "create_presentation", "event": "end", "level": "info", "duration_ms": 5.27, "ts": "2026-06-11T05:02:47.031", "phase": "phase3"}
+{"step": "render_background", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.032", "phase": "phase3"}
+{"step": "render_background", "event": "end", "level": "info", "duration_ms": 0.18, "ts": "2026-06-11T05:02:47.032", "phase": "phase3"}
+{"step": "render_elements", "event": "start", "level": "info", "count": 27, "ts": "2026-06-11T05:02:47.032", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_rect_0000", "ts": "2026-06-11T05:02:47.032", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_rect_0000", "duration_ms": 0.36, "shape_type": "rect", "status": "rendered", "ts": "2026-06-11T05:02:47.033", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_rect_0001", "ts": "2026-06-11T05:02:47.033", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_rect_0001", "duration_ms": 0.29, "shape_type": "rect", "status": "rendered", "ts": "2026-06-11T05:02:47.033", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_rect_0002", "ts": "2026-06-11T05:02:47.033", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_rect_0002", "duration_ms": 0.26, "shape_type": "rect", "status": "rendered", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_line_0007", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_line_0007", "duration_ms": 0.19, "shape_type": "line", "status": "rendered", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_line_0008", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_line_0008", "duration_ms": 0.18, "shape_type": "line", "status": "rendered", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_line_0009", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_line_0009", "duration_ms": 0.17, "shape_type": "line", "status": "rendered", "ts": "2026-06-11T05:02:47.034", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_line_0010", "ts": "2026-06-11T05:02:47.035", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_line_0010", "duration_ms": 0.17, "shape_type": "line", "status": "rendered", "ts": "2026-06-11T05:02:47.035", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_ellipse_0003", "ts": "2026-06-11T05:02:47.035", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_ellipse_0003", "duration_ms": 0.26, "shape_type": "ellipse", "status": "rendered", "ts": "2026-06-11T05:02:47.035", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_ellipse_0004", "ts": "2026-06-11T05:02:47.035", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_ellipse_0004", "duration_ms": 0.35, "shape_type": "ellipse", "status": "rendered", "ts": "2026-06-11T05:02:47.036", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_ellipse_0005", "ts": "2026-06-11T05:02:47.036", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_ellipse_0005", "duration_ms": 0.3, "shape_type": "ellipse", "status": "rendered", "ts": "2026-06-11T05:02:47.036", "phase": "phase3"}
+{"step": "render_shape_element", "event": "start", "level": "info", "element_id": "el_shape_ellipse_0006", "ts": "2026-06-11T05:02:47.036", "phase": "phase3"}
+{"step": "render_shape_element", "event": "end", "level": "info", "element_id": "el_shape_ellipse_0006", "duration_ms": 0.29, "shape_type": "ellipse", "status": "rendered", "ts": "2026-06-11T05:02:47.037", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0001", "ts": "2026-06-11T05:02:47.037", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0001", "duration_ms": 0.41, "source_region_id": "r_0001", "font_size_pt": 18.2, "text_length": 23, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.037", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0002", "ts": "2026-06-11T05:02:47.037", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0002", "duration_ms": 0.25, "source_region_id": "r_0002", "font_size_pt": 16.1, "text_length": 32, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.037", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0003", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0003", "duration_ms": 0.22, "source_region_id": "r_0004", "font_size_pt": 8.9, "text_length": 75, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0004", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0004", "duration_ms": 0.21, "source_region_id": "r_0005", "font_size_pt": 13.8, "text_length": 53, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0005", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0005", "duration_ms": 0.21, "source_region_id": "r_0006", "font_size_pt": 10.1, "text_length": 64, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0006", "ts": "2026-06-11T05:02:47.038", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0006", "duration_ms": 0.21, "source_region_id": "r_0007", "font_size_pt": 13.3, "text_length": 59, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.039", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0007", "ts": "2026-06-11T05:02:47.039", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0007", "duration_ms": 0.21, "source_region_id": "r_0008", "font_size_pt": 18.2, "text_length": 35, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.039", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0008", "ts": "2026-06-11T05:02:47.039", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0008", "duration_ms": 0.21, "source_region_id": "r_0009", "font_size_pt": 12.1, "text_length": 64, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.039", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0009", "ts": "2026-06-11T05:02:47.039", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0009", "duration_ms": 0.21, "source_region_id": "r_0010", "font_size_pt": 14.0, "text_length": 45, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.040", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0010", "ts": "2026-06-11T05:02:47.040", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0010", "duration_ms": 0.21, "source_region_id": "r_0011", "font_size_pt": 9.8, "text_length": 73, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.040", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0011", "ts": "2026-06-11T05:02:47.040", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0011", "duration_ms": 0.21, "source_region_id": "r_0012", "font_size_pt": 17.6, "text_length": 38, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.040", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0012", "ts": "2026-06-11T05:02:47.040", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0012", "duration_ms": 0.21, "source_region_id": "r_0013", "font_size_pt": 16.0, "text_length": 31, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.041", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0013", "ts": "2026-06-11T05:02:47.041", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0013", "duration_ms": 0.21, "source_region_id": "r_0014", "font_size_pt": 16.0, "text_length": 36, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.041", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0014", "ts": "2026-06-11T05:02:47.041", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0014", "duration_ms": 0.21, "source_region_id": "r_0016", "font_size_pt": 16.0, "text_length": 34, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.041", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0015", "ts": "2026-06-11T05:02:47.041", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0015", "duration_ms": 0.21, "source_region_id": "r_0017", "font_size_pt": 16.0, "text_length": 23, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.042", "phase": "phase3"}
+{"step": "render_text_element", "event": "start", "level": "info", "element_id": "el_0016", "ts": "2026-06-11T05:02:47.042", "phase": "phase3"}
+{"step": "render_text_element", "event": "end", "level": "info", "element_id": "el_0016", "duration_ms": 0.21, "source_region_id": "r_0018", "font_size_pt": 16.0, "text_length": 16, "line_count": 1, "overflow_risk": false, "large_font": false, "status": "rendered", "ts": "2026-06-11T05:02:47.042", "phase": "phase3"}
+{"step": "render_elements", "event": "end", "level": "info", "input": 27, "rendered": 27, "text": 16, "image": 0, "shape": 11, "failed": 0, "missing_asset": 0, "ts": "2026-06-11T05:02:47.042", "phase": "phase3"}
+{"step": "save_pptx", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.042", "phase": "phase3"}
+{"step": "save_pptx", "event": "end", "level": "info", "duration_ms": 3.92, "path": "/Users/mac/Desktop/P2S/outputs_batch_v2/3/3_phase5a_vlm.pptx", "ts": "2026-06-11T05:02:47.046", "phase": "phase3"}
+{"step": "write_render_report", "event": "start", "level": "info", "ts": "2026-06-11T05:02:47.046", "phase": "phase3"}
+{"step": "write_render_report", "event": "end", "level": "info", "duration_ms": 0.52, "ts": "2026-06-11T05:02:47.047", "phase": "phase3"}
+{"step": "phase3", "event": "end", "level": "info", "duration_ms": 22.34, "ok": true, "elements": 27, "ts": "2026-06-11T05:02:47.048", "phase": "phase3"}

@@ -16,7 +16,9 @@ from typing import Any
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.enum.text import PP_ALIGN, MSO_AUTO_SIZE
+from pptx.enum.shapes import MSO_SHAPE
 from pptx.dml.color import RGBColor
+from pptx.oxml.ns import qn
 
 from photo2slide.render.pptx_units import (
     inch_to_emu, bbox_to_emu, estimate_font_size_pt,
@@ -25,6 +27,44 @@ from photo2slide.render.pptx_units import (
 from photo2slide.schema.slide_ir import validate_slide_ir
 
 logger = logging.getLogger(__name__)
+
+# ---------------------------------------------------------------------------
+# Color helpers
+# ---------------------------------------------------------------------------
+
+
+def normalize_hex_color(color: str | None) -> str | None:
+    """Normalize a hex color string to ``#RRGGBB`` (uppercase).
+
+    Handles ``#RGB`` → ``#RRGGBB`` expansion.  Returns None on invalid input.
+    """
+    if not color or not isinstance(color, str):
+        return None
+    c = color.strip()
+    if not c.startswith("#"):
+        c = "#" + c
+    if len(c) == 4:  # #RGB
+        r, g, b = c[1], c[2], c[3]
+        c = f"#{r}{r}{g}{g}{b}{b}"
+    if len(c) == 7 and all(ch in "0123456789ABCDEFabcdef" for ch in c[1:]):
+        return c.upper()
+    return None
+
+
+def parse_hex_to_rgb(color: str | None) -> tuple[int, int, int] | None:
+    """Return ``(r, g, b)`` from a normalized hex color, or None on failure."""
+    c = normalize_hex_color(color)
+    if not c:
+        return None
+    try:
+        return int(c[1:3], 16), int(c[3:5], 16), int(c[5:7], 16)
+    except ValueError:
+        return None
+
+
+# ---------------------------------------------------------------------------
+# Constants
+# ---------------------------------------------------------------------------
 
 SLIDE_ASPECT = 16.0 / 9.0
 ASPECT_TOLERANCE = 1e-3
@@ -143,6 +183,11 @@ class PptxRenderer:
         self._element_results = []
         text_count = 0
         image_count = 0
+        shape_count = 0
+        failed_shape_count = 0
+        unsupported_shape_count = 0
+        style_warning_count = 0
+        shape_type_histogram: dict[str, int] = {}
         missing_asset = 0
         failed = 0
         font_sizes: list[float] = []
@@ -199,6 +244,22 @@ class PptxRenderer:
                                         asset_exists=result.get("status") == "rendered",
                                         asset_path=result.get("asset_path"),
                                         status=result["status"])
+                elif kind == "shape":
+                    if plog: plog.event("render_shape_element", "start", element_id=eid)
+                    et0 = time.perf_counter()
+                    result = self._render_shape_element(s, element)
+                    shape_count += 1
+                    stype = result.get("shape_type", "?")
+                    shape_type_histogram[stype] = shape_type_histogram.get(stype, 0) + 1
+                    if result.get("status") == "unsupported_shape_type":
+                        unsupported_shape_count += 1
+                        failed_shape_count += 1
+                    elif result.get("status") == "error":
+                        failed_shape_count += 1
+                    style_warning_count += result.get("style_warnings", 0)
+                    if plog: plog.event("render_shape_element", "end", element_id=eid,
+                                        duration_ms=round((time.perf_counter()-et0)*1000, 2),
+                                        shape_type=stype, status=result["status"])
                 else:
                     result = {"element_id": eid, "kind": kind, "status": "skipped_unknown_kind"}
                     self._add_warning("unknown_kind", f"{eid}: unknown kind {kind!r}")
@@ -215,8 +276,8 @@ class PptxRenderer:
                 if plog: plog.error("render_element", f"{eid}: {exc}", exc=exc)
 
         if plog: plog.event("render_elements", "end",
-                            input=len(elements), rendered=text_count+image_count,
-                            text=text_count, image=image_count,
+                            input=len(elements), rendered=text_count+image_count+shape_count,
+                            text=text_count, image=image_count, shape=shape_count,
                             failed=failed, missing_asset=missing_asset)
 
         logger.info("[render] slide: %.6f x %.6f", slide["width"], slide["height"])
@@ -239,6 +300,10 @@ class PptxRenderer:
             slide_ir, text_count, image_count, missing_asset, failed,
             font_sizes=font_sizes, large_font_count=large_font_count,
             overflow_risk_count=overflow_risk_count,
+            shape_count=shape_count, failed_shape_count=failed_shape_count,
+            unsupported_shape_count=unsupported_shape_count,
+            style_warning_count=style_warning_count,
+            shape_type_histogram=shape_type_histogram,
         )
         self._write_json(cfg.debug_dir / "06_render_report.json", report)
         self._write_json(cfg.debug_dir / "06_pptx_elements.json", self._element_results)
@@ -274,11 +339,13 @@ class PptxRenderer:
             return
         if bg.get("type") == "solid":
             c = bg.get("color", "#FFFFFF").lstrip("#")
-            try:
-                r, g, b = int(c[0:2],16), int(c[2:4],16), int(c[4:6],16)
-                slide.background.fill.solid(); slide.background.fill.fore_color.rgb = RGBColor(r,g,b)
-            except Exception:
-                pass
+            rgb = parse_hex_to_rgb(c)
+            if rgb:
+                try:
+                    slide.background.fill.solid()
+                    slide.background.fill.fore_color.rgb = RGBColor(*rgb)
+                except Exception:
+                    pass
 
     # ------------------------------------------------------------------
     # Text element
@@ -328,6 +395,132 @@ class PptxRenderer:
             "text_length": len(text), "line_count": max(1,len(lines)), "font_debug": font_debug,
         }
         return result, font_size_pt, font_debug
+
+    # ------------------------------------------------------------------
+    # Shape element  (Phase 5A-1)
+    # ------------------------------------------------------------------
+
+    SHAPE_TYPE_MAP: dict[str, int] = {
+        "rect":      1,   # MSO_SHAPE.RECTANGLE
+        "roundRect": 5,   # MSO_SHAPE.ROUNDED_RECTANGLE
+        "ellipse":   9,   # MSO_SHAPE.OVAL
+    }
+
+    def _render_shape_element(self, slide, element: dict[str, Any]) -> dict[str, Any]:
+        stype = element.get("shape_type", "?")
+        bbox = element.get("bbox", {})
+        style = element.get("style", {})
+        style_warnings = 0
+
+        if stype not in self.SHAPE_TYPE_MAP and stype != "line":
+            return {"element_id": element["id"], "kind": "shape",
+                    "shape_type": stype, "status": "unsupported_shape_type",
+                    "style_warnings": 0}
+
+        left, top, width, height = bbox_to_emu(bbox) if bbox else (0, 0, 0, 0)
+
+        try:
+            is_line = (stype == "line")
+            if is_line:
+                shape = self._render_line_shape(slide, element)
+            else:
+                mso_id = self.SHAPE_TYPE_MAP[stype]
+                shape = slide.shapes.add_shape(mso_id, left, top, width, height)
+
+            # ---- Fill (skip for line connectors) ----
+            fill_color = style.get("fill")
+            if not is_line:
+                if fill_color:
+                    rgb = parse_hex_to_rgb(str(fill_color))
+                    if rgb:
+                        try:
+                            shape.fill.solid()
+                            shape.fill.fore_color.rgb = RGBColor(*rgb)
+                        except Exception:
+                            style_warnings += 1
+                    else:
+                        style_warnings += 1
+                else:
+                    shape.fill.background()
+
+            # ---- Line / stroke ----
+            line_color = style.get("line")
+            if not is_line:
+                if line_color:
+                    rgb = parse_hex_to_rgb(str(line_color))
+                    if rgb:
+                        try:
+                            shape.line.color.rgb = RGBColor(*rgb)
+                            shape.line.width = Pt(float(style.get("line_width", 1.0)))
+                        except Exception:
+                            style_warnings += 1
+                    else:
+                        style_warnings += 1
+                elif shape.shape_type != 9:  # oval
+                    shape.line.fill.background()
+
+            # ---- Dash (skip for line connectors) ----
+            if style.get("dash") and not is_line:
+                try:
+                    shape.line.dash_style = 2  # dash
+                except Exception:
+                    style_warnings += 1
+
+            result: dict[str, Any] = {
+                "element_id": element["id"],
+                "kind": "shape",
+                "shape_type": stype,
+                "status": "rendered",
+                "style": style,
+                "style_warnings": style_warnings,
+            }
+            if is_line:
+                result["start"] = element.get("start")
+                result["end"] = element.get("end")
+            else:
+                result["bbox"] = bbox if bbox else None
+
+            return result
+        except Exception as exc:
+            return {"element_id": element["id"], "kind": "shape",
+                    "shape_type": stype, "status": "error",
+                    "error": str(exc), "style_warnings": style_warnings}
+
+    def _render_line_shape(self, slide, element: dict[str, Any]) -> Any:
+        """Render a line connector between start and end points."""
+        start = element.get("start", {})
+        end = element.get("end", {})
+        style = element.get("style", {})
+
+        sx = inch_to_emu(float(start.get("x", 0)))
+        sy = inch_to_emu(float(start.get("y", 0)))
+        ex = inch_to_emu(float(end.get("x", 0)))
+        ey = inch_to_emu(float(end.get("y", 0)))
+
+        connector = slide.shapes.add_connector(
+            1,  # MSO_CONNECTOR.STRAIGHT
+            sx, sy, ex, ey,
+        )
+
+        line_color = style.get("line")
+        if line_color:
+            try:
+                hex_str = str(line_color).lstrip("#")
+                r, g, b = int(hex_str[0:2],16), int(hex_str[2:4],16), int(hex_str[4:6],16)
+                connector.line.color.rgb = RGBColor(r, g, b)
+            except Exception:
+                pass
+
+        lw = float(style.get("line_width", 1.0))
+        connector.line.width = Pt(lw)
+
+        if style.get("dash"):
+            try:
+                connector.line.dash_style = 2  # dash
+            except Exception:
+                pass
+
+        return connector
 
     # ------------------------------------------------------------------
     # Image element
@@ -381,7 +574,11 @@ class PptxRenderer:
                       missing_asset: int, failed: int,
                       font_sizes: list[float]|None=None,
                       large_font_count: int=0,
-                      overflow_risk_count: int=0) -> dict[str, Any]:
+                      overflow_risk_count: int=0,
+                      shape_count: int=0, failed_shape_count: int=0,
+                      unsupported_shape_count: int=0,
+                      style_warning_count: int=0,
+                      shape_type_histogram: dict[str,int]|None=None) -> dict[str, Any]:
         slide = slide_ir["slide"]
         elements = slide_ir.get("elements", [])
         cfg = self.config
@@ -399,8 +596,14 @@ class PptxRenderer:
             "slide": {"width": slide["width"], "height": slide["height"],
                        "aspect_ratio": slide.get("aspect_ratio","16:9")},
             "input_element_count": len(elements),
-            "rendered_element_count": text_count+image_count,
+            "rendered_element_count": text_count+image_count+shape_count,
             "text_element_count": text_count, "image_element_count": image_count,
+            "shape_element_count": shape_count,
+            "rendered_shape_count": shape_count - failed_shape_count,
+            "failed_shape_count": failed_shape_count,
+            "unsupported_shape_type_count": unsupported_shape_count,
+            "style_warning_count": style_warning_count,
+            "shape_type_histogram": shape_type_histogram or {},
             "missing_asset_count": missing_asset, "failed_element_count": failed,
             "validation_error_count": len(self._validation_errors),
             "text_overflow_risk_count": overflow_risk_count,

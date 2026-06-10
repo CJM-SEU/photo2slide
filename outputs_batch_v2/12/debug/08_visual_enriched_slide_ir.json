@@ -1,0 +1,563 @@
+{
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch",
+    "aspect_ratio": "16:9",
+    "coord_system": "slide_inch",
+    "source": {
+      "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/12/mineru/12/manifest.json",
+      "regions_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/12/debug/01_raw_regions.json",
+      "page_size": [
+        368.0,
+        276.0
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "content_bbox_mineru": [
+        16.7,
+        75.64,
+        344.3,
+        250.36
+      ]
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "elements": [
+    {
+      "id": "el_shape_rect_0000",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0001",
+      "style": {
+        "fill": "#6B5B95",
+        "line": "#6B5B95",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0001",
+        "primitive_type": "rect",
+        "role": "section_header_bg",
+        "confidence": 0.95
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8333
+      }
+    },
+    {
+      "id": "el_shape_rect_0005",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0008",
+      "style": {
+        "fill": "#5B7C99",
+        "line": "#5B7C99",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0008",
+        "primitive_type": "rect",
+        "role": "background_block",
+        "confidence": 0.8
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 2.2917,
+        "w": 1.0417,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_rect_0006",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0009",
+      "style": {
+        "fill": "#5B7C99",
+        "line": "#5B7C99",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0009",
+        "primitive_type": "rect",
+        "role": "background_block",
+        "confidence": 0.8
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 3.9583,
+        "w": 0.5208,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_rect_0007",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0010",
+      "style": {
+        "fill": "#C4A77D",
+        "line": "#C4A77D",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0010",
+        "primitive_type": "rect",
+        "role": "background_block",
+        "confidence": 0.8
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 4.4792,
+        "w": 0.5208,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_rect_0008",
+      "kind": "shape",
+      "shape_type": "rect",
+      "source_region_id": "vp_0011",
+      "style": {
+        "fill": "#9B9B9B",
+        "line": "#9B9B9B",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0011",
+        "primitive_type": "rect",
+        "role": "background_block",
+        "confidence": 0.8
+      },
+      "bbox": {
+        "x": 7.0833,
+        "y": 5.0,
+        "w": 0.5208,
+        "h": 0.4167
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0001",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0002",
+      "style": {
+        "fill": null,
+        "line": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0002",
+        "primitive_type": "roundRect",
+        "role": "panel_border",
+        "confidence": 0.88
+      },
+      "bbox": {
+        "x": 0.5208,
+        "y": 1.875,
+        "w": 5.9375,
+        "h": 2.5
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0002",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0003",
+      "style": {
+        "fill": null,
+        "line": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0003",
+        "primitive_type": "roundRect",
+        "role": "panel_border",
+        "confidence": 0.88
+      },
+      "bbox": {
+        "x": 6.875,
+        "y": 1.875,
+        "w": 5.9375,
+        "h": 2.5
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0003",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0004",
+      "style": {
+        "fill": null,
+        "line": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0004",
+        "primitive_type": "roundRect",
+        "role": "panel_border",
+        "confidence": 0.88
+      },
+      "bbox": {
+        "x": 0.5208,
+        "y": 4.5833,
+        "w": 5.9375,
+        "h": 2.5
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0004",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0005",
+      "style": {
+        "fill": null,
+        "line": "#4A4A4A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 5,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0005",
+        "primitive_type": "roundRect",
+        "role": "panel_border",
+        "confidence": 0.88
+      },
+      "bbox": {
+        "x": 6.875,
+        "y": 4.5833,
+        "w": 5.9375,
+        "h": 2.5
+      }
+    },
+    {
+      "id": "el_0001",
+      "source_region_id": "r_0001",
+      "kind": "text",
+      "text": "GPU LUT Mapping",
+      "bbox": {
+        "x": 0.25641025,
+        "y": 0.33119666666666664,
+        "w": 3.3781032936507933,
+        "h": 0.44770043650793645
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0002",
+      "source_region_id": "r_0002",
+      "kind": "text",
+      "text": "• Four key improvements",
+      "bbox": {
+        "x": 0.9076108849206348,
+        "y": 1.918498214285714,
+        "w": 4.192104087301587,
+        "h": 0.4070003968253968
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0003",
+      "source_region_id": "r_0004",
+      "kind": "text",
+      "text": "Impr. 1: Fine-grained Parallelism",
+      "bbox": {
+        "x": 0.9483109246031746,
+        "y": 2.5289988095238094,
+        "w": 4.558404444444444,
+        "h": 0.3663003571428571
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0004",
+      "source_region_id": "r_0005",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 0.9076108849206348,
+        "y": 2.935999206349206,
+        "w": 5.942205793650793,
+        "h": 2.319902261904762
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/a711fcc441341c68be16e161a07b0287be634e06ecd6758d206bcc1ce3e94ce9.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/12/mineru/12/extracted/images/a711fcc441341c68be16e161a07b0287be634e06ecd6758d206bcc1ce3e94ce9.jpg"
+    },
+    {
+      "id": "el_0005",
+      "source_region_id": "r_0006",
+      "kind": "text",
+      "text": "Impr. 2: New Cut Evaluation Metric",
+      "bbox": {
+        "x": 0.9890109642857142,
+        "y": 5.662901865079364,
+        "w": 4.843304722222221,
+        "h": 0.3663003571428571
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0006",
+      "source_region_id": "r_0008",
+      "kind": "text",
+      "text": "■ Data race in computation of the old metric",
+      "bbox": {
+        "x": 0.9890109642857142,
+        "y": 6.069902261904762,
+        "w": 5.331705198412698,
+        "h": 0.28490027777777777
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0007",
+      "source_region_id": "r_0009",
+      "kind": "text",
+      "text": "- Data-race-free and effective new metric provably equivalent to previous one",
+      "bbox": {
+        "x": 0.9890109642857142,
+        "y": 6.436202619047618,
+        "w": 5.04680492063492,
+        "h": 0.7326007142857142
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0008",
+      "source_region_id": "r_0011",
+      "kind": "text",
+      "text": "Impr. 3: Dedicated Memory Management",
+      "bbox": {
+        "x": 7.378917194444444,
+        "y": 2.44759873015873,
+        "w": 5.698005555555555,
+        "h": 0.3663003571428571
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0009",
+      "source_region_id": "r_0012",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 7.460317273809523,
+        "y": 2.8545991269841267,
+        "w": 5.616605476190475,
+        "h": 1.8722018253968251
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/4f8fdb7e6c8baf56de73c9b3f2d721c999e3b96150ed88ca6f514ec14a2bb784.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v2/12/mineru/12/extracted/images/4f8fdb7e6c8baf56de73c9b3f2d721c999e3b96150ed88ca6f514ec14a2bb784.jpg"
+    },
+    {
+      "id": "el_0010",
+      "source_region_id": "r_0013",
+      "kind": "text",
+      "text": "GPU-based Memory Pool for Cuts",
+      "bbox": {
+        "x": 8.315018107142857,
+        "y": 4.848901071428571,
+        "w": 4.0700039682539675,
+        "h": 0.3256003174603174
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0011",
+      "source_region_id": "r_0014",
+      "kind": "text",
+      "text": "Impr. 4: Fully-parallel Mapping Engine",
+      "bbox": {
+        "x": 7.419617234126984,
+        "y": 5.581501785714286,
+        "w": 5.331705198412698,
+        "h": 0.4070003968253968
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0012",
+      "source_region_id": "r_0015",
+      "kind": "text",
+      "text": "- All subroutines in LUT mapping are parallelized",
+      "bbox": {
+        "x": 7.419617234126984,
+        "y": 6.029202222222223,
+        "w": 4.558404444444444,
+        "h": 0.6919006746031745
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    }
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "metadata": {
+    "phase5a_visual_primitives_applied": true
+  }
+}

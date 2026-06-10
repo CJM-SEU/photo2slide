@@ -1,0 +1,369 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "3",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "style": {
+        "fill_color": "#E8E8E8",
+        "line_color": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.3
+      },
+      "z_order": 1,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "left panel containing AI Hardware Verification Context with numbered list",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          15,
+          95,
+          640,
+          705
+        ]
+      },
+      "bbox": {
+        "x": 0.1562,
+        "y": 0.9896,
+        "w": 6.5104,
+        "h": 6.3542
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "style": {
+        "fill_color": "#E8E8E8",
+        "line_color": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.3
+      },
+      "z_order": 1,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "top-right panel for Project Scope section",
+        "vlm_id": "vp_0002",
+        "bbox_px": [
+          655,
+          95,
+          1265,
+          385
+        ]
+      },
+      "bbox": {
+        "x": 6.8229,
+        "y": 0.9896,
+        "w": 6.3542,
+        "h": 3.0208
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "style": {
+        "fill_color": "#FFF8E7",
+        "line_color": "#D4A574",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.9
+      },
+      "z_order": 2,
+      "confidence": 0.88,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "bottom-right highlighted panel with orange left border for Core Challenge",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          655,
+          400,
+          1265,
+          705
+        ]
+      },
+      "bbox": {
+        "x": 6.8229,
+        "y": 4.1667,
+        "w": 6.3542,
+        "h": 3.1771
+      },
+      "id": "vp_0003"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "orange circular marker with number 1",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          35,
+          155,
+          75,
+          195
+        ]
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 1.6146,
+        "w": 0.4167,
+        "h": 0.4167
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "orange circular marker with number 2",
+        "vlm_id": "vp_0005",
+        "bbox_px": [
+          35,
+          295,
+          75,
+          335
+        ]
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 3.0729,
+        "w": 0.4167,
+        "h": 0.4167
+      },
+      "id": "vp_0005"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "orange circular marker with number 3",
+        "vlm_id": "vp_0006",
+        "bbox_px": [
+          35,
+          435,
+          75,
+          475
+        ]
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 4.5312,
+        "w": 0.4167,
+        "h": 0.4167
+      },
+      "id": "vp_0006"
+    },
+    {
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "style": {
+        "fill_color": "#F5A623",
+        "line_color": "#F5A623",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "confidence": 0.92,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "orange circular marker with number 4",
+        "vlm_id": "vp_0007",
+        "bbox_px": [
+          35,
+          575,
+          75,
+          615
+        ]
+      },
+      "bbox": {
+        "x": 0.3646,
+        "y": 5.9896,
+        "w": 0.4167,
+        "h": 0.4167
+      },
+      "id": "vp_0007"
+    },
+    {
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "style": {
+        "fill_color": null,
+        "line_color": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "vertical connecting line between marker 1 and 2",
+        "vlm_id": "vp_0008",
+        "start_px": [
+          55,
+          195
+        ],
+        "end_px": [
+          55,
+          295
+        ]
+      },
+      "start": {
+        "x": 0.5729,
+        "y": 2.0312
+      },
+      "end": {
+        "x": 0.5729,
+        "y": 3.0729
+      },
+      "id": "vp_0008"
+    },
+    {
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "style": {
+        "fill_color": null,
+        "line_color": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "vertical connecting line between marker 2 and 3",
+        "vlm_id": "vp_0009",
+        "start_px": [
+          55,
+          335
+        ],
+        "end_px": [
+          55,
+          435
+        ]
+      },
+      "start": {
+        "x": 0.5729,
+        "y": 3.4896
+      },
+      "end": {
+        "x": 0.5729,
+        "y": 4.5312
+      },
+      "id": "vp_0009"
+    },
+    {
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "style": {
+        "fill_color": null,
+        "line_color": "#F5A623",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 5,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "vertical connecting line between marker 3 and 4",
+        "vlm_id": "vp_0010",
+        "start_px": [
+          55,
+          475
+        ],
+        "end_px": [
+          55,
+          575
+        ]
+      },
+      "start": {
+        "x": 0.5729,
+        "y": 4.9479
+      },
+      "end": {
+        "x": 0.5729,
+        "y": 5.9896
+      },
+      "id": "vp_0010"
+    },
+    {
+      "primitive_type": "line",
+      "role": "divider",
+      "style": {
+        "fill_color": null,
+        "line_color": "#B8B8B8",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 5,
+      "confidence": 0.7,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "horizontal divider between top-right and bottom-right panels",
+        "vlm_id": "vp_0011",
+        "start_px": [
+          655,
+          385
+        ],
+        "end_px": [
+          1265,
+          385
+        ]
+      },
+      "start": {
+        "x": 6.8229,
+        "y": 4.0104
+      },
+      "end": {
+        "x": 13.1771,
+        "y": 4.0104
+      },
+      "id": "vp_0011"
+    }
+  ]
+}
