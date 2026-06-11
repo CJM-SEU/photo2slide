@@ -24,70 +24,70 @@
       },
       "z_order": 1,
       "confidence": 0.95,
-      "reason": "purple header bar across full width"
+      "reason": "purple header bar spanning full width at top"
     },
     {
       "id": "vp_0002",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        50,
-        160,
+        40,
+        140,
         620,
         420
       ],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 1, rounded corners"
+      "reason": "light blue panel background for Impr. 1"
     },
     {
       "id": "vp_0003",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        50,
-        480,
-        620,
-        700
+        660,
+        140,
+        1240,
+        420
       ],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 2, rounded corners"
+      "reason": "light blue panel background for Impr. 3"
     },
     {
       "id": "vp_0004",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        660,
-        160,
-        1230,
-        420
+        40,
+        440,
+        620,
+        680
       ],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 3, rounded corners"
+      "reason": "light blue panel background for Impr. 2"
     },
     {
       "id": "vp_0005",
@@ -95,28 +95,28 @@
       "role": "panel_background",
       "bbox_px": [
         660,
-        480,
-        1230,
-        700
+        440,
+        1240,
+        680
       ],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 4, rounded corners"
+      "reason": "light blue panel background for Impr. 4"
     }
   ],
-  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#7B68B0\",\n        \"line_color\": \"#7B68B0\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple header bar across full width\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [50, 160, 620, 420],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 1, rounded corners\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [50, 480, 620, 700],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 2, rounded corners\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 160, 1230, 420],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 3, rounded corners\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 480, 1230, 700],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 4, rounded corners\"\n    }\n  ]\n}\n```",
-  "_vlm_duration_ms": 15254.38,
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#7B68B0\",\n        \"line_color\": \"#7B68B0\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple header bar spanning full width at top\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 140, 620, 420],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#A0A0A0\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel background for Impr. 1\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 140, 1240, 420],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#A0A0A0\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel background for Impr. 3\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 440, 620, 680],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#A0A0A0\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel background for Impr. 2\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 440, 1240, 680],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#A0A0A0\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel background for Impr. 4\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 24867.83,
   "_vlm_response": {
     "status_code": 200,
     "headers": {
-      "Date": "Thu, 11 Jun 2026 01:08:59 GMT",
+      "Date": "Thu, 11 Jun 2026 02:06:21 GMT",
       "Content-Type": "application/json; charset=utf-8",
       "Transfer-Encoding": "chunked",
       "Connection": "keep-alive",
@@ -125,7 +125,7 @@
       "Msh-Gid": "free",
       "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
       "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
-      "Msh-Request-Id": "18e6a714-6532-11f1-a5b9-7aa66357c4f1",
+      "Msh-Request-Id": "174a1c87-653a-11f1-a5b9-7aa66357c4f1",
       "Msh-Trace-Mode": "on",
       "Msh-Uid": "d8honagg95gl6p1k7650",
       "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
@@ -135,17 +135,17 @@
     "provider": "kimi",
     "usage": {
       "prompt_tokens": 1962,
-      "completion_tokens": 748,
-      "total_tokens": 2710,
+      "completion_tokens": 742,
+      "total_tokens": 2704,
       "cached_tokens": 1962,
       "prompt_tokens_details": {
         "cached_tokens": 1962
       }
     },
-    "id": "chatcmpl-6a2a0a9e2ae0827d4e4b1861",
+    "id": "chatcmpl-6a2a1808c7df6e7444501d62",
     "message_summary": {
       "role": "assistant",
-      "content_length": 2222,
+      "content_length": 2207,
       "reasoning_length": 0
     }
   }

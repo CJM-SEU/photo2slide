@@ -1,8 +1,8 @@
-{"step": "phase2", "event": "start", "level": "info", "manifest": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/manifest.json", "output_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug", "ts": "2026-06-11T08:40:07.888", "phase": "phase2"}
-{"step": "filter_regions", "event": "start", "level": "info", "ts": "2026-06-11T08:40:07.889", "phase": "phase2"}
-{"step": "filter_regions", "event": "end", "level": "info", "duration_ms": 0.11, "ts": "2026-06-11T08:40:07.889", "phase": "phase2"}
-{"step": "filter_regions", "event": "summary", "level": "info", "kept": 10, "dropped": 6, "ts": "2026-06-11T08:40:07.889", "phase": "phase2"}
-{"step": "content_crop", "event": "start", "level": "info", "ts": "2026-06-11T08:40:07.890", "phase": "phase2"}
-{"step": "content_crop", "event": "end", "level": "info", "content_bbox": [0.0, 0.0, 460.0, 259.0], "crop_to_content": false, "ts": "2026-06-11T08:40:07.890", "phase": "phase2"}
-{"step": "build_slide_ir", "event": "end", "level": "info", "elements": 10, "ts": "2026-06-11T08:40:07.891", "phase": "phase2"}
-{"step": "phase2", "event": "end", "level": "info", "duration_ms": 583.88, "ok": true, "elements": 10, "kept": 10, "dropped": 6, "ts": "2026-06-11T08:40:08.472", "phase": "phase2"}
+{"step": "phase2", "event": "start", "level": "info", "manifest": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/manifest.json", "output_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug", "ts": "2026-06-11T10:05:43.898", "phase": "phase2"}
+{"step": "filter_regions", "event": "start", "level": "info", "ts": "2026-06-11T10:05:43.898", "phase": "phase2"}
+{"step": "filter_regions", "event": "end", "level": "info", "duration_ms": 0.11, "ts": "2026-06-11T10:05:43.898", "phase": "phase2"}
+{"step": "filter_regions", "event": "summary", "level": "info", "kept": 10, "dropped": 6, "ts": "2026-06-11T10:05:43.898", "phase": "phase2"}
+{"step": "content_crop", "event": "start", "level": "info", "ts": "2026-06-11T10:05:43.900", "phase": "phase2"}
+{"step": "content_crop", "event": "end", "level": "info", "content_bbox": [0.0, 0.0, 460.0, 259.0], "crop_to_content": false, "ts": "2026-06-11T10:05:43.900", "phase": "phase2"}
+{"step": "build_slide_ir", "event": "end", "level": "info", "elements": 10, "ts": "2026-06-11T10:05:43.901", "phase": "phase2"}
+{"step": "phase2", "event": "end", "level": "info", "duration_ms": 560.6, "ok": true, "elements": 10, "kept": 10, "dropped": 6, "ts": "2026-06-11T10:05:44.458", "phase": "phase2"}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "layout_ir_repair_patch_v1",
+  "run_id": "mock",
+  "diagnosis": {
+    "global_shift": false,
+    "global_scale_issue": false,
+    "group_misalignment": false,
+    "major_issues": [],
+    "accept_current_layout": true
+  },
+  "operations": [],
+  "expected_effect": {
+    "layout_alignment_improved": false
+  }
+}

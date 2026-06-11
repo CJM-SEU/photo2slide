@@ -1,0 +1,14 @@
+{
+  "layout_repair_ok": true,
+  "layout_repair_score": 0.0,
+  "layout_repair_iter_count": 1,
+  "layout_repair_best_iter": 0,
+  "layout_repair_ir": "/Users/mac/Desktop/P2S/outputs_batch_v5/3/debug/05_layout_repaired_slide_ir.json",
+  "iterations": [
+    {
+      "iter": 1,
+      "status": "accepted",
+      "score": 0.8
+    }
+  ]
+}

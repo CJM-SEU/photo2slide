@@ -16,15 +16,15 @@
         80
       ],
       "style": {
-        "fill_color": "#6B5DD3",
-        "line_color": "#6B5DD3",
+        "fill_color": "#6B5B95",
+        "line_color": "#6B5B95",
         "line_width": 0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 1,
       "confidence": 0.95,
-      "reason": "purple gradient header bar at top"
+      "reason": "purple gradient header bar across top"
     },
     {
       "id": "vp_0002",
@@ -32,9 +32,9 @@
       "role": "panel_background",
       "bbox_px": [
         40,
-        160,
-        680,
-        380
+        280,
+        880,
+        520
       ],
       "style": {
         "fill_color": "#E8F4F8",
@@ -44,100 +44,60 @@
         "opacity": 0.9
       },
       "z_order": 2,
-      "confidence": 0.75,
-      "reason": "light blue panel behind Cooperative Mode section"
+      "confidence": 0.85,
+      "reason": "light blue rounded panel behind Competitive Mode section"
     },
     {
       "id": "vp_0003",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        40,
-        400,
-        680,
-        680
-      ],
-      "style": {
-        "fill_color": "#E8F4F8",
-        "line_color": "#B8D4E3",
-        "line_width": 1.0,
-        "dash": false,
-        "opacity": 0.9
-      },
-      "z_order": 2,
-      "confidence": 0.75,
-      "reason": "light blue panel behind Competitive Mode section"
-    },
-    {
-      "id": "vp_0004",
-      "primitive_type": "roundRect",
-      "role": "panel_background",
-      "bbox_px": [
-        720,
-        160,
+        900,
+        280,
         1240,
         680
       ],
       "style": {
         "fill_color": "#F0F8FF",
-        "line_color": "#C0D0E0",
+        "line_color": "#D0E0F0",
         "line_width": 1.0,
         "dash": false,
-        "opacity": 0.85
+        "opacity": 0.8
       },
       "z_order": 2,
-      "confidence": 0.7,
+      "confidence": 0.8,
       "reason": "light panel background for Mode Switching Logic section"
     },
     {
-      "id": "vp_0005",
-      "primitive_type": "ellipse",
-      "role": "number_marker",
-      "bbox_px": [
-        60,
-        165,
-        110,
-        195
+      "id": "vp_0004",
+      "primitive_type": "line",
+      "role": "divider",
+      "start_px": [
+        40,
+        270
+      ],
+      "end_px": [
+        880,
+        270
       ],
       "style": {
-        "fill_color": "#7BC67E",
-        "line_color": "#7BC67E",
-        "line_width": 0,
+        "fill_color": "#B8D4E3",
+        "line_color": "#B8D4E3",
+        "line_width": 1.0,
         "dash": false,
-        "opacity": 1.0
+        "opacity": 0.6
       },
       "z_order": 3,
-      "confidence": 0.8,
-      "reason": "green Mode I badge ellipse"
-    },
-    {
-      "id": "vp_0006",
-      "primitive_type": "ellipse",
-      "role": "number_marker",
-      "bbox_px": [
-        60,
-        405,
-        110,
-        435
-      ],
-      "style": {
-        "fill_color": "#5B8BD4",
-        "line_color": "#5B8BD4",
-        "line_width": 0,
-        "dash": false,
-        "opacity": 1.0
-      },
-      "z_order": 3,
-      "confidence": 0.8,
-      "reason": "blue Mode II badge ellipse"
+      "confidence": 0.75,
+      "reason": "subtle horizontal divider separating Cooperative and Competitive sections"
     }
   ],
-  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#6B5DD3\",\n        \"line_color\": \"#6B5DD3\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple gradient header bar at top\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 160, 680, 380],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#B8D4E3\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.9\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue panel behind Cooperative Mode section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 400, 680, 680],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#B8D4E3\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.9\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue panel behind Competitive Mode section\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [720, 160, 1240, 680],\n      \"style\": {\n        \"fill_color\": \"#F0F8FF\",\n        \"line_color\": \"#C0D0E0\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.85\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.70,\n      \"reason\": \"light panel background for Mode Switching Logic section\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [60, 165, 110, 195],\n      \"style\": {\n        \"fill_color\": \"#7BC67E\",\n        \"line_color\": \"#7BC67E\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.80,\n      \"reason\": \"green Mode I badge ellipse\"\n    },\n    {\n      \"id\": \"vp_0006\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [60, 405, 110, 435],\n      \"style\": {\n        \"fill_color\": \"#5B8BD4\",\n        \"line_color\": \"#5B8BD4\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.80,\n      \"reason\": \"blue Mode II badge ellipse\"\n    }\n  ]\n}\n```",
-  "_vlm_duration_ms": 17521.99,
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#6B5B95\",\n        \"line_color\": \"#6B5B95\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple gradient header bar across top\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 280, 880, 520],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#B8D4E3\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.9\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"light blue rounded panel behind Competitive Mode section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [900, 280, 1240, 680],\n      \"style\": {\n        \"fill_color\": \"#F0F8FF\",\n        \"line_color\": \"#D0E0F0\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.8\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.80,\n      \"reason\": \"light panel background for Mode Switching Logic section\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"line\",\n      \"role\": \"divider\",\n      \"start_px\": [40, 270],\n      \"end_px\": [880, 270],\n      \"style\": {\n        \"fill_color\": \"#B8D4E3\",\n        \"line_color\": \"#B8D4E3\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.75,\n      \"reason\": \"subtle horizontal divider separating Cooperative and Competitive sections\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 21829.45,
   "_vlm_response": {
     "status_code": 200,
     "headers": {
-      "Date": "Thu, 11 Jun 2026 01:09:17 GMT",
+      "Date": "Thu, 11 Jun 2026 02:06:44 GMT",
       "Content-Type": "application/json; charset=utf-8",
       "Transfer-Encoding": "chunked",
       "Connection": "keep-alive",
@@ -146,7 +106,7 @@
       "Msh-Gid": "free",
       "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
       "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
-      "Msh-Request-Id": "21fcee82-6532-11f1-a5b9-7aa66357c4f1",
+      "Msh-Request-Id": "25f3b52b-653a-11f1-b6b9-5ee5b0126c28",
       "Msh-Trace-Mode": "on",
       "Msh-Uid": "d8honagg95gl6p1k7650",
       "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
@@ -156,17 +116,17 @@
     "provider": "kimi",
     "usage": {
       "prompt_tokens": 2047,
-      "completion_tokens": 848,
-      "total_tokens": 2895,
+      "completion_tokens": 598,
+      "total_tokens": 2645,
       "cached_tokens": 2047,
       "prompt_tokens_details": {
         "cached_tokens": 2047
       }
     },
-    "id": "chatcmpl-6a2a0aaeec17af7851e29ae2",
+    "id": "chatcmpl-6a2a18207598139954b9f89f",
     "message_summary": {
       "role": "assistant",
-      "content_length": 2603,
+      "content_length": 1856,
       "reasoning_length": 0
     }
   }

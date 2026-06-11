@@ -26,8 +26,8 @@
     "status": "rendered",
     "style": {
       "fill": "#E8F0F8",
-      "line": "#B0C0D0",
-      "line_width": 1.5,
+      "line": "#A0A0A0",
+      "line_width": 1.0,
       "dash": false,
       "opacity": 0.35
     },
@@ -46,28 +46,8 @@
     "status": "rendered",
     "style": {
       "fill": "#E8F0F8",
-      "line": "#B0C0D0",
-      "line_width": 1.5,
-      "dash": false,
-      "opacity": 0.35
-    },
-    "style_warnings": 0,
-    "bbox": {
-      "x": 1.1606,
-      "y": 5.4289,
-      "w": 5.3944,
-      "h": 1.7098
-    }
-  },
-  {
-    "element_id": "el_shape_roundRect_0003",
-    "kind": "shape",
-    "shape_type": "roundRect",
-    "status": "rendered",
-    "style": {
-      "fill": "#E8F0F8",
-      "line": "#B0C0D0",
-      "line_width": 1.5,
+      "line": "#A0A0A0",
+      "line_width": 1.0,
       "dash": false,
       "opacity": 0.35
     },
@@ -80,14 +60,34 @@
     }
   },
   {
+    "element_id": "el_shape_roundRect_0003",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#E8F0F8",
+      "line": "#A0A0A0",
+      "line_width": 1.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 1.1606,
+      "y": 5.4289,
+      "w": 5.3944,
+      "h": 1.7098
+    }
+  },
+  {
     "element_id": "el_shape_roundRect_0004",
     "kind": "shape",
     "shape_type": "roundRect",
     "status": "rendered",
     "style": {
       "fill": "#E8F0F8",
-      "line": "#B0C0D0",
-      "line_width": 1.5,
+      "line": "#A0A0A0",
+      "line_width": 1.0,
       "dash": false,
       "opacity": 0.35
     },
@@ -205,10 +205,10 @@
     },
     "style_warnings": 0,
     "bbox": {
-      "x": 1.1606,
-      "y": 5.4289,
-      "w": 5.3944,
-      "h": 1.7098
+      "x": 7.2996,
+      "y": 2.3015,
+      "w": 5.684,
+      "h": 2.4337
     }
   },
   {
@@ -225,10 +225,10 @@
     },
     "style_warnings": 0,
     "bbox": {
-      "x": 7.2996,
-      "y": 2.3015,
-      "w": 5.684,
-      "h": 2.4337
+      "x": 1.1606,
+      "y": 5.4289,
+      "w": 5.3944,
+      "h": 1.7098
     }
   },
   {

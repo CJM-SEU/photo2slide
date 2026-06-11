@@ -1,7 +1,7 @@
 {
   "status_code": 200,
   "headers": {
-    "Date": "Thu, 11 Jun 2026 01:09:17 GMT",
+    "Date": "Thu, 11 Jun 2026 02:06:44 GMT",
     "Content-Type": "application/json; charset=utf-8",
     "Transfer-Encoding": "chunked",
     "Connection": "keep-alive",
@@ -10,7 +10,7 @@
     "Msh-Gid": "free",
     "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
     "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
-    "Msh-Request-Id": "21fcee82-6532-11f1-a5b9-7aa66357c4f1",
+    "Msh-Request-Id": "25f3b52b-653a-11f1-b6b9-5ee5b0126c28",
     "Msh-Trace-Mode": "on",
     "Msh-Uid": "d8honagg95gl6p1k7650",
     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
@@ -20,17 +20,17 @@
   "provider": "kimi",
   "usage": {
     "prompt_tokens": 2047,
-    "completion_tokens": 848,
-    "total_tokens": 2895,
+    "completion_tokens": 598,
+    "total_tokens": 2645,
     "cached_tokens": 2047,
     "prompt_tokens_details": {
       "cached_tokens": 2047
     }
   },
-  "id": "chatcmpl-6a2a0aaeec17af7851e29ae2",
+  "id": "chatcmpl-6a2a18207598139954b9f89f",
   "message_summary": {
     "role": "assistant",
-    "content_length": 2603,
+    "content_length": 1856,
     "reasoning_length": 0
   }
 }

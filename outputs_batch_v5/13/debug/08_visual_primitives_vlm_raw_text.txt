@@ -9,21 +9,21 @@
       "role": "page_header_bg",
       "bbox_px": [0, 0, 1280, 80],
       "style": {
-        "fill_color": "#6B5DD3",
-        "line_color": "#6B5DD3",
+        "fill_color": "#6B5B95",
+        "line_color": "#6B5B95",
         "line_width": 0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 1,
       "confidence": 0.95,
-      "reason": "purple gradient header bar at top"
+      "reason": "purple gradient header bar across top"
     },
     {
       "id": "vp_0002",
       "primitive_type": "roundRect",
       "role": "panel_background",
-      "bbox_px": [40, 160, 680, 380],
+      "bbox_px": [40, 280, 880, 520],
       "style": {
         "fill_color": "#E8F4F8",
         "line_color": "#B8D4E3",
@@ -32,72 +32,41 @@
         "opacity": 0.9
       },
       "z_order": 2,
-      "confidence": 0.75,
-      "reason": "light blue panel behind Cooperative Mode section"
+      "confidence": 0.85,
+      "reason": "light blue rounded panel behind Competitive Mode section"
     },
     {
       "id": "vp_0003",
       "primitive_type": "roundRect",
       "role": "panel_background",
-      "bbox_px": [40, 400, 680, 680],
-      "style": {
-        "fill_color": "#E8F4F8",
-        "line_color": "#B8D4E3",
-        "line_width": 1.0,
-        "dash": false,
-        "opacity": 0.9
-      },
-      "z_order": 2,
-      "confidence": 0.75,
-      "reason": "light blue panel behind Competitive Mode section"
-    },
-    {
-      "id": "vp_0004",
-      "primitive_type": "roundRect",
-      "role": "panel_background",
-      "bbox_px": [720, 160, 1240, 680],
+      "bbox_px": [900, 280, 1240, 680],
       "style": {
         "fill_color": "#F0F8FF",
-        "line_color": "#C0D0E0",
+        "line_color": "#D0E0F0",
         "line_width": 1.0,
         "dash": false,
-        "opacity": 0.85
+        "opacity": 0.8
       },
       "z_order": 2,
-      "confidence": 0.70,
+      "confidence": 0.80,
       "reason": "light panel background for Mode Switching Logic section"
     },
     {
-      "id": "vp_0005",
-      "primitive_type": "ellipse",
-      "role": "number_marker",
-      "bbox_px": [60, 165, 110, 195],
+      "id": "vp_0004",
+      "primitive_type": "line",
+      "role": "divider",
+      "start_px": [40, 270],
+      "end_px": [880, 270],
       "style": {
-        "fill_color": "#7BC67E",
-        "line_color": "#7BC67E",
-        "line_width": 0,
+        "fill_color": "#B8D4E3",
+        "line_color": "#B8D4E3",
+        "line_width": 1.0,
         "dash": false,
-        "opacity": 1.0
+        "opacity": 0.6
       },
       "z_order": 3,
-      "confidence": 0.80,
-      "reason": "green Mode I badge ellipse"
-    },
-    {
-      "id": "vp_0006",
-      "primitive_type": "ellipse",
-      "role": "number_marker",
-      "bbox_px": [60, 405, 110, 435],
-      "style": {
-        "fill_color": "#5B8BD4",
-        "line_color": "#5B8BD4",
-        "line_width": 0,
-        "dash": false,
-        "opacity": 1.0
-      },
-      "z_order": 3,
-      "confidence": 0.80,
-      "reason": "blue Mode II badge ellipse"
+      "confidence": 0.75,
+      "reason": "subtle horizontal divider separating Cooperative and Competitive sections"
     }
   ]
 }

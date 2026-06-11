@@ -22,7 +22,7 @@
       "confidence": 0.95,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "purple header bar across full width",
+        "reason": "purple header bar spanning full width at top",
         "vlm_id": "vp_0001",
         "bbox_px": [
           0,
@@ -44,8 +44,8 @@
       "role": "panel_background",
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
@@ -53,11 +53,11 @@
       "confidence": 0.9,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "light blue panel for Impr. 1, rounded corners",
+        "reason": "light blue panel background for Impr. 1",
         "vlm_id": "vp_0002",
         "bbox_px": [
-          50,
-          160,
+          40,
+          140,
           620,
           420
         ],
@@ -82,8 +82,8 @@
       "role": "panel_background",
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
@@ -91,50 +91,12 @@
       "confidence": 0.9,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "light blue panel for Impr. 2, rounded corners",
+        "reason": "light blue panel background for Impr. 3",
         "vlm_id": "vp_0003",
         "bbox_px": [
-          50,
-          480,
-          620,
-          700
-        ],
-        "snapped_to": "panel_0002",
-        "snap_source": "panel_candidate",
-        "element_ids": [
-          "el_0004",
-          "el_0005",
-          "el_0006"
-        ]
-      },
-      "bbox": {
-        "x": 1.1606,
-        "y": 5.4289,
-        "w": 5.3944,
-        "h": 1.7098
-      },
-      "id": "vp_0003"
-    },
-    {
-      "primitive_type": "roundRect",
-      "role": "panel_background",
-      "style": {
-        "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
-        "dash": false,
-        "opacity": 0.35
-      },
-      "z_order": 0,
-      "confidence": 0.9,
-      "source": "vlm_visual_primitive_proposal",
-      "metadata": {
-        "reason": "light blue panel for Impr. 3, rounded corners",
-        "vlm_id": "vp_0004",
-        "bbox_px": [
           660,
-          160,
-          1230,
+          140,
+          1240,
           420
         ],
         "snapped_to": "panel_0003",
@@ -150,15 +112,15 @@
         "w": 5.684,
         "h": 2.4337
       },
-      "id": "vp_0004"
+      "id": "vp_0003"
     },
     {
       "primitive_type": "roundRect",
       "role": "panel_background",
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
@@ -166,13 +128,51 @@
       "confidence": 0.9,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "light blue panel for Impr. 4, rounded corners",
+        "reason": "light blue panel background for Impr. 2",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          40,
+          440,
+          620,
+          680
+        ],
+        "snapped_to": "panel_0002",
+        "snap_source": "panel_candidate",
+        "element_ids": [
+          "el_0004",
+          "el_0005",
+          "el_0006"
+        ]
+      },
+      "bbox": {
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8F0F8",
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel background for Impr. 4",
         "vlm_id": "vp_0005",
         "bbox_px": [
           660,
-          480,
-          1230,
-          700
+          440,
+          1240,
+          680
         ],
         "snapped_to": "panel_0004",
         "snap_source": "panel_candidate",
@@ -224,36 +224,6 @@
       "primitive_type": "rect",
       "role": "panel_border",
       "bbox": {
-        "x": 1.1606,
-        "y": 5.4289,
-        "w": 5.3944,
-        "h": 1.7098
-      },
-      "style": {
-        "fill_color": null,
-        "line_color": "#999999",
-        "line_width": 0.75,
-        "dash": false,
-        "opacity": 1.0
-      },
-      "z_order": 80,
-      "confidence": 1.0,
-      "source": "deterministic_panel_cluster",
-      "metadata": {
-        "vlm_id": "vp_fallback_pb_0002",
-        "reason": "force_panel_border from panel cluster",
-        "element_ids": [
-          "el_0004",
-          "el_0005",
-          "el_0006"
-        ]
-      }
-    },
-    {
-      "id": "vp_fallback_pb_0003",
-      "primitive_type": "rect",
-      "role": "panel_border",
-      "bbox": {
         "x": 7.2996,
         "y": 2.3015,
         "w": 5.684,
@@ -270,11 +240,41 @@
       "confidence": 1.0,
       "source": "deterministic_panel_cluster",
       "metadata": {
-        "vlm_id": "vp_fallback_pb_0003",
+        "vlm_id": "vp_fallback_pb_0002",
         "reason": "force_panel_border from panel cluster",
         "element_ids": [
           "el_0007",
           "el_0008"
+        ]
+      }
+    },
+    {
+      "id": "vp_fallback_pb_0003",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_panel_cluster",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0003",
+        "reason": "force_panel_border from panel cluster",
+        "element_ids": [
+          "el_0004",
+          "el_0005",
+          "el_0006"
         ]
       }
     },

@@ -20,9 +20,21 @@
     "aspect_ratio": "16:9"
   },
   "coordinate_mode": "full_slide",
+  "mineru_page_bbox": [
+    0.0,
+    0.0,
+    460.0,
+    259.0
+  ],
+  "mineru_page_size": [
+    460.0,
+    259.0
+  ],
   "source_image_size": [
     1280,
     720
   ],
+  "crop_bbox_source": "full_slide_mineru_page_bbox",
+  "note": "full_slide mode uses the full MinerU page coordinate system, which may differ from source image pixel size.",
   "reason": "Raw_photos is already a full PPT page after preprocessing"
 }

@@ -4,16 +4,16 @@
   "input_path": "/Users/mac/Desktop/P2S/Raw_photos/3.jpeg",
   "output_root": "/Users/mac/Desktop/P2S/outputs_batch_v5/3",
   "stop_at": "eval",
-  "started_at": "2026-06-11T00:40:13.623081+00:00",
-  "ended_at": "2026-06-11T00:40:18.686884+00:00",
-  "duration_ms": 5063.64,
+  "started_at": "2026-06-11T02:05:50.750998+00:00",
+  "ended_at": "2026-06-11T02:05:56.916620+00:00",
+  "duration_ms": 6165.63,
   "phases": {
     "phase0": {
       "ok": true,
       "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/3/mineru/3/manifest.json",
       "status": "ran",
       "exit_code": 0,
-      "duration_ms": 4101.42
+      "duration_ms": 5001.61
     },
     "phase1": {
       "ok": true,
@@ -32,7 +32,7 @@
       "table_body_dropped_count": 0,
       "unknown_block_types": [],
       "visual_structure_risk": false,
-      "duration_ms": 233.99
+      "duration_ms": 235.84
     },
     "phase2": {
       "ok": true,
@@ -46,7 +46,7 @@
       "missing_asset_count": 0,
       "list_parent_replaced_count": 1,
       "list_child_rendered_count": 3,
-      "duration_ms": 677.7
+      "duration_ms": 684.83
     },
     "phase3": {
       "ok": true,
@@ -71,7 +71,7 @@
       "textbox_count": 20,
       "picture_count": 1,
       "rendered_png_exists": false,
-      "duration_ms": 48.25
+      "duration_ms": 48.18
     },
     "phase4_eval": {
       "ok": true,
@@ -84,7 +84,7 @@
       "visual_diff_path": null,
       "quality_flags": [],
       "status": "ran",
-      "duration_ms": 1.14
+      "duration_ms": 1.11
     }
   },
   "summary": {

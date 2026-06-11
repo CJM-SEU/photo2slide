@@ -35,8 +35,8 @@
       "shape_type": "rect",
       "source_region_id": "vp_0001",
       "style": {
-        "fill": "#6B5DD3",
-        "line": "#6B5DD3",
+        "fill": "#6B5B95",
+        "line": "#6B5B95",
         "line_width": 0.0,
         "dash": false,
         "opacity": 1.0
@@ -74,7 +74,7 @@
         "primitive_id": "vp_0002",
         "primitive_type": "roundRect",
         "role": "panel_background",
-        "confidence": 0.75
+        "confidence": 0.85
       },
       "bbox": {
         "x": 0.6972,
@@ -89,8 +89,8 @@
       "shape_type": "roundRect",
       "source_region_id": "vp_0003",
       "style": {
-        "fill": "#E8F4F8",
-        "line": "#B8D4E3",
+        "fill": "#F0F8FF",
+        "line": "#D0E0F0",
         "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
@@ -101,34 +101,7 @@
         "primitive_id": "vp_0003",
         "primitive_type": "roundRect",
         "role": "panel_background",
-        "confidence": 0.75
-      },
-      "bbox": {
-        "x": 0.6683,
-        "y": 5.1683,
-        "w": 8.3771,
-        "h": 2.3317
-      }
-    },
-    {
-      "id": "el_shape_roundRect_0003",
-      "kind": "shape",
-      "shape_type": "roundRect",
-      "source_region_id": "vp_0004",
-      "style": {
-        "fill": "#F0F8FF",
-        "line": "#C0D0E0",
-        "line_width": 1.0,
-        "dash": false,
-        "opacity": 0.35
-      },
-      "z_order": 0,
-      "metadata": {
-        "source": "visual_primitive",
-        "primitive_id": "vp_0004",
-        "primitive_type": "roundRect",
-        "role": "panel_background",
-        "confidence": 0.7
+        "confidence": 0.8
       },
       "bbox": {
         "x": 10.0505,
@@ -268,7 +241,7 @@
       "z_order": 50
     },
     {
-      "id": "el_shape_rect_0005",
+      "id": "el_shape_rect_0004",
       "kind": "shape",
       "shape_type": "rect",
       "source_region_id": "vp_fallback_pb_0001",
@@ -288,14 +261,14 @@
         "confidence": 1.0
       },
       "bbox": {
-        "x": 0.3498,
-        "y": 0.6509,
-        "w": 6.4369,
-        "h": 0.6673
+        "x": 10.0505,
+        "y": 2.62,
+        "w": 2.8751,
+        "h": 4.88
       }
     },
     {
-      "id": "el_shape_rect_0006",
+      "id": "el_shape_rect_0005",
       "kind": "shape",
       "shape_type": "rect",
       "source_region_id": "vp_fallback_pb_0002",
@@ -322,7 +295,7 @@
       }
     },
     {
-      "id": "el_shape_rect_0007",
+      "id": "el_shape_rect_0006",
       "kind": "shape",
       "shape_type": "rect",
       "source_region_id": "vp_fallback_pb_0003",
@@ -349,57 +322,32 @@
       }
     },
     {
-      "id": "el_shape_rect_0008",
+      "id": "el_shape_line_0003",
       "kind": "shape",
-      "shape_type": "rect",
-      "source_region_id": "vp_fallback_pb_0004",
+      "shape_type": "line",
+      "source_region_id": "vp_0004",
       "style": {
-        "fill": null,
-        "line": "#999999",
-        "line_width": 0.75,
+        "fill": "#B8D4E3",
+        "line": "#B8D4E3",
+        "line_width": 1.0,
         "dash": false,
-        "opacity": 1.0
+        "opacity": 0.6
       },
-      "z_order": 80,
+      "z_order": 85,
       "metadata": {
         "source": "visual_primitive",
-        "primitive_id": "vp_fallback_pb_0004",
-        "primitive_type": "rect",
-        "role": "panel_border",
-        "confidence": 1.0
+        "primitive_id": "vp_0004",
+        "primitive_type": "line",
+        "role": "divider",
+        "confidence": 0.75
       },
-      "bbox": {
-        "x": 10.0505,
-        "y": 2.62,
-        "w": 2.8751,
-        "h": 4.88
-      }
-    },
-    {
-      "id": "el_shape_ellipse_0004",
-      "kind": "shape",
-      "shape_type": "ellipse",
-      "source_region_id": "vp_0005",
-      "style": {
-        "fill": "#7BC67E",
-        "line": "#7BC67E",
-        "line_width": 0.0,
-        "dash": false,
-        "opacity": 1.0
+      "start": {
+        "x": 0.4167,
+        "y": 2.8125
       },
-      "z_order": 90,
-      "metadata": {
-        "source": "visual_primitive",
-        "primitive_id": "vp_0005",
-        "primitive_type": "ellipse",
-        "role": "number_marker",
-        "confidence": 0.8
-      },
-      "bbox": {
-        "x": 0.625,
-        "y": 1.7188,
-        "w": 0.5208,
-        "h": 0.3125
+      "end": {
+        "x": 9.1667,
+        "y": 2.8125
       }
     },
     {

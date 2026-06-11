@@ -1,0 +1,14 @@
+{
+  "panel_candidate_count_raw": 4,
+  "panel_candidate_count_after_filter": 4,
+  "panel_candidate_dropped_below_threshold": 0,
+  "panel_candidate_truncated_by_topk": 0,
+  "max_panel_border_per_slide": 6,
+  "panel_candidate_score_threshold": 0.45,
+  "panel_candidate_topk_applied": false,
+  "panel_candidate_histogram": {
+    "mixed_content": 2,
+    "image": 0,
+    "text": 2
+  }
+}

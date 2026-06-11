@@ -2,10 +2,10 @@
   "ok": true,
   "schema_version": "slide_ir_v1",
   "input_element_count": 21,
-  "visual_primitive_count": 21,
-  "shape_element_count": 21,
-  "output_element_count": 42,
-  "renderable_primitive_count": 21,
+  "visual_primitive_count": 13,
+  "shape_element_count": 13,
+  "output_element_count": 34,
+  "renderable_primitive_count": 13,
   "dropped_primitive_count": 0,
   "invalid_primitive_count": 0,
   "unsupported_primitive_count": 0,
@@ -18,12 +18,12 @@
     "panel_background": 0,
     "panel_border": 80,
     "divider": 85,
+    "vertical_rule": 85,
     "number_marker": 90
   },
   "shape_type_histogram": {
-    "rect": 14,
-    "roundRect": 2,
-    "line": 1,
+    "rect": 7,
+    "line": 2,
     "ellipse": 4
   },
   "warnings": []

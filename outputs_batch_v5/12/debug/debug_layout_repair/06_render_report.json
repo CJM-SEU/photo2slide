@@ -1,0 +1,387 @@
+{
+  "ok": true,
+  "slide_ir_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/05_slide_ir.json",
+  "output_pptx": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/00_initial_rendered.pptx",
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "aspect_ratio": "16:9"
+  },
+  "input_element_count": 10,
+  "rendered_element_count": 10,
+  "text_element_count": 8,
+  "image_element_count": 2,
+  "shape_element_count": 0,
+  "rendered_shape_count": 0,
+  "failed_shape_count": 0,
+  "unsupported_shape_type_count": 0,
+  "style_warning_count": 0,
+  "shape_type_histogram": {},
+  "missing_asset_count": 0,
+  "failed_element_count": 0,
+  "validation_error_count": 0,
+  "text_overflow_risk_count": 0,
+  "large_font_count": 0,
+  "max_font_size_pt": 18.1,
+  "font_size_stats": {
+    "min": 8.3,
+    "max": 18.1,
+    "avg": 14.7
+  },
+  "warnings": [],
+  "elements": [
+    {
+      "element_id": "el_0001",
+      "source_region_id": "r_0001",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 1.1357784691119683,
+        "y": 1.8822393822393824,
+        "w": 4.140926640926641,
+        "h": 0.40540540540540543
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 15.0,
+      "text_length": 23,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 21.62,
+        "by_width": 23.57,
+        "explicit_line_count": 1,
+        "max_line_len": 23,
+        "total_len": 23,
+        "is_title": false,
+        "is_caption": false,
+        "is_list": true,
+        "is_long_text": false,
+        "max_size": 15.0,
+        "font_size_pt": 15.0
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0002",
+      "source_region_id": "r_0003",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 1.2516085849420842,
+        "y": 2.4324324324324325,
+        "w": 4.401544401544402,
+        "h": 0.3764478764478765
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 16.0,
+      "text_length": 33,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 20.08,
+        "by_width": 17.46,
+        "explicit_line_count": 1,
+        "max_line_len": 33,
+        "total_len": 33,
+        "is_title": false,
+        "is_caption": true,
+        "is_list": false,
+        "is_long_text": false,
+        "max_size": 16.0,
+        "font_size_pt": 16.0
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0003",
+      "source_region_id": "r_0004",
+      "kind": "image",
+      "status": "rendered",
+      "bbox": {
+        "x": 1.1357784691119683,
+        "y": 2.8667953667953667,
+        "w": 5.8494208494208495,
+        "h": 1.8243243243243243
+      },
+      "ppt_shape_type": "picture",
+      "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/extracted/images/a68b592c8d6029749a9cc501fbd4c6352c31de486fdb1876dfa391dbb3704b38.jpg",
+      "image_fit_mode": "contain",
+      "slot_bbox": {
+        "x": 1.135778,
+        "y": 2.866795,
+        "w": 5.849421,
+        "h": 1.824324
+      },
+      "rendered_bbox": {
+        "x": 1.135778,
+        "y": 2.868237,
+        "w": 5.84942,
+        "h": 1.821438
+      },
+      "asset_size": [
+        562,
+        175
+      ],
+      "asset_aspect_ratio": 3.2114,
+      "slot_aspect_ratio": 3.2063,
+      "rendered_aspect_ratio": 3.2114,
+      "aspect_error_pct": 0.0,
+      "aspect_preserved": true
+    },
+    {
+      "element_id": "el_0004",
+      "source_region_id": "r_0007",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 1.2805661138996132,
+        "y": 5.530888030888031,
+        "w": 4.691119691119692,
+        "h": 0.3764478764478765
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 18.1,
+      "text_length": 34,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 20.08,
+        "by_width": 18.06,
+        "explicit_line_count": 1,
+        "max_line_len": 34,
+        "total_len": 34,
+        "is_title": true,
+        "is_caption": false,
+        "is_list": false,
+        "is_long_text": false,
+        "max_size": 24.0,
+        "font_size_pt": 18.1
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0005",
+      "source_region_id": "r_0009",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 1.2805661138996132,
+        "y": 5.9652509652509655,
+        "w": 5.154440154440155,
+        "h": 0.2895752895752896
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 15.0,
+      "text_length": 44,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 15.44,
+        "by_width": 15.34,
+        "explicit_line_count": 1,
+        "max_line_len": 44,
+        "total_len": 44,
+        "is_title": false,
+        "is_caption": false,
+        "is_list": true,
+        "is_long_text": false,
+        "max_size": 15.0,
+        "font_size_pt": 15.0
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0006",
+      "source_region_id": "r_0010",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 1.2805661138996132,
+        "y": 6.341698841698842,
+        "w": 4.864864864864865,
+        "h": 0.694980694980695
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 8.3,
+      "text_length": 77,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 37.07,
+        "by_width": 8.27,
+        "explicit_line_count": 1,
+        "max_line_len": 77,
+        "total_len": 77,
+        "is_title": false,
+        "is_caption": false,
+        "is_list": true,
+        "is_long_text": true,
+        "max_size": 15.0,
+        "font_size_pt": 8.3
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0007",
+      "source_region_id": "r_0012",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 7.419562252895752,
+        "y": 2.4034749034749034,
+        "w": 5.444015444015444,
+        "h": 0.3474903474903475
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 16.0,
+      "text_length": 36,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 18.53,
+        "by_width": 19.8,
+        "explicit_line_count": 1,
+        "max_line_len": 36,
+        "total_len": 36,
+        "is_title": false,
+        "is_caption": true,
+        "is_list": false,
+        "is_long_text": false,
+        "max_size": 16.0,
+        "font_size_pt": 16.0
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0008",
+      "source_region_id": "r_0013",
+      "kind": "image",
+      "status": "rendered",
+      "bbox": {
+        "x": 7.506434839768339,
+        "y": 2.77992277992278,
+        "w": 5.357142857142858,
+        "h": 1.8532818532818534
+      },
+      "ppt_shape_type": "picture",
+      "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/extracted/images/7008067f2de70851cc842a4dd58a96abcd431a79f82c0810db8753cf0be9ac53.jpg",
+      "image_fit_mode": "contain",
+      "slot_bbox": {
+        "x": 7.506435,
+        "y": 2.779923,
+        "w": 5.357143,
+        "h": 1.853282
+      },
+      "rendered_bbox": {
+        "x": 7.518973,
+        "y": 2.779922,
+        "w": 5.332065,
+        "h": 1.853281
+      },
+      "asset_size": [
+        515,
+        179
+      ],
+      "asset_aspect_ratio": 2.8771,
+      "slot_aspect_ratio": 2.8906,
+      "rendered_aspect_ratio": 2.8771,
+      "aspect_error_pct": 0.0,
+      "aspect_preserved": true
+    },
+    {
+      "element_id": "el_0009",
+      "source_region_id": "r_0015",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 7.419562252895752,
+        "y": 5.501930501930502,
+        "w": 5.154440154440155,
+        "h": 0.3474903474903475
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 17.8,
+      "text_length": 38,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 18.53,
+        "by_width": 17.76,
+        "explicit_line_count": 1,
+        "max_line_len": 38,
+        "total_len": 38,
+        "is_title": true,
+        "is_caption": false,
+        "is_list": false,
+        "is_long_text": false,
+        "max_size": 24.0,
+        "font_size_pt": 17.8
+      },
+      "overflow_risk": false,
+      "large_font": false
+    },
+    {
+      "element_id": "el_0010",
+      "source_region_id": "r_0016",
+      "kind": "text",
+      "status": "rendered",
+      "bbox": {
+        "x": 7.448519781853281,
+        "y": 5.9073359073359075,
+        "w": 4.372586872586873,
+        "h": 0.694980694980695
+      },
+      "ppt_shape_type": "textbox",
+      "font_face": "Arial",
+      "font_size_pt": 11.7,
+      "text_length": 49,
+      "line_count": 1,
+      "font_debug": {
+        "by_height": 37.07,
+        "by_width": 11.68,
+        "explicit_line_count": 1,
+        "max_line_len": 49,
+        "total_len": 49,
+        "is_title": false,
+        "is_caption": false,
+        "is_list": true,
+        "is_long_text": true,
+        "max_size": 15.0,
+        "font_size_pt": 11.7
+      },
+      "overflow_risk": false,
+      "large_font": false
+    }
+  ],
+  "image_aspect_audit": {
+    "image_count": 2,
+    "image_fit_mode": "contain",
+    "max_aspect_error_pct": 0.0,
+    "mean_aspect_error_pct": 0.0,
+    "distorted_image_count": 0
+  },
+  "outputs": {
+    "pptx": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/00_initial_rendered.pptx",
+    "pptx_elements": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/06_pptx_elements.json",
+    "render_report": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/06_render_report.json",
+    "rendered_png": null,
+    "render_overlay": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/06_render_overlay.png"
+  },
+  "render_back": {
+    "ok": false,
+    "png_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/06_rendered_pptx.png",
+    "error": "LibreOffice (soffice) not found. Install LibreOffice to enable PPTX→PNG render-back."
+  },
+  "render_overlay": {
+    "ok": true,
+    "path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/debug_layout_repair/06_render_overlay.png",
+    "base": "blank_canvas",
+    "warning": "rendered png not available"
+  }
+}

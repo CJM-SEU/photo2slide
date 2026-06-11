@@ -80,6 +80,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--phase5-model", default=None, type=str)
     p.add_argument("--phase5-render-back", default="false", type=str)
     p.add_argument("--phase5-force-panel-border", default="false", type=str)
+    p.add_argument("--enable-layout-repair-agent", default="false", type=str)
+    p.add_argument("--layout-repair-provider", default="mock", type=str)
+    p.add_argument("--layout-repair-model", default="kimi-k2.5", type=str)
+    p.add_argument("--layout-repair-max-iter", default=3, type=int)
+    p.add_argument("--layout-repair-required", default="false", type=str)
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -189,6 +194,11 @@ def main(argv: list[str] | None = None) -> int:
                 "--stop-at", "eval",
                 "--coordinate-mode", args.coordinate_mode,
                 "--image-fit-mode", args.image_fit_mode,
+                "--enable-layout-repair-agent", args.enable_layout_repair_agent,
+                "--layout-repair-provider", args.layout_repair_provider,
+                "--layout-repair-model", args.layout_repair_model,
+                "--layout-repair-max-iter", str(args.layout_repair_max_iter),
+                "--layout-repair-required", args.layout_repair_required,
             ]
             if args.verbose: pipe_argv.append("--verbose")
             run_one(pipe_argv)

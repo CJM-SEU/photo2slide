@@ -1,0 +1,17 @@
+{
+  "overboxing_audit": {
+    "panel_border_count": 13,
+    "single_text_panel_count": 8,
+    "tiny_panel_border_count": 4,
+    "nested_panel_border_count": 0,
+    "panel_density": 0.5088,
+    "max_panel_border_per_slide": 6,
+    "overboxing_risk": true,
+    "overboxing_reasons": [
+      "panel_border_count_exceeds_limit",
+      "too_many_single_text_panels",
+      "too_many_tiny_borders",
+      "high_panel_density"
+    ]
+  }
+}

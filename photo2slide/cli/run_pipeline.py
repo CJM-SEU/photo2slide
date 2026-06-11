@@ -31,22 +31,24 @@ logger = logging.getLogger(__name__)
 
 # Map user-facing stop_at values to phase keys
 STOP_AT_MAP = {
-    "mineru":    "phase0",
-    "regions":   "phase1",
-    "slide_ir":  "phase2",
-    "pptx":      "phase3",
-    "eval":      "phase4_eval",
+    "mineru":        "phase0",
+    "regions":       "phase1",
+    "slide_ir":      "phase2",
+    "layout_repair": "phase2_5",
+    "pptx":          "phase3",
+    "eval":          "phase4_eval",
 }
 
-PHASE_ORDER = ["phase0", "phase1", "phase2", "phase3", "phase4_eval"]
+PHASE_ORDER = ["phase0", "phase1", "phase2", "phase2_5", "phase3", "phase4_eval"]
 
 # Map user-facing stop_at values to phase keys
 STOP_AT_MAP = {
-    "mineru":    "phase0",
-    "regions":   "phase1",
-    "slide_ir":  "phase2",
-    "pptx":      "phase3",
-    "eval":      "phase4_eval",
+    "mineru":        "phase0",
+    "regions":       "phase1",
+    "slide_ir":      "phase2",
+    "layout_repair": "phase2_5",
+    "pptx":          "phase3",
+    "eval":          "phase4_eval",
 }
 
 
@@ -162,6 +164,39 @@ def _run_phase2(args: Any, run_id: str, out_root: Path, debug_dir: Path) -> dict
         except Exception:
             pass
     return result
+
+
+def _run_phase2_5(args: Any, run_id: str, out_root: Path, debug_dir: Path) -> dict[str, Any]:
+    """Run LayoutIR Repair Agent (Phase 2.5) if enabled."""
+    if not _bool_arg(args.enable_layout_repair_agent):
+        return {"ok": True, "status": "skipped_disabled"}
+
+    input_path = Path(args.input)
+    slide_ir_path = debug_dir / "05_slide_ir.json"
+    if not slide_ir_path.exists():
+        return {"ok": False, "status": "error", "error": "05_slide_ir.json not found"}
+
+    from photo2slide.phase25.layout_repair_agent import run_layout_repair
+    out_layout = debug_dir / "debug_layout_repair"
+
+    summary = run_layout_repair(
+        target_image=input_path,
+        slide_ir_path=slide_ir_path,
+        output_dir=out_layout,
+        provider=args.layout_repair_provider,
+        model=args.layout_repair_model,
+        max_iter=int(args.layout_repair_max_iter),
+        backend=args.layout_repair_provider if args.layout_repair_provider == "mock" else "vlm",
+        image_fit_mode=args.image_fit_mode,
+        run_id=run_id,
+    )
+
+    repaired = summary.get("layout_repair_ok", False)
+    if _bool_arg(args.layout_repair_required) and not repaired:
+        return {"ok": False, "status": "failed_required", "layout_repair_summary": summary}
+
+    return {"ok": True, "status": "ran", "layout_repair_summary": summary,
+            "layout_repaired": repaired}
 
 
 def _run_phase3(args: Any, run_id: str, out_root: Path, debug_dir: Path) -> dict[str, Any]:
@@ -377,6 +412,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--image-fit-mode", default="contain", type=str,
                    choices=["contain", "stretch"])
     p.add_argument("--fit-mode", default="contain", type=str)
+    p.add_argument("--enable-layout-repair-agent", default="false", type=str)
+    p.add_argument("--layout-repair-provider", default="mock", type=str)
+    p.add_argument("--layout-repair-model", default="kimi-k2.5", type=str)
+    p.add_argument("--layout-repair-max-iter", default=3, type=int)
+    p.add_argument("--layout-repair-required", default="false", type=str)
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -407,7 +447,8 @@ def main(argv: list[str] | None = None) -> int:
     phase_results: dict[str, dict[str, Any]] = {}
     phase_runners = {
         "phase0": _run_phase0, "phase1": _run_phase1, "phase2": _run_phase2,
-        "phase3": _run_phase3, "phase4_eval": _run_phase4_eval,
+        "phase2_5": _run_phase2_5, "phase3": _run_phase3,
+        "phase4_eval": _run_phase4_eval,
     }
 
     for i, ph in enumerate(PHASE_ORDER):

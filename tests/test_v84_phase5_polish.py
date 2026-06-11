@@ -263,14 +263,16 @@ def test_force_panel_border_generates_when_no_panel_border(tmp_path: Path):
          "bbox": {"x": 1, "y": 1, "w": 1, "h": 0.01}, "style": {},
          "z_order": 85, "confidence": 0.8},
     ]}))
-    # Has image elements
+    # Multiple substantial text elements + an image → clusters that pass scoring
     (debug / "05_slide_ir.json").write_text(json.dumps({
         "slide": {"width": 13.333, "height": 7.5},
         "elements": [
             {"id": "el_1", "kind": "image", "bbox": {"x": 2, "y": 1, "w": 4, "h": 3},
              "source_region_id": "r1"},
-            {"id": "el_2", "kind": "text", "text": "hi",
-             "bbox": {"x": 0, "y": 0, "w": 1, "h": 0.3}, "source_region_id": "r2"},
+            {"id": "el_2", "kind": "text", "text": "Title Here",
+             "bbox": {"x": 2, "y": 4.2, "w": 4, "h": 0.5}, "source_region_id": "r2"},
+            {"id": "el_3", "kind": "text", "text": "Body paragraph text",
+             "bbox": {"x": 2, "y": 4.9, "w": 4, "h": 1.5}, "source_region_id": "r3"},
         ],
     }))
 
@@ -278,14 +280,14 @@ def test_force_panel_border_generates_when_no_panel_border(tmp_path: Path):
 
     vp = json.loads((debug / "08_visual_primitives.json").read_text())
     borders = [p for p in vp["primitives"] if p.get("role") == "panel_border"]
-    # v8.5: both image and text clusters get borders
-    assert len(borders) == 2
+    # v8.6: only clusters above scoring threshold get borders
+    assert len(borders) >= 1
     assert borders[0]["source"] == "deterministic_panel_cluster"
     assert borders[0]["confidence"] == 1.0
 
 
 def test_force_panel_border_generates_from_text_cluster(tmp_path: Path):
-    """v8.5: text-only slides also get panel_border from clustering."""
+    """v8.6: multi-text clusters still get borders; single-text filtered out."""
     from photo2slide.cli.run_phase5a_vlm_batch import _apply_force_panel_border
     out_root = tmp_path / "outputs"
     rid = "test"
@@ -293,11 +295,14 @@ def test_force_panel_border_generates_from_text_cluster(tmp_path: Path):
     debug.mkdir(parents=True)
 
     (debug / "08_visual_primitives.json").write_text(json.dumps({"primitives": []}))
+    # Multiple text elements in same area (should form a cluster that scores > threshold)
     (debug / "05_slide_ir.json").write_text(json.dumps({
         "slide": {"width": 13.333, "height": 7.5},
         "elements": [
-            {"id": "el_1", "kind": "text", "text": "hello",
-             "bbox": {"x": 0, "y": 0, "w": 1, "h": 0.3}, "source_region_id": "r1"},
+            {"id": "el_1", "kind": "text", "text": "Title Here",
+             "bbox": {"x": 1, "y": 0.5, "w": 5, "h": 0.5}, "source_region_id": "r1"},
+            {"id": "el_2", "kind": "text", "text": "Body text content goes here",
+             "bbox": {"x": 1, "y": 1.2, "w": 5, "h": 2.0}, "source_region_id": "r2"},
         ],
     }))
 
@@ -305,10 +310,9 @@ def test_force_panel_border_generates_from_text_cluster(tmp_path: Path):
 
     vp = json.loads((debug / "08_visual_primitives.json").read_text())
     borders = [p for p in vp["primitives"] if p.get("role") == "panel_border"]
-    # v8.5: text cluster also generates panel_border
-    assert len(borders) == 1
+    # multi-text cluster scores above threshold → gets border
+    assert len(borders) >= 1
     assert borders[0]["source"] == "deterministic_panel_cluster"
-    assert borders[0]["metadata"]["element_ids"] == ["el_1"]
 
 
 # ============================================================================

@@ -17,71 +17,71 @@
       },
       "z_order": 1,
       "confidence": 0.95,
-      "reason": "purple header bar across full width"
+      "reason": "purple header bar spanning full width at top"
     },
     {
       "id": "vp_0002",
       "primitive_type": "roundRect",
       "role": "panel_background",
-      "bbox_px": [50, 160, 620, 420],
+      "bbox_px": [40, 140, 620, 420],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.90,
-      "reason": "light blue panel for Impr. 1, rounded corners"
+      "reason": "light blue panel background for Impr. 1"
     },
     {
       "id": "vp_0003",
       "primitive_type": "roundRect",
       "role": "panel_background",
-      "bbox_px": [50, 480, 620, 700],
+      "bbox_px": [660, 140, 1240, 420],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.90,
-      "reason": "light blue panel for Impr. 2, rounded corners"
+      "reason": "light blue panel background for Impr. 3"
     },
     {
       "id": "vp_0004",
       "primitive_type": "roundRect",
       "role": "panel_background",
-      "bbox_px": [660, 160, 1230, 420],
+      "bbox_px": [40, 440, 620, 680],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.90,
-      "reason": "light blue panel for Impr. 3, rounded corners"
+      "reason": "light blue panel background for Impr. 2"
     },
     {
       "id": "vp_0005",
       "primitive_type": "roundRect",
       "role": "panel_background",
-      "bbox_px": [660, 480, 1230, 700],
+      "bbox_px": [660, 440, 1240, 680],
       "style": {
         "fill_color": "#E8F0F8",
-        "line_color": "#B0C0D0",
-        "line_width": 1.5,
+        "line_color": "#A0A0A0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.90,
-      "reason": "light blue panel for Impr. 4, rounded corners"
+      "reason": "light blue panel background for Impr. 4"
     }
   ]
 }

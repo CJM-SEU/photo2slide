@@ -1,0 +1,194 @@
+{
+  "panel_alignment_audit": {
+    "panel_count": 8,
+    "panel_border_count": 8,
+    "misaligned_panel_count": 0,
+    "text_outside_panel_count": 0,
+    "single_text_panel_count": 0,
+    "tiny_panel_border_count": 0,
+    "overboxing_risk": true,
+    "alignment_ok": true
+  },
+  "overboxing_audit": {
+    "panel_border_count": 4,
+    "single_text_panel_count": 0,
+    "tiny_panel_border_count": 0,
+    "nested_panel_border_count": 0,
+    "panel_density": 0.4844,
+    "max_panel_border_per_slide": 6,
+    "overboxing_risk": true,
+    "overboxing_reasons": [
+      "high_panel_density"
+    ]
+  },
+  "panels": [
+    {
+      "panel_id": "vp_0002",
+      "shape_id": "el_shape_roundRect_0001",
+      "panel_bbox": {
+        "x": 1.0158,
+        "y": 1.7802,
+        "w": 6.0894,
+        "h": 3.0129
+      },
+      "contained_text_count": 2,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 1,
+      "text_union_bbox": {
+        "x": 1.1358,
+        "y": 1.8822,
+        "w": 4.5174,
+        "h": 0.9266
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_0003",
+      "shape_id": "el_shape_roundRect_0002",
+      "panel_bbox": {
+        "x": 7.2996,
+        "y": 2.3015,
+        "w": 5.684,
+        "h": 2.4337
+      },
+      "contained_text_count": 1,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 1,
+      "text_union_bbox": {
+        "x": 7.4196,
+        "y": 2.4035,
+        "w": 5.444,
+        "h": 0.3475
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_0004",
+      "shape_id": "el_shape_roundRect_0003",
+      "panel_bbox": {
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
+      },
+      "contained_text_count": 3,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 0,
+      "text_union_bbox": {
+        "x": 1.2806,
+        "y": 5.5309,
+        "w": 5.1544,
+        "h": 1.5058
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_0005",
+      "shape_id": "el_shape_roundRect_0004",
+      "panel_bbox": {
+        "x": 7.2996,
+        "y": 5.3999,
+        "w": 5.3944,
+        "h": 1.3044
+      },
+      "contained_text_count": 2,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 0,
+      "text_union_bbox": {
+        "x": 7.4196,
+        "y": 5.5019,
+        "w": 5.1544,
+        "h": 1.1004
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_fallback_pb_0001",
+      "shape_id": "el_shape_rect_0005",
+      "panel_bbox": {
+        "x": 1.0158,
+        "y": 1.7802,
+        "w": 6.0894,
+        "h": 3.0129
+      },
+      "contained_text_count": 2,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 1,
+      "text_union_bbox": {
+        "x": 1.1358,
+        "y": 1.8822,
+        "w": 4.5174,
+        "h": 0.9266
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_fallback_pb_0002",
+      "shape_id": "el_shape_rect_0006",
+      "panel_bbox": {
+        "x": 7.2996,
+        "y": 2.3015,
+        "w": 5.684,
+        "h": 2.4337
+      },
+      "contained_text_count": 1,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 1,
+      "text_union_bbox": {
+        "x": 7.4196,
+        "y": 2.4035,
+        "w": 5.444,
+        "h": 0.3475
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_fallback_pb_0003",
+      "shape_id": "el_shape_rect_0007",
+      "panel_bbox": {
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
+      },
+      "contained_text_count": 3,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 0,
+      "text_union_bbox": {
+        "x": 1.2806,
+        "y": 5.5309,
+        "w": 5.1544,
+        "h": 1.5058
+      },
+      "alignment_ok": true
+    },
+    {
+      "panel_id": "vp_fallback_pb_0004",
+      "shape_id": "el_shape_rect_0008",
+      "panel_bbox": {
+        "x": 7.2996,
+        "y": 5.3999,
+        "w": 5.3944,
+        "h": 1.3044
+      },
+      "contained_text_count": 2,
+      "outside_text_count": 0,
+      "outside_text_ids": [],
+      "contained_image_count": 0,
+      "text_union_bbox": {
+        "x": 7.4196,
+        "y": 5.5019,
+        "w": 5.1544,
+        "h": 1.1004
+      },
+      "alignment_ok": true
+    }
+  ]
+}

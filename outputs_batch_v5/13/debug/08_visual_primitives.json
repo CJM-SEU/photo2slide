@@ -12,8 +12,8 @@
       "primitive_type": "rect",
       "role": "page_header_bg",
       "style": {
-        "fill_color": "#6B5DD3",
-        "line_color": "#6B5DD3",
+        "fill_color": "#6B5B95",
+        "line_color": "#6B5B95",
         "line_width": 0.0,
         "dash": false,
         "opacity": 1.0
@@ -22,7 +22,7 @@
       "confidence": 0.95,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "purple gradient header bar at top",
+        "reason": "purple gradient header bar across top",
         "vlm_id": "vp_0001",
         "bbox_px": [
           0,
@@ -50,16 +50,16 @@
         "opacity": 0.35
       },
       "z_order": 0,
-      "confidence": 0.75,
+      "confidence": 0.85,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "light blue panel behind Cooperative Mode section",
+        "reason": "light blue rounded panel behind Competitive Mode section",
         "vlm_id": "vp_0002",
         "bbox_px": [
           40,
-          160,
-          680,
-          380
+          280,
+          880,
+          520
         ],
         "snapped_to": "panel_0002",
         "snap_source": "panel_candidate",
@@ -83,60 +83,21 @@
       "primitive_type": "roundRect",
       "role": "panel_background",
       "style": {
-        "fill_color": "#E8F4F8",
-        "line_color": "#B8D4E3",
-        "line_width": 1.0,
-        "dash": false,
-        "opacity": 0.35
-      },
-      "z_order": 0,
-      "confidence": 0.75,
-      "source": "vlm_visual_primitive_proposal",
-      "metadata": {
-        "reason": "light blue panel behind Competitive Mode section",
-        "vlm_id": "vp_0003",
-        "bbox_px": [
-          40,
-          400,
-          680,
-          680
-        ],
-        "snapped_to": "panel_0003",
-        "snap_source": "panel_candidate",
-        "element_ids": [
-          "el_0007",
-          "el_0008",
-          "el_0009",
-          "el_0011"
-        ]
-      },
-      "bbox": {
-        "x": 0.6683,
-        "y": 5.1683,
-        "w": 8.3771,
-        "h": 2.3317
-      },
-      "id": "vp_0003"
-    },
-    {
-      "primitive_type": "roundRect",
-      "role": "panel_background",
-      "style": {
         "fill_color": "#F0F8FF",
-        "line_color": "#C0D0E0",
+        "line_color": "#D0E0F0",
         "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
       "z_order": 0,
-      "confidence": 0.7,
+      "confidence": 0.8,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
         "reason": "light panel background for Mode Switching Logic section",
-        "vlm_id": "vp_0004",
+        "vlm_id": "vp_0003",
         "bbox_px": [
-          720,
-          160,
+          900,
+          280,
           1240,
           680
         ],
@@ -155,48 +116,52 @@
         "w": 2.8751,
         "h": 4.88
       },
-      "id": "vp_0004"
+      "id": "vp_0003"
     },
     {
-      "primitive_type": "ellipse",
-      "role": "number_marker",
+      "primitive_type": "line",
+      "role": "divider",
       "style": {
-        "fill_color": "#7BC67E",
-        "line_color": "#7BC67E",
-        "line_width": 0.0,
+        "fill_color": "#B8D4E3",
+        "line_color": "#B8D4E3",
+        "line_width": 1.0,
         "dash": false,
-        "opacity": 1.0
+        "opacity": 0.6
       },
-      "z_order": 90,
-      "confidence": 0.8,
+      "z_order": 85,
+      "confidence": 0.75,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "green Mode I badge ellipse",
-        "vlm_id": "vp_0005",
-        "bbox_px": [
-          60,
-          165,
-          110,
-          195
+        "reason": "subtle horizontal divider separating Cooperative and Competitive sections",
+        "vlm_id": "vp_0004",
+        "start_px": [
+          40,
+          270
+        ],
+        "end_px": [
+          880,
+          270
         ]
       },
-      "bbox": {
-        "x": 0.625,
-        "y": 1.7188,
-        "w": 0.5208,
-        "h": 0.3125
+      "start": {
+        "x": 0.4167,
+        "y": 2.8125
       },
-      "id": "vp_0005"
+      "end": {
+        "x": 9.1667,
+        "y": 2.8125
+      },
+      "id": "vp_0004"
     },
     {
       "id": "vp_fallback_pb_0001",
       "primitive_type": "rect",
       "role": "panel_border",
       "bbox": {
-        "x": 0.3498,
-        "y": 0.6509,
-        "w": 6.4369,
-        "h": 0.6673
+        "x": 10.0505,
+        "y": 2.62,
+        "w": 2.8751,
+        "h": 4.88
       },
       "style": {
         "fill_color": null,
@@ -212,7 +177,10 @@
         "vlm_id": "vp_fallback_pb_0001",
         "reason": "force_panel_border from panel cluster",
         "element_ids": [
-          "el_0001"
+          "el_0012",
+          "el_0013",
+          "el_0014",
+          "el_0015"
         ]
       }
     },
@@ -276,37 +244,6 @@
           "el_0008",
           "el_0009",
           "el_0011"
-        ]
-      }
-    },
-    {
-      "id": "vp_fallback_pb_0004",
-      "primitive_type": "rect",
-      "role": "panel_border",
-      "bbox": {
-        "x": 10.0505,
-        "y": 2.62,
-        "w": 2.8751,
-        "h": 4.88
-      },
-      "style": {
-        "fill_color": null,
-        "line_color": "#999999",
-        "line_width": 0.75,
-        "dash": false,
-        "opacity": 1.0
-      },
-      "z_order": 80,
-      "confidence": 1.0,
-      "source": "deterministic_panel_cluster",
-      "metadata": {
-        "vlm_id": "vp_fallback_pb_0004",
-        "reason": "force_panel_border from panel cluster",
-        "element_ids": [
-          "el_0012",
-          "el_0013",
-          "el_0014",
-          "el_0015"
         ]
       }
     }

@@ -115,6 +115,12 @@ def main(argv: list[str] | None = None) -> int:
             _run_step("render_pptx", rid, out_root, debug_phase5, args)
             row = _collect_row(rid, out_root, debug_dir, debug_phase5, render_back, render_back_required, args.input_dir)
 
+            # v8.6: run alignment & overboxing audits after render
+            if _bool_arg(args.panel_alignment_audit):
+                _write_alignment_report(rid, out_root, debug_dir)
+                _write_overboxing_report(rid, debug_dir)
+                _collect_audit_fields(row, debug_dir)
+
             # P0-2: check missing_asset regression vs baseline
             _check_asset_regression(row, out_root, rid)
 
@@ -205,9 +211,13 @@ def _run_step(step: str, rid: str, out_root: Path, debug_dir: Path, args) -> Non
     base = [sys.executable, "-m"]
 
     if step == "propose_vlm":
+        # v8.6: use layout_repaired IR if available
+        slide_ir_for_phase5 = debug_dir / "05_layout_repaired_slide_ir.json"
+        if not slide_ir_for_phase5.exists():
+            slide_ir_for_phase5 = debug_dir / "05_slide_ir.json"
         cmd = base + ["photo2slide.cli.propose_visual_primitives_vlm",
             "--input-image", str(Path(args.input_dir) / f"{rid}.jpeg"),
-            "--slide-ir", str(debug_dir / "05_slide_ir.json"),
+            "--slide-ir", str(slide_ir_for_phase5),
             "--output", str(debug_dir / "08_visual_primitives.json"),
             "--raw-output", str(debug_dir / "08_visual_primitives_vlm_raw.json"),
             "--raw-text-output", str(debug_dir / "08_visual_primitives_vlm_raw_text.txt"),
@@ -222,8 +232,11 @@ def _run_step(step: str, rid: str, out_root: Path, debug_dir: Path, args) -> Non
             cmd += ["--temperature", str(args.temperature)]
 
     elif step == "merge_shapes":
+        slide_ir_for_merge = debug_dir / "05_layout_repaired_slide_ir.json"
+        if not slide_ir_for_merge.exists():
+            slide_ir_for_merge = debug_dir / "05_slide_ir.json"
         cmd = base + ["photo2slide.cli.apply_visual_primitives",
-            "--slide-ir", str(debug_dir / "05_slide_ir.json"),
+            "--slide-ir", str(slide_ir_for_merge),
             "--visual-primitives", str(debug_dir / "08_visual_primitives.json"),
             "--output", str(debug_dir / "08_enhanced_slide_ir.json"),
             "--report", str(debug_dir / "08_apply_visual_primitives_report.json"),
@@ -561,6 +574,7 @@ def _apply_force_panel_border(rid: str, out_root: Path, debug_dir: Path,
     """v8.5: Panel_border fallback using deterministic element clusters."""
     from photo2slide.phase5.panel_grouping import group_elements_into_panels
     from photo2slide.phase5.panel_ir import dump_panel_ir, build_panel_ir
+    from photo2slide.phase5.panel_candidate_scoring import filter_and_rank_panels
 
     visual_ir_path = debug_dir / "08_visual_primitives.json"
     slide_ir_path = debug_dir / "05_slide_ir.json"
@@ -571,8 +585,13 @@ def _apply_force_panel_border(rid: str, out_root: Path, debug_dir: Path,
     si = json.loads(slide_ir_path.read_text(encoding="utf-8"))
     vp = json.loads(visual_ir_path.read_text(encoding="utf-8"))
 
-    # Group into panels (v8.5: full clustering, not just images)
-    panels = group_elements_into_panels(si, pad_lr=pad_lr, pad_tb=pad_lr * 0.85)
+    # Group into panels, then filter by score + top-K (v8.6)
+    panels_raw = group_elements_into_panels(si, pad_lr=pad_lr, pad_tb=pad_lr * 0.85)
+    existing_prims = vp.get("primitives", [])
+    panels, score_report = filter_and_rank_panels(panels_raw, existing_prims,
+                                                   max_panels=6)
+    logger.info("[force-border] %s: %d raw → %d filtered (topK=%s)",
+                rid, len(panels_raw), len(panels), score_report.get("panel_candidate_topk_applied"))
 
     # Save panel candidates
     panel_ir = build_panel_ir(panels, run_id=rid)
@@ -634,8 +653,12 @@ def _apply_force_panel_border(rid: str, out_root: Path, debug_dir: Path,
     }
     (debug_dir / "08_force_panel_border_report.json").write_text(
         json.dumps(fallback_report, indent=2, ensure_ascii=False))
-    logger.info("[force-border] %s: %d panels → %d primitives (text=%d img=%d mixed=%d)",
+    logger.info("[force-border] %s: %d filtered panels → %d primitives (text=%d img=%d mixed=%d)",
                 rid, len(panels), generated, from_text, from_image, from_mixed)
+
+    # Save scoring report
+    (debug_dir / "09_panel_scoring_report.json").write_text(
+        json.dumps(score_report, indent=2, ensure_ascii=False))
 
     # draw overlay
     _draw_panel_overlay(rid, out_root, debug_dir, panels)
@@ -652,6 +675,75 @@ def _primitive_iou(a: dict, b: dict) -> float:
     inter = (ix2 - ix) * (iy2 - iy)
     union = aw * ah + bw * bh - inter
     return inter / union if union > 0 else 0.0
+
+
+# ---------------------------------------------------------------------------
+# v8.6: panel alignment report + overboxing audit
+# ---------------------------------------------------------------------------
+
+
+def _write_alignment_report(rid: str, out_root: Path, debug_dir: Path) -> None:
+    """Write 09_panel_alignment_report.json from enhanced SlideIR."""
+    from photo2slide.phase5.panel_alignment_audit import audit_panel_alignment
+    from photo2slide.phase5.overboxing_audit import audit_overboxing
+
+    enhanced_si_path = debug_dir / "08_enhanced_slide_ir.json"
+    panel_cand_path = debug_dir / "09_panel_candidates.json"
+
+    if not enhanced_si_path.exists():
+        return
+    esi = json.loads(enhanced_si_path.read_text(encoding="utf-8"))
+    panels_raw = json.loads(panel_cand_path.read_text(encoding="utf-8")).get("panels", []) if panel_cand_path.exists() else []
+
+    alignment = audit_panel_alignment(esi, panels_raw)
+    overboxing = audit_overboxing(panels_raw)
+
+    # Count panels rendered as shapes in ese
+    shape_panels = [e for e in esi.get("elements", [])
+                    if e.get("kind") == "shape" and e.get("metadata", {}).get("role") in ("panel_border", "panel_background")]
+    single_text_shapes = sum(1 for sp in shape_panels if len(sp.get("metadata", {}).get("element_ids", [])) == 1)
+
+    report = {
+        "panel_alignment_audit": {
+            "panel_count": alignment.get("panel_count", 0),
+            "panel_border_count": len(shape_panels),
+            "misaligned_panel_count": alignment.get("misaligned_panel_count", 0),
+            "text_outside_panel_count": alignment.get("text_outside_panel_count", 0),
+            "single_text_panel_count": single_text_shapes,
+            "tiny_panel_border_count": overboxing.get("tiny_panel_border_count", 0),
+            "overboxing_risk": overboxing.get("overboxing_risk", False),
+            "alignment_ok": alignment.get("alignment_ok", True),
+        },
+        "overboxing_audit": overboxing,
+        "panels": alignment.get("panels", []),
+    }
+    (debug_dir / "09_panel_alignment_report.json").write_text(
+        json.dumps(report, indent=2, ensure_ascii=False))
+    logger.info("[v8.6] alignment report: %s", debug_dir / "09_panel_alignment_report.json")
+
+
+def _write_overboxing_report(rid: str, debug_dir: Path) -> None:
+    """Write 09_overboxing_report.json."""
+    from photo2slide.phase5.overboxing_audit import audit_overboxing
+
+    panel_cand_path = debug_dir / "09_panel_candidates.json"
+    panels = json.loads(panel_cand_path.read_text(encoding="utf-8")).get("panels", []) if panel_cand_path.exists() else []
+    overboxing = audit_overboxing(panels)
+    (debug_dir / "09_overboxing_report.json").write_text(
+        json.dumps({"overboxing_audit": overboxing}, indent=2, ensure_ascii=False))
+    logger.info("[v8.6] overboxing: risk=%s count=%d", overboxing["overboxing_risk"], overboxing["panel_border_count"])
+
+
+def _collect_audit_fields(row: dict, debug_dir: Path) -> None:
+    """Pull overboxing + alignment fields into the batch row."""
+    try:
+        ar = json.loads((debug_dir / "09_panel_alignment_report.json").read_text(encoding="utf-8"))
+        p = ar.get("panel_alignment_audit", {})
+        for k in ("panel_border_count", "single_text_panel_count", "tiny_panel_border_count",
+                  "overboxing_risk", "alignment_ok"):
+            row[k] = p.get(k)
+    except Exception:
+        pass
 
 
 if __name__ == "__main__":

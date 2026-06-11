@@ -258,7 +258,7 @@ def test_panel_ir_roundtrip(tmp_path: Path):
 
 
 def test_force_panel_border_from_text_cluster(tmp_path: Path):
-    """v8.5: text-only clusters also get panel_border."""
+    """v8.6: multi-text clusters get borders; single-text filtered by scoring."""
     from photo2slide.cli.run_phase5a_vlm_batch import _apply_force_panel_border
     import json
     from pathlib import Path
@@ -269,13 +269,18 @@ def test_force_panel_border_from_text_cluster(tmp_path: Path):
     debug.mkdir(parents=True)
 
     (debug / "08_visual_primitives.json").write_text(json.dumps({"primitives": []}))
+    # Two separate multi-text clusters — each should score above threshold
     (debug / "05_slide_ir.json").write_text(json.dumps({
         "slide": {"width": 13.333, "height": 7.5},
         "elements": [
-            {"id": "t1", "kind": "text", "text": "hello world",
-             "bbox": {"x": 1.0, "y": 0.5, "w": 4.0, "h": 2.0}, "source_region_id": "r1"},
-            {"id": "t2", "kind": "text", "text": "more text far away",
-             "bbox": {"x": 1.0, "y": 5.0, "w": 3.0, "h": 1.0}, "source_region_id": "r2"},
+            {"id": "t1", "kind": "text", "text": "Block A Title",
+             "bbox": {"x": 1.0, "y": 0.5, "w": 4.0, "h": 0.5}, "source_region_id": "r1"},
+            {"id": "t2", "kind": "text", "text": "Block A body text goes here",
+             "bbox": {"x": 1.0, "y": 1.2, "w": 4.0, "h": 1.5}, "source_region_id": "r2"},
+            {"id": "t3", "kind": "text", "text": "Block B Title",
+             "bbox": {"x": 1.0, "y": 4.5, "w": 3.0, "h": 0.5}, "source_region_id": "r3"},
+            {"id": "t4", "kind": "text", "text": "Block B body text",
+             "bbox": {"x": 1.0, "y": 5.2, "w": 3.0, "h": 1.0}, "source_region_id": "r4"},
         ],
     }))
 
@@ -283,6 +288,7 @@ def test_force_panel_border_from_text_cluster(tmp_path: Path):
 
     vp = json.loads((debug / "08_visual_primitives.json").read_text())
     borders = [p for p in vp["primitives"] if p.get("role") == "panel_border"]
+    # v8.6: multi-text clusters pass scoring → get borders; single clusters filtered
     assert len(borders) >= 1
     assert all(b["source"] == "deterministic_panel_cluster" for b in borders)
 

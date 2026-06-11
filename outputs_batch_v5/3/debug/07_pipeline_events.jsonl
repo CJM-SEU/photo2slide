@@ -1,12 +1,14 @@
-{"step": "pipeline", "event": "start", "level": "info", "input": "/Users/mac/Desktop/P2S/Raw_photos/3.jpeg", "run_id": "3", "stop_at": "eval", "ts": "2026-06-11T08:40:13.623", "phase": "pipeline"}
-{"step": "phase0", "event": "start", "level": "info", "ts": "2026-06-11T08:40:13.623", "phase": "pipeline", "run_id": "3"}
-{"step": "phase0", "event": "end", "level": "info", "ok": true, "duration_ms": 4101.42, "ts": "2026-06-11T08:40:17.725", "phase": "pipeline", "run_id": "3"}
-{"step": "phase1", "event": "start", "level": "info", "ts": "2026-06-11T08:40:17.725", "phase": "pipeline", "run_id": "3"}
-{"step": "phase1", "event": "end", "level": "info", "ok": true, "duration_ms": 233.99, "ts": "2026-06-11T08:40:17.959", "phase": "pipeline", "run_id": "3"}
-{"step": "phase2", "event": "start", "level": "info", "ts": "2026-06-11T08:40:17.959", "phase": "pipeline", "run_id": "3"}
-{"step": "phase2", "event": "end", "level": "info", "ok": true, "duration_ms": 677.7, "ts": "2026-06-11T08:40:18.637", "phase": "pipeline", "run_id": "3"}
-{"step": "phase3", "event": "start", "level": "info", "ts": "2026-06-11T08:40:18.637", "phase": "pipeline", "run_id": "3"}
-{"step": "phase3", "event": "end", "level": "info", "ok": true, "duration_ms": 48.25, "ts": "2026-06-11T08:40:18.685", "phase": "pipeline", "run_id": "3"}
-{"step": "phase4_eval", "event": "start", "level": "info", "ts": "2026-06-11T08:40:18.685", "phase": "pipeline", "run_id": "3"}
-{"step": "phase4_eval", "event": "end", "level": "info", "ok": true, "duration_ms": 1.14, "ts": "2026-06-11T08:40:18.687", "phase": "pipeline", "run_id": "3"}
-{"step": "pipeline", "event": "end", "level": "info", "duration_ms": 5063.64, "ok": true, "ts": "2026-06-11T08:40:18.687", "phase": "pipeline", "run_id": "3"}
+{"step": "pipeline", "event": "start", "level": "info", "input": "/Users/mac/Desktop/P2S/Raw_photos/3.jpeg", "run_id": "3", "stop_at": "eval", "ts": "2026-06-11T10:05:50.751", "phase": "pipeline"}
+{"step": "phase0", "event": "start", "level": "info", "ts": "2026-06-11T10:05:50.751", "phase": "pipeline", "run_id": "3"}
+{"step": "phase0", "event": "end", "level": "info", "ok": true, "duration_ms": 5001.61, "ts": "2026-06-11T10:05:55.753", "phase": "pipeline", "run_id": "3"}
+{"step": "phase1", "event": "start", "level": "info", "ts": "2026-06-11T10:05:55.753", "phase": "pipeline", "run_id": "3"}
+{"step": "phase1", "event": "end", "level": "info", "ok": true, "duration_ms": 235.84, "ts": "2026-06-11T10:05:55.989", "phase": "pipeline", "run_id": "3"}
+{"step": "phase2", "event": "start", "level": "info", "ts": "2026-06-11T10:05:55.989", "phase": "pipeline", "run_id": "3"}
+{"step": "phase2", "event": "end", "level": "info", "ok": true, "duration_ms": 684.83, "ts": "2026-06-11T10:05:56.674", "phase": "pipeline", "run_id": "3"}
+{"step": "phase2_5", "event": "start", "level": "info", "ts": "2026-06-11T10:05:56.674", "phase": "pipeline", "run_id": "3"}
+{"step": "phase2_5", "event": "end", "level": "info", "ok": true, "duration_ms": 193.05, "ts": "2026-06-11T10:05:56.867", "phase": "pipeline", "run_id": "3"}
+{"step": "phase3", "event": "start", "level": "info", "ts": "2026-06-11T10:05:56.867", "phase": "pipeline", "run_id": "3"}
+{"step": "phase3", "event": "end", "level": "info", "ok": true, "duration_ms": 48.18, "ts": "2026-06-11T10:05:56.915", "phase": "pipeline", "run_id": "3"}
+{"step": "phase4_eval", "event": "start", "level": "info", "ts": "2026-06-11T10:05:56.915", "phase": "pipeline", "run_id": "3"}
+{"step": "phase4_eval", "event": "end", "level": "info", "ok": true, "duration_ms": 1.11, "ts": "2026-06-11T10:05:56.917", "phase": "pipeline", "run_id": "3"}
+{"step": "pipeline", "event": "end", "level": "info", "duration_ms": 6165.63, "ok": true, "ts": "2026-06-11T10:05:56.917", "phase": "pipeline", "run_id": "3"}
