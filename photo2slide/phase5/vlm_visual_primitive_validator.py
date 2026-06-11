@@ -86,17 +86,23 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
     slide_h = float(slide.get("height", 7.5))
 
     report: dict[str, Any] = {
-        "ok": True, "backend": "validator",
+        "system_ok": True, "visual_ir_ok": True,
+        "all_primitives_kept": True, "backend": "validator",
         "raw_primitive_count": 0, "kept_primitive_count": 0,
         "dropped_primitive_count": 0, "low_confidence_drop_count": 0,
         "unsupported_primitive_count": 0, "bbox_out_of_bounds_count": 0,
         "role_normalized_count": 0, "semantic_redraw_blocked_count": 0,
-        "forbidden_region_drop_count": 0, "style_warning_count": 0,
+        "forbidden_region_drop_count": 0,
+        "background_area_drop_count": 0, "background_opacity_clamped_count": 0,
+        "background_z_order_clamped_count": 0,
+        "style_warning_count": 0,
         "shape_type_histogram": {}, "role_histogram": {}, "warnings": [],
     }
 
     raw_schema = raw_proposal.get("schema_version", "")
     if raw_schema not in ACCEPTED_RAW_SCHEMAS:
+        report["system_ok"] = False
+        report["visual_ir_ok"] = False
         report["ok"] = False
         report["error"] = f"unsupported raw schema: {raw_schema!r}"
         return _empty_ir(), report
@@ -105,6 +111,8 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
     img_w = float(img_size.get("width", 0))
     img_h = float(img_size.get("height", 0))
     if img_w <= 0 or img_h <= 0:
+        report["system_ok"] = False
+        report["visual_ir_ok"] = False
         report["ok"] = False
         report["error"] = "invalid image_size in raw proposal"
         report["warnings"].append({"type": "invalid_image_size"})
@@ -153,12 +161,6 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
         report["style_warning_count"] += sw
 
         z_order = int(rp.get("z_order", 0))
-        if role in ("background_block", "section_header_bg"):
-            z_order = 0
-        elif ptype == "line":
-            z_order = max(z_order, 5)
-        elif role == "number_marker":
-            z_order = 10
 
         # -- geometry (DYNAMIC conversion — Fix 4) --
         if ptype == "line":
@@ -174,6 +176,7 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
                 else:
                     start_inch = _px_to_inch_point(sx, sy, img_w=img_w, img_h=img_h, slide_w=slide_w, slide_h=slide_h)
                     end_inch = _px_to_inch_point(ex, ey, img_w=img_w, img_h=img_h, slide_w=slide_w, slide_h=slide_h)
+            bpx = None  # line has no bbox_px
         else:
             bpx = rp.get("bbox_px") or rp.get("bbox", [])
             if len(bpx) != 4:
@@ -188,6 +191,27 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
                         bbox_inch["x"] + bbox_inch["w"] > slide_w + 0.01 or
                         bbox_inch["y"] + bbox_inch["h"] > slide_h + 0.01):
                         drop = "bbox_out_of_bounds"
+
+        # P1-3: conservative background gate (after bpx extraction, before keep)
+        if drop is None and role in ("panel_background", "background_block", "decorative_block"):
+            bg_drop = _apply_background_gate(bpx, img_w, img_h, style, report, pid, ptype)
+            if bg_drop:
+                continue  # area too large → dropped
+            # Survived: clamp opacity and z_order
+            if style.get("opacity", 1.0) > 0.45:
+                style["opacity"] = 0.35
+                report["background_opacity_clamped_count"] += 1
+            if z_order > 1:
+                z_order = 1
+                report["background_z_order_clamped_count"] += 1
+
+        # Final z_order adjustments
+        if role in ("background_block", "section_header_bg"):
+            z_order = max(z_order, 0)  # keep z_order within reasonable range
+        elif ptype == "line":
+            z_order = max(z_order, 5)
+        elif role == "number_marker":
+            z_order = 10
 
         if drop:
             if drop == "bbox_out_of_bounds":
@@ -219,13 +243,14 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
 
     report["kept_primitive_count"] = len(kept)
 
-    # Fix 3: report.ok = all drops zero
-    report["ok"] = (
-        report.get("dropped_primitive_count", 0) == 0 and
-        report.get("unsupported_primitive_count", 0) == 0 and
-        report.get("bbox_out_of_bounds_count", 0) == 0 and
-        report.get("low_confidence_drop_count", 0) == 0
+    # P1-2: report semantics — filtering primitives is normal, not failure
+    report["all_primitives_kept"] = (
+        report.get("dropped_primitive_count", 0) == 0
     )
+    # system_ok: no schema/image_size/api errors → validator itself didn't crash
+    # visual_ir_ok: output is valid VisualPrimitiveIR (even if some primitives dropped)
+    report["visual_ir_ok"] = report.get("system_ok", True)  # schema valid → ir valid
+    report["ok"] = report["system_ok"] and report["visual_ir_ok"]
 
     vp_ir: dict[str, Any] = {
         "schema_version": VISUAL_PRIMITIVE_SCHEMA,
@@ -236,6 +261,49 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
     }
 
     return vp_ir, report
+
+
+# ---------------------------------------------------------------------------
+# P1-3: conservative background primitive gate
+# ---------------------------------------------------------------------------
+
+BG_ROLES = {"panel_background", "background_block", "decorative_block"}
+BG_MAX_AREA_RATIO = 0.35
+
+
+def _apply_background_gate(
+    bpx: list[float] | None,
+    img_w: float, img_h: float,
+    style: dict[str, Any],
+    report: dict[str, Any],
+    pid: str, ptype: str,
+) -> bool:
+    """Return True if this background primitive should be dropped.
+
+    Rules:
+    - area_ratio > BG_MAX_AREA_RATIO → drop
+    - opacity > 0.45 → clamp to 0.35
+    - z_order clamped in caller
+    """
+    if bpx is None:
+        return False  # line primitives can't be backgrounds
+
+    x0, y0, x1, y1 = [float(v) for v in bpx]
+    area_px = abs((x1 - x0) * (y1 - y0))
+    image_area = img_w * img_h
+    area_ratio = area_px / image_area if image_area > 0 else 1.0
+
+    if area_ratio > BG_MAX_AREA_RATIO:
+        report["background_area_drop_count"] += 1
+        report["dropped_primitive_count"] += 1
+        report["warnings"].append({
+            "type": "background_area_drop", "primitive_id": pid,
+            "primitive_type": ptype,
+            "detail": f"area_ratio={area_ratio:.2f} > {BG_MAX_AREA_RATIO}",
+        })
+        return True
+
+    return False
 
 
 def _empty_ir() -> dict[str, Any]:

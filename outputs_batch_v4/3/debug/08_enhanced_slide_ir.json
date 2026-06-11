@@ -36,7 +36,7 @@
       "source_region_id": "vp_0001",
       "style": {
         "fill": "#E8E8E8",
-        "line": "#000000",
+        "line": "#CCCCCC",
         "line_width": 0.0,
         "dash": false,
         "opacity": 1.0
@@ -53,61 +53,7 @@
         "x": 0.0,
         "y": 0.0,
         "w": 13.3333,
-        "h": 0.8333
-      }
-    },
-    {
-      "id": "el_shape_rect_0002",
-      "kind": "shape",
-      "shape_type": "rect",
-      "source_region_id": "vp_0003",
-      "style": {
-        "fill": "#F0F0F0",
-        "line": "#808080",
-        "line_width": 1.0,
-        "dash": false,
-        "opacity": 1.0
-      },
-      "z_order": 3,
-      "metadata": {
-        "source": "visual_primitive",
-        "primitive_id": "vp_0003",
-        "primitive_type": "rect",
-        "role": "panel_border",
-        "confidence": 0.82
-      },
-      "bbox": {
-        "x": 5.2083,
-        "y": 1.4062,
-        "w": 7.8125,
-        "h": 2.9688
-      }
-    },
-    {
-      "id": "el_shape_rect_0003",
-      "kind": "shape",
-      "shape_type": "rect",
-      "source_region_id": "vp_0004",
-      "style": {
-        "fill": "#F5F0E0",
-        "line": "#A05030",
-        "line_width": 2.0,
-        "dash": false,
-        "opacity": 1.0
-      },
-      "z_order": 4,
-      "metadata": {
-        "source": "visual_primitive",
-        "primitive_id": "vp_0004",
-        "primitive_type": "rect",
-        "role": "panel_background",
-        "confidence": 0.85
-      },
-      "bbox": {
-        "x": 5.2083,
-        "y": 4.6354,
-        "w": 7.8125,
-        "h": 2.6562
+        "h": 0.9375
       }
     },
     {
@@ -116,9 +62,9 @@
       "shape_type": "line",
       "source_region_id": "vp_0002",
       "style": {
-        "fill": "#000000",
-        "line": "#C49400",
-        "line_width": 3.0,
+        "fill": "#D4A84B",
+        "line": "#D4A84B",
+        "line_width": 2.0,
         "dash": false,
         "opacity": 1.0
       },
@@ -128,26 +74,26 @@
         "primitive_id": "vp_0002",
         "primitive_type": "line",
         "role": "divider",
-        "confidence": 0.88
+        "confidence": 0.9
       },
       "start": {
-        "x": 0.2083,
-        "y": 1.1979
+        "x": 0.0,
+        "y": 0.9375
       },
       "end": {
-        "x": 13.125,
-        "y": 1.1979
+        "x": 13.3333,
+        "y": 0.9375
       }
     },
     {
-      "id": "el_shape_line_0004",
+      "id": "el_shape_line_0002",
       "kind": "shape",
       "shape_type": "line",
       "source_region_id": "vp_0005",
       "style": {
-        "fill": "#000000",
-        "line": "#C49400",
-        "line_width": 3.0,
+        "fill": "#D4A84B",
+        "line": "#D4A84B",
+        "line_width": 2.0,
         "dash": false,
         "opacity": 1.0
       },
@@ -157,25 +103,25 @@
         "primitive_id": "vp_0005",
         "primitive_type": "line",
         "role": "vertical_rule",
-        "confidence": 0.87
+        "confidence": 0.85
       },
       "start": {
-        "x": 0.625,
-        "y": 1.6667
+        "x": 6.6667,
+        "y": 0.9375
       },
       "end": {
-        "x": 0.625,
-        "y": 7.0833
+        "x": 6.6667,
+        "y": 7.5
       }
     },
     {
-      "id": "el_shape_ellipse_0005",
+      "id": "el_shape_ellipse_0003",
       "kind": "shape",
       "shape_type": "ellipse",
       "source_region_id": "vp_0006",
       "style": {
-        "fill": "#F5E6C8",
-        "line": "#C49400",
+        "fill": "#FDF8E8",
+        "line": "#D4A84B",
         "line_width": 2.0,
         "dash": false,
         "opacity": 1.0
@@ -189,20 +135,20 @@
         "confidence": 0.9
       },
       "bbox": {
-        "x": 0.4687,
-        "y": 1.6667,
-        "w": 0.3125,
-        "h": 0.3125
+        "x": 0.0952,
+        "y": 1.875,
+        "w": 0.7619,
+        "h": 0.75
       }
     },
     {
-      "id": "el_shape_ellipse_0006",
+      "id": "el_shape_ellipse_0004",
       "kind": "shape",
       "shape_type": "ellipse",
       "source_region_id": "vp_0007",
       "style": {
-        "fill": "#F5E6C8",
-        "line": "#C49400",
+        "fill": "#FDF8E8",
+        "line": "#D4A84B",
         "line_width": 2.0,
         "dash": false,
         "opacity": 1.0
@@ -216,20 +162,20 @@
         "confidence": 0.9
       },
       "bbox": {
-        "x": 0.4687,
-        "y": 2.9167,
-        "w": 0.3125,
-        "h": 0.3125
+        "x": 0.0952,
+        "y": 3.0,
+        "w": 0.7619,
+        "h": 0.75
       }
     },
     {
-      "id": "el_shape_ellipse_0007",
+      "id": "el_shape_ellipse_0005",
       "kind": "shape",
       "shape_type": "ellipse",
       "source_region_id": "vp_0008",
       "style": {
-        "fill": "#F5E6C8",
-        "line": "#C49400",
+        "fill": "#FDF8E8",
+        "line": "#D4A84B",
         "line_width": 2.0,
         "dash": false,
         "opacity": 1.0
@@ -243,20 +189,20 @@
         "confidence": 0.9
       },
       "bbox": {
-        "x": 0.4687,
-        "y": 4.1667,
-        "w": 0.3125,
-        "h": 0.3125
+        "x": 0.0952,
+        "y": 4.125,
+        "w": 0.7619,
+        "h": 0.75
       }
     },
     {
-      "id": "el_shape_ellipse_0008",
+      "id": "el_shape_ellipse_0006",
       "kind": "shape",
       "shape_type": "ellipse",
       "source_region_id": "vp_0009",
       "style": {
-        "fill": "#F5E6C8",
-        "line": "#C49400",
+        "fill": "#FDF8E8",
+        "line": "#D4A84B",
         "line_width": 2.0,
         "dash": false,
         "opacity": 1.0
@@ -270,10 +216,10 @@
         "confidence": 0.9
       },
       "bbox": {
-        "x": 0.4687,
-        "y": 5.4167,
-        "w": 0.3125,
-        "h": 0.3125
+        "x": 0.0952,
+        "y": 5.625,
+        "w": 0.7619,
+        "h": 0.75
       }
     },
     {

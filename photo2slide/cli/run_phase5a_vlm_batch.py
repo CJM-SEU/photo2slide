@@ -44,6 +44,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--model", default=None, type=str)
     p.add_argument("--temperature", default=None, type=float)
     p.add_argument("--render-back", default="false", type=str)
+    p.add_argument("--render-back-required", default="false", type=str,
+                   help="Fail run if render-back fails (default: false)")
     p.add_argument("--continue-on-error", default="true", type=str)
     p.add_argument("--clean-phase5a-artifacts", action="store_true",
                    help="Remove stale Phase 5A artifacts before each run")
@@ -63,6 +65,7 @@ def main(argv: list[str] | None = None) -> int:
     out_root.mkdir(parents=True, exist_ok=True)
     continue_on_error = _bool_arg(args.continue_on_error)
     render_back = _bool_arg(args.render_back)
+    render_back_required = _bool_arg(args.render_back_required)
 
     # Resolve run_ids
     if args.run_ids:
@@ -92,19 +95,27 @@ def main(argv: list[str] | None = None) -> int:
             _run_step("propose_vlm", rid, out_root, debug_dir, args)
             _run_step("merge_shapes", rid, out_root, debug_dir, args)
             _run_step("render_pptx", rid, out_root, debug_phase5, args)
-            row = _collect_row(rid, out_root, debug_dir, debug_phase5, render_back, args.input_dir)
+            row = _collect_row(rid, out_root, debug_dir, debug_phase5, render_back, render_back_required, args.input_dir)
 
-            # Fix 5: row.ok requires api_call_ok + parse_ok + render_ok
+            # P0-2: check missing_asset regression vs baseline
+            _check_asset_regression(row, out_root, rid)
+
+            # Fix 5: row.ok requires api_call_ok + parse_ok + render_ok + no asset regression
             api_ok = row.get("api_call_ok")
             parse_ok = row.get("parse_ok")
             render_ok = row.get("render_ok")
             system_err = row.get("system_error", False)
+            missing_asset_regression = row.get("missing_asset_regression", False)
+            # P1-1: render_back_required → fail if render_back failed
+            rb_failed_required = render_back_required and row.get("render_back_ok") is False
 
             row["ok"] = (
-                (api_ok is True or api_ok is None)  # None = mock/skipped
+                (api_ok is True or api_ok is None)
                 and (parse_ok is True or parse_ok is None)
                 and not system_err
                 and render_ok is True
+                and not missing_asset_regression
+                and not rb_failed_required
             )
         except Exception as exc:
             row["error_message"] = str(exc); row["ok"] = False
@@ -195,12 +206,18 @@ def _run_step(step: str, rid: str, out_root: Path, debug_dir: Path, args) -> Non
         ]
     elif step == "render_pptx":
         enriched_si = out_root / rid / "debug" / "08_enhanced_slide_ir.json"
+        # P0-1: resolve manifest so image assets survive across environments
+        manifest_path = out_root / rid / "mineru" / rid / "manifest.json"
+        manifest_arg = []
+        if manifest_path.exists():
+            manifest_arg = ["--manifest", str(manifest_path)]
+
         cmd = base + ["photo2slide.cli.render_pptx",
             "--slide-ir", str(enriched_si),
             "--output", str(out_root / rid / f"{rid}_phase5a_vlm.pptx"),
             "--debug-dir", str(out_root / rid / "debug_phase5a_vlm"),
             "--render-back", str(args.render_back),
-        ]
+        ] + manifest_arg
     else:
         return
 
@@ -214,11 +231,25 @@ def _run_step(step: str, rid: str, out_root: Path, debug_dir: Path, args) -> Non
 
 def _collect_row(rid: str, out_root: Path, debug_dir: Path,
                  debug_phase5: Path, render_back: bool,
+                 render_back_required: bool = False,
                  input_dir: str = "Raw_photos") -> dict:
-    row: dict = {"run_id": rid, "render_back_status": "skipped" if not render_back else "not_requested"}
+    row: dict = {
+        "run_id": rid,
+        "render_back_status": "skipped" if not render_back else "not_requested",
+        "visual_qa_ok": None,
+        "render_back_ok": None,
+        "render_back_required": render_back_required,
+    }
     # Pre-conditions
     row["input_image_exists"] = (Path(input_dir) / f"{rid}.jpeg").exists()
     row["slide_ir_exists"] = (debug_dir / "05_slide_ir.json").exists()
+
+    # P0-1: manifest tracking
+    manifest_path = out_root / rid / "mineru" / rid / "manifest.json"
+    row["manifest_path"] = str(manifest_path)
+    row["manifest_exists"] = manifest_path.exists()
+    row["manifest_passed_to_renderer"] = manifest_path.exists()
+
     paths = {
         "response_json": debug_dir / "08_visual_primitives_vlm_response.json",
         "raw_text": debug_dir / "08_visual_primitives_vlm_raw_text.txt",
@@ -240,6 +271,8 @@ def _collect_row(rid: str, out_root: Path, debug_dir: Path,
                   "unsupported_primitive_count", "bbox_out_of_bounds_count",
                   "low_confidence_drop_count", "asset_overlap_drop_count",
                   "semantic_redraw_blocked_count", "forbidden_region_drop_count",
+                  "background_area_drop_count", "background_opacity_clamped_count",
+                  "background_z_order_clamped_count",
                   "gate_drop_count", "validator_drop_count",
                   "z_order_adjust_count", "fill_removed_count",
                   "vlm_duration_ms", "vlm_error", "vlm_error_type", "parse_error",
@@ -250,7 +283,8 @@ def _collect_row(rid: str, out_root: Path, debug_dir: Path,
     if paths["render_report"].exists():
         rr = json.loads(paths["render_report"].read_text(encoding="utf-8"))
         for k in ("shape_element_count", "rendered_shape_count", "failed_shape_count",
-                  "missing_asset_count", "failed_element_count"):
+                  "missing_asset_count", "failed_element_count",
+                  "unsupported_shape_type_count"):
             row[k] = rr.get(k)
         row["render_ok"] = rr.get("ok", False)
         rb_result = rr.get("render_back", {})
@@ -258,15 +292,38 @@ def _collect_row(rid: str, out_root: Path, debug_dir: Path,
             if rb_result.get("ok"):
                 row["render_back_status"] = "ok"
                 row["render_back_ok"] = True
+                row["visual_qa_ok"] = True
             else:
                 row["render_back_status"] = "failed"
                 row["render_back_ok"] = False
+                row["visual_qa_ok"] = False
         else:
             row["render_back_status"] = "skipped"
             row["render_back_ok"] = None
+            row["visual_qa_ok"] = None
         row["output_pptx"] = rr.get("output_pptx", "")
 
     return row
+
+
+def _check_asset_regression(row: dict, out_root: Path, rid: str) -> None:
+    """P0-2: compare Phase5 missing_asset_count against baseline."""
+    row.setdefault("missing_asset_regression", False)
+    row.setdefault("baseline_missing_asset_count", None)
+
+    baseline_rpt = out_root / rid / "debug" / "06_render_report.json"
+    if baseline_rpt.exists():
+        br = json.loads(baseline_rpt.read_text(encoding="utf-8"))
+        row["baseline_missing_asset_count"] = br.get("missing_asset_count", 0)
+
+    phase5_missing = row.get("missing_asset_count", 0)
+    baseline_missing = row.get("baseline_missing_asset_count")
+    if baseline_missing is not None and phase5_missing > baseline_missing:
+        row["missing_asset_regression"] = True
+        row["error_message"] = (row.get("error_message") or "").strip()
+        if row["error_message"]:
+            row["error_message"] += "; "
+        row["error_message"] += f"missing_asset_regression: baseline={baseline_missing} phase5={phase5_missing}"
 
 
 if __name__ == "__main__":

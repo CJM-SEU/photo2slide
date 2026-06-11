@@ -200,6 +200,7 @@ def _process_one(
         result["error_type"] = "source_image_read_error"
         result["error_message"] = str(exc)
         result["duration_ms"] = round((_time.perf_counter() - t0) * 1000, 2)
+        _write_preprocess_report(result, debug_dir / "04_preprocess_report.json")
         return result
 
     # ---- Step 0: Save debug copy of input ---------------------------------
@@ -213,6 +214,7 @@ def _process_one(
         result["error_type"] = vlm_result.get("error_type", "vlm_failed")
         result["error_message"] = vlm_result.get("error")
         result["duration_ms"] = round((_time.perf_counter() - t0) * 1000, 2)
+        _write_preprocess_report(result, debug_dir / "04_preprocess_report.json")
         return result
 
     parsed = vlm_result.get("parsed")
@@ -237,6 +239,7 @@ def _process_one(
                 fp, result["corners_px"],
                 debug_dir / "02_boundary_overlay.png",
             )
+        _write_preprocess_report(result, debug_dir / "04_preprocess_report.json")
         return result
 
     # ---- Step 3: Draw boundary overlay ------------------------------------
@@ -270,6 +273,7 @@ def _process_one(
         result["error_type"] = "perspective_crop_failed"
         result["error_message"] = "cv2.warpPerspective failed"
         result["duration_ms"] = round((_time.perf_counter() - t0) * 1000, 2)
+        _write_preprocess_report(result, debug_dir / "04_preprocess_report.json")
         return result
 
     # ---- Success ----------------------------------------------------------
@@ -371,7 +375,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--input-dir", default="origin_photos", type=str)
     p.add_argument("--output-dir", default="Raw_photos", type=str)
     p.add_argument("--debug-dir", default="outputs_preprocess_debug", type=str)
-    p.add_argument("--backend", default="vlm", type=str, choices=["vlm", "cv-vlm", "cv"])
+    p.add_argument("--backend", default="vlm", type=str, choices=["vlm"])
     p.add_argument("--provider", default="kimi", type=str)
     p.add_argument("--model", default="kimi-k2.5", type=str)
     p.add_argument("--base-url", default="https://api.moonshot.cn/v1", type=str)
@@ -380,7 +384,6 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--overwrite", default="true", type=str)
     p.add_argument("--continue-on-error", default="true", type=str)
     p.add_argument("--max-tokens", default=1024, type=int)
-    p.add_argument("--fallback", default="none", type=str, choices=["none", "full_image_resize"])
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -456,6 +459,8 @@ def main(argv: list[str] | None = None) -> int:
                 "boundary_ok": None, "confidence": None,
                 "fallback_used": False, "error_type": None, "error_message": None,
             }
+            # P2-2: write per-image report even on skip
+            _write_preprocess_report(row, debug_dir / "04_preprocess_report.json")
             results.append(row)
             plog.event("file", "skip", run_id=run_id, reason="output_exists")
             continue

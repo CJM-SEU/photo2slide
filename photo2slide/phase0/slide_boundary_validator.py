@@ -26,7 +26,7 @@ logger = logging.getLogger(__name__)
 
 SCHEMA_VERSION = "slide_boundary_proposal_v1"
 MIN_CONFIDENCE = 0.5
-MIN_AREA_RATIO = 0.05       # at least 5% of image area
+MIN_AREA_RATIO = 0.15       # at least 15% of image area (tightened from 0.05)
 MAX_AREA_RATIO = 0.99       # can't be larger than image
 CORNER_KEYS = ("top_left", "top_right", "bottom_right", "bottom_left")
 IMAGE_SIZE_TOLERANCE = 4    # px tolerance between declared and actual size
@@ -191,6 +191,31 @@ def validate_slide_boundary(
     result["ok"] = len(errors) == 0
     result["errors"] = errors
     result["warnings"] = warnings
+
+    # P2-1: additional geometric indicators
+    try:
+        pts_np = np.array(pts, dtype=np.float32)
+        # Aspect ratio of the detected quad (before warp)
+        w_top = float(np.linalg.norm(pts_np[1] - pts_np[0]))
+        w_bot = float(np.linalg.norm(pts_np[2] - pts_np[3]))
+        h_left = float(np.linalg.norm(pts_np[3] - pts_np[0]))
+        h_right = float(np.linalg.norm(pts_np[2] - pts_np[1]))
+        avg_w = (w_top + w_bot) / 2.0
+        avg_h = (h_left + h_right) / 2.0
+        result["aspect_ratio_before_warp"] = round(avg_w / avg_h, 4) if avg_h > 0 else None
+        # Edge margins
+        xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+        result["edge_margin"] = {
+            "left": int(min(xs)), "right": int(coord_w - max(xs)),
+            "top": int(min(ys)), "bottom": int(coord_h - max(ys)),
+        }
+        result["boundary_touches_image_edge"] = any(
+            m <= 2 for m in [result["edge_margin"][k] for k in ("left", "right", "top", "bottom")]
+        )
+    except Exception:
+        result["aspect_ratio_before_warp"] = None
+        result["edge_margin"] = None
+        result["boundary_touches_image_edge"] = None
 
     return result
 

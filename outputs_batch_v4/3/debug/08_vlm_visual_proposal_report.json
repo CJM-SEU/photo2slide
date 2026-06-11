@@ -28,15 +28,14 @@
   "role_histogram": {
     "page_header_bg": 1,
     "divider": 1,
-    "panel_border": 1,
-    "panel_background": 1,
+    "panel_background": 2,
     "vertical_rule": 1,
     "number_marker": 4
   },
   "warnings": [],
   "vlm_error": null,
   "vlm_error_type": null,
-  "vlm_duration_ms": 35952.5,
+  "vlm_duration_ms": 29247.3,
   "parse_error": null,
   "run_id": "3",
   "provider": "kimi",

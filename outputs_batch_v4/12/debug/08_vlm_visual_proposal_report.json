@@ -18,7 +18,7 @@
   "role_normalized_count": 0,
   "style_warning_count": 0,
   "z_order_adjust_count": 0,
-  "fill_removed_count": 0,
+  "fill_removed_count": 2,
   "text_overlap_adjust_count": 0,
   "shape_type_histogram": {
     "rect": 1,
@@ -26,12 +26,12 @@
   },
   "role_histogram": {
     "page_header_bg": 1,
-    "panel_background": 4
+    "panel_border": 4
   },
   "warnings": [],
   "vlm_error": null,
   "vlm_error_type": null,
-  "vlm_duration_ms": 24068.12,
+  "vlm_duration_ms": 17034.16,
   "parse_error": null,
   "run_id": "12",
   "provider": "kimi",

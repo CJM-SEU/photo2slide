@@ -35,8 +35,8 @@
       "shape_type": "rect",
       "source_region_id": "vp_0001",
       "style": {
-        "fill": "#6B5BCD",
-        "line": "#6B5BCD",
+        "fill": "#6B5DD3",
+        "line": "#6B5DD3",
         "line_width": 0.0,
         "dash": false,
         "opacity": 1.0
@@ -57,57 +57,165 @@
       }
     },
     {
-      "id": "el_shape_roundRect_0001",
+      "id": "el_shape_rect_0001",
       "kind": "shape",
-      "shape_type": "roundRect",
+      "shape_type": "rect",
       "source_region_id": "vp_0002",
       "style": {
         "fill": "#E8F4F8",
         "line": "#E8F4F8",
         "line_width": 0.0,
         "dash": false,
-        "opacity": 0.6
+        "opacity": 0.35
       },
-      "z_order": 2,
+      "z_order": 1,
       "metadata": {
         "source": "visual_primitive",
         "primitive_id": "vp_0002",
-        "primitive_type": "roundRect",
+        "primitive_type": "rect",
         "role": "panel_background",
         "confidence": 0.75
       },
       "bbox": {
-        "x": 0.4167,
-        "y": 2.9167,
-        "w": 7.0833,
-        "h": 1.7708
+        "x": 0.5208,
+        "y": 2.0833,
+        "w": 6.7708,
+        "h": 2.0833
       }
     },
     {
-      "id": "el_shape_roundRect_0002",
+      "id": "el_shape_rect_0002",
       "kind": "shape",
-      "shape_type": "roundRect",
+      "shape_type": "rect",
       "source_region_id": "vp_0003",
       "style": {
         "fill": "#E8F4F8",
         "line": "#E8F4F8",
         "line_width": 0.0,
         "dash": false,
-        "opacity": 0.5
+        "opacity": 0.35
       },
-      "z_order": 2,
+      "z_order": 1,
       "metadata": {
         "source": "visual_primitive",
         "primitive_id": "vp_0003",
-        "primitive_type": "roundRect",
+        "primitive_type": "rect",
         "role": "panel_background",
-        "confidence": 0.7
+        "confidence": 0.75
       },
       "bbox": {
-        "x": 8.125,
+        "x": 0.5208,
+        "y": 5.0,
+        "w": 6.7708,
+        "h": 2.0833
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0005",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0006",
+      "style": {
+        "fill": "#7CB342",
+        "line": "#7CB342",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 1,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0006",
+        "primitive_type": "roundRect",
+        "role": "panel_background",
+        "confidence": 0.8
+      },
+      "bbox": {
+        "x": 8.8542,
         "y": 2.9167,
-        "w": 4.8958,
-        "h": 3.8542
+        "w": 2.0833,
+        "h": 0.625
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0006",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0007",
+      "style": {
+        "fill": "#5C6BC0",
+        "line": "#5C6BC0",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 1,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0007",
+        "primitive_type": "roundRect",
+        "role": "panel_background",
+        "confidence": 0.8
+      },
+      "bbox": {
+        "x": 8.8542,
+        "y": 5.4167,
+        "w": 2.0833,
+        "h": 0.625
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0003",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0004",
+      "style": {
+        "fill": "#7CB342",
+        "line": "#7CB342",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0004",
+        "primitive_type": "roundRect",
+        "role": "number_marker",
+        "confidence": 0.85
+      },
+      "bbox": {
+        "x": 0.5208,
+        "y": 2.3958,
+        "w": 0.625,
+        "h": 0.3125
+      }
+    },
+    {
+      "id": "el_shape_roundRect_0004",
+      "kind": "shape",
+      "shape_type": "roundRect",
+      "source_region_id": "vp_0005",
+      "style": {
+        "fill": "#5C6BC0",
+        "line": "#5C6BC0",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 10,
+      "metadata": {
+        "source": "visual_primitive",
+        "primitive_id": "vp_0005",
+        "primitive_type": "roundRect",
+        "role": "number_marker",
+        "confidence": 0.85
+      },
+      "bbox": {
+        "x": 0.5208,
+        "y": 5.3125,
+        "w": 0.625,
+        "h": 0.3125
       }
     },
     {

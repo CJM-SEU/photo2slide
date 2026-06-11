@@ -4,8 +4,8 @@
   "api_call_ok": true,
   "parse_ok": true,
   "validator_ok": true,
-  "raw_primitive_count": 3,
-  "kept_primitive_count": 3,
+  "raw_primitive_count": 7,
+  "kept_primitive_count": 7,
   "dropped_primitive_count": 0,
   "validator_drop_count": 0,
   "gate_drop_count": 0,
@@ -21,17 +21,18 @@
   "fill_removed_count": 0,
   "text_overlap_adjust_count": 0,
   "shape_type_histogram": {
-    "rect": 1,
-    "roundRect": 2
+    "rect": 3,
+    "roundRect": 4
   },
   "role_histogram": {
     "page_header_bg": 1,
-    "panel_background": 2
+    "panel_background": 4,
+    "number_marker": 2
   },
   "warnings": [],
   "vlm_error": null,
   "vlm_error_type": null,
-  "vlm_duration_ms": 15856.14,
+  "vlm_duration_ms": 23233.72,
   "parse_error": null,
   "run_id": "13",
   "provider": "kimi",

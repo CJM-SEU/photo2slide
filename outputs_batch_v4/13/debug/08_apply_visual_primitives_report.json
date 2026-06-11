@@ -2,17 +2,17 @@
   "ok": true,
   "schema_version": "slide_ir_v1",
   "input_element_count": 15,
-  "visual_primitive_count": 3,
-  "shape_element_count": 3,
-  "output_element_count": 18,
-  "renderable_primitive_count": 3,
+  "visual_primitive_count": 7,
+  "shape_element_count": 7,
+  "output_element_count": 22,
+  "renderable_primitive_count": 7,
   "dropped_primitive_count": 0,
   "invalid_primitive_count": 0,
   "unsupported_primitive_count": 0,
   "bbox_out_of_bounds_count": 0,
   "shape_type_histogram": {
-    "rect": 1,
-    "roundRect": 2
+    "rect": 3,
+    "roundRect": 4
   },
   "warnings": []
 }

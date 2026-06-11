@@ -105,12 +105,17 @@ def main(argv: list[str] | None = None) -> int:
         logger.error("Missing Kimi API key. Set P2S_VLM_API_KEY or MOONSHOT_API_KEY.")
         return 10
 
+    # P1-4: build prompt with SlideIR summary / forbidden regions
+    from photo2slide.phase5.slide_ir_summarizer import summarise_slide_ir_for_vlm
+    summary = summarise_slide_ir_for_vlm(slide_ir)
+    prompt = _build_propose_prompt(summary)
+
     # Propose + validate
     try:
         raw, vp_ir, report = propose_and_validate(
             args.input_image, slide_ir=slide_ir,
             backend=args.backend, min_confidence=args.min_confidence,
-            config=config,
+            config=config, prompt=prompt,
         )
     except NotImplementedError as exc:
         logger.error("VLM backend not available: %s", exc)
@@ -232,6 +237,44 @@ def main(argv: list[str] | None = None) -> int:
     if system_error:
         return 20
     return 0  # tolerant: output generated → exit 0
+
+
+def _build_propose_prompt(summary: list[dict]) -> str:
+    """Build the VLM prompt with SlideIR summary / forbidden regions injected."""
+    from pathlib import Path as _Path
+    base_prompt_path = _Path(__file__).resolve().parent.parent / "prompts" / "kimi_visual_primitives.md"
+    if base_prompt_path.exists():
+        base = base_prompt_path.read_text(encoding="utf-8")
+    else:
+        base = "Propose visual primitives from this slide image. Return JSON only."
+
+    if not summary:
+        return base
+
+    # Build forbidden-region context
+    forbidden = [e for e in summary if e.get("is_forbidden_region")]
+    other = [e for e in summary if not e.get("is_forbidden_region")]
+
+    context = "\n\nExisting slide elements (context only — do NOT redraw internals):\n"
+    for el in other[:20]:  # limit context size
+        parts = [f"- {el.get('element_id', '?')}: {el.get('kind', '?')}"]
+        if el.get("text"):
+            parts.append(f"\"{el['text'][:80]}\"")
+        if el.get("bbox_px"):
+            b = el["bbox_px"]
+            parts.append(f"bbox_px=[{b['x']:.0f},{b['y']:.0f},{b['x']+b['w']:.0f},{b['y']+b['h']:.0f}]")
+        context += " ".join(parts) + "\n"
+
+    if forbidden:
+        context += "\nForbidden regions (do NOT propose primitives inside these):\n"
+        for el in forbidden:
+            parts = [f"- {el.get('element_id', '?')}: {el.get('kind', '?')} {el.get('asset_type', '')}"]
+            if el.get("bbox_px"):
+                b = el["bbox_px"]
+                parts.append(f"bbox_px=[{b['x']:.0f},{b['y']:.0f},{b['x']+b['w']:.0f},{b['y']+b['h']:.0f}]")
+            context += " ".join(parts) + "\n"
+
+    return base + context
 
 
 def _draw_vlm_overlay(image_path: str, vp_ir: dict, output_path: str) -> None:

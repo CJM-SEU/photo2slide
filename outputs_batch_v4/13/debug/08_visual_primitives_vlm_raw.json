@@ -16,25 +16,25 @@
         80
       ],
       "style": {
-        "fill_color": "#6B5BCD",
-        "line_color": "#6B5BCD",
+        "fill_color": "#6B5DD3",
+        "line_color": "#6B5DD3",
         "line_width": 0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 1,
       "confidence": 0.95,
-      "reason": "purple gradient header bar across top"
+      "reason": "purple gradient header bar across top of slide"
     },
     {
       "id": "vp_0002",
-      "primitive_type": "roundRect",
+      "primitive_type": "rect",
       "role": "panel_background",
       "bbox_px": [
-        40,
-        280,
-        720,
-        450
+        50,
+        200,
+        700,
+        400
       ],
       "style": {
         "fill_color": "#E8F4F8",
@@ -45,45 +45,129 @@
       },
       "z_order": 2,
       "confidence": 0.75,
-      "reason": "light blue panel behind Competitive Mode section"
+      "reason": "light blue panel background behind Cooperative Mode section"
     },
     {
       "id": "vp_0003",
-      "primitive_type": "roundRect",
+      "primitive_type": "rect",
       "role": "panel_background",
       "bbox_px": [
-        780,
-        280,
-        1250,
-        650
+        50,
+        480,
+        700,
+        680
       ],
       "style": {
         "fill_color": "#E8F4F8",
         "line_color": "#E8F4F8",
         "line_width": 0,
         "dash": false,
-        "opacity": 0.5
+        "opacity": 0.6
       },
       "z_order": 2,
-      "confidence": 0.7,
-      "reason": "light blue panel behind Mode Switching Logic"
+      "confidence": 0.75,
+      "reason": "light blue panel background behind Competitive Mode section"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "roundRect",
+      "role": "number_marker",
+      "bbox_px": [
+        50,
+        230,
+        110,
+        260
+      ],
+      "style": {
+        "fill_color": "#7CB342",
+        "line_color": "#7CB342",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.85,
+      "reason": "green rounded pill shape for Mode I label"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "roundRect",
+      "role": "number_marker",
+      "bbox_px": [
+        50,
+        510,
+        110,
+        540
+      ],
+      "style": {
+        "fill_color": "#5C6BC0",
+        "line_color": "#5C6BC0",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.85,
+      "reason": "blue rounded pill shape for Mode II label"
+    },
+    {
+      "id": "vp_0006",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        850,
+        280,
+        1050,
+        340
+      ],
+      "style": {
+        "fill_color": "#7CB342",
+        "line_color": "#7CB342",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.8,
+      "reason": "green rounded rectangle for Cooperative (Mode I) in switching logic"
+    },
+    {
+      "id": "vp_0007",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [
+        850,
+        520,
+        1050,
+        580
+      ],
+      "style": {
+        "fill_color": "#5C6BC0",
+        "line_color": "#5C6BC0",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.8,
+      "reason": "blue rounded rectangle for Competitive (Mode II) in switching logic"
     }
   ],
-  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#6B5BCD\",\n        \"line_color\": \"#6B5BCD\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple gradient header bar across top\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 280, 720, 450],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#E8F4F8\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue panel behind Competitive Mode section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [780, 280, 1250, 650],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#E8F4F8\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.5\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.70,\n      \"reason\": \"light blue panel behind Mode Switching Logic\"\n    }\n  ]\n}\n```",
-  "_vlm_duration_ms": 15856.14,
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#6B5DD3\",\n        \"line_color\": \"#6B5DD3\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple gradient header bar across top of slide\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [50, 200, 700, 400],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#E8F4F8\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue panel background behind Cooperative Mode section\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [50, 480, 700, 680],\n      \"style\": {\n        \"fill_color\": \"#E8F4F8\",\n        \"line_color\": \"#E8F4F8\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 0.6\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.75,\n      \"reason\": \"light blue panel background behind Competitive Mode section\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [50, 230, 110, 260],\n      \"style\": {\n        \"fill_color\": \"#7CB342\",\n        \"line_color\": \"#7CB342\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.85,\n      \"reason\": \"green rounded pill shape for Mode I label\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [50, 510, 110, 540],\n      \"style\": {\n        \"fill_color\": \"#5C6BC0\",\n        \"line_color\": \"#5C6BC0\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.85,\n      \"reason\": \"blue rounded pill shape for Mode II label\"\n    },\n    {\n      \"id\": \"vp_0006\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [850, 280, 1050, 340],\n      \"style\": {\n        \"fill_color\": \"#7CB342\",\n        \"line_color\": \"#7CB342\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.80,\n      \"reason\": \"green rounded rectangle for Cooperative (Mode I) in switching logic\"\n    },\n    {\n      \"id\": \"vp_0007\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [850, 520, 1050, 580],\n      \"style\": {\n        \"fill_color\": \"#5C6BC0\",\n        \"line_color\": \"#5C6BC0\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.80,\n      \"reason\": \"blue rounded rectangle for Competitive (Mode II) in switching logic\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 23233.72,
   "_vlm_response": {
     "status_code": 200,
     "headers": {
-      "Date": "Wed, 10 Jun 2026 23:44:17 GMT",
+      "Date": "Thu, 11 Jun 2026 00:01:43 GMT",
       "Content-Type": "application/json; charset=utf-8",
       "Transfer-Encoding": "chunked",
       "Connection": "keep-alive",
       "Vary": "Accept-Encoding, Origin",
-      "Msh-Context-Cache-Token-Saved": "463",
+      "Msh-Context-Cache-Token-Saved": "256",
       "Msh-Gid": "free",
       "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
       "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
-      "Msh-Request-Id": "4304a41b-6526-11f1-a5b9-7aa66357c4f1",
+      "Msh-Request-Id": "adf79552-6528-11f1-a5b9-7aa66357c4f1",
       "Msh-Trace-Mode": "on",
       "Msh-Uid": "d8honagg95gl6p1k7650",
       "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
@@ -92,18 +176,18 @@
     "model": "kimi-k2.5",
     "provider": "kimi",
     "usage": {
-      "prompt_tokens": 1664,
-      "completion_tokens": 452,
-      "total_tokens": 2116,
-      "cached_tokens": 463,
+      "prompt_tokens": 2047,
+      "completion_tokens": 986,
+      "total_tokens": 3033,
+      "cached_tokens": 256,
       "prompt_tokens_details": {
-        "cached_tokens": 463
+        "cached_tokens": 256
       }
     },
-    "id": "chatcmpl-6a29f6c371621c4497527354",
+    "id": "chatcmpl-6a29fad17b89b4db53b52b78",
     "message_summary": {
       "role": "assistant",
-      "content_length": 1380,
+      "content_length": 3109,
       "reasoning_length": 0
     }
   }
