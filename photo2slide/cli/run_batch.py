@@ -74,6 +74,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--max-files", default=None, type=int)
     p.add_argument("--continue-on-error", default="true", type=str)
     p.add_argument("--clean-output", default="false", type=str)
+    p.add_argument("--enable-phase5a", default="false", type=str)
+    p.add_argument("--phase5-backend", default="mock", choices=["mock", "vlm"])
+    p.add_argument("--phase5-provider", default=None, type=str)
+    p.add_argument("--phase5-model", default=None, type=str)
+    p.add_argument("--phase5-render-back", default="false", type=str)
+    p.add_argument("--phase5-force-panel-border", default="false", type=str)
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -285,8 +291,48 @@ def main(argv: list[str] | None = None) -> int:
     plog.event("batch", "end", success=batch_report["success_count"], fail=batch_report["failed_count"])
     logger.info("[batch] done: %d ok, %d fail", batch_report["success_count"], batch_report["failed_count"])
 
+    # v8.4: optionally run Phase5 after baseline
+    phase5_summary = None
+    if _bool_arg(args.enable_phase5a):
+        logger.info("[batch] Phase5 enabled — launching run_phase5a_vlm_batch")
+        run_ids_str = ",".join(r["run_id"] for r in results)
+        phase5_cmd = [
+            "--input-dir", args.input_dir,
+            "--output-root", args.output_root,
+            "--run-ids", run_ids_str,
+            "--backend", args.phase5_backend,
+            "--render-back", args.phase5_render_back,
+            "--continue-on-error", args.continue_on_error,
+            "--image-fit-mode", args.image_fit_mode,
+            "--phase5-force-panel-border", args.phase5_force_panel_border,
+        ]
+        if args.phase5_provider: phase5_cmd += ["--provider", args.phase5_provider]
+        if args.phase5_model: phase5_cmd += ["--model", args.phase5_model]
+        if args.verbose: phase5_cmd.append("--verbose")
+
+        from photo2slide.cli.run_phase5a_vlm_batch import main as run_phase5
+        ret = run_phase5(phase5_cmd)
+        # Read back Phase5 report for summary
+        phase5_rpt_path = out_root / "phase5a_vlm_batch_report.json"
+        if phase5_rpt_path.exists():
+            phase5_rpt = json.loads(phase5_rpt_path.read_text(encoding="utf-8"))
+            phase5_summary = {
+                "phase5_enabled": True,
+                "phase5_backend": args.phase5_backend,
+                "phase5_ok": phase5_rpt.get("ok", False),
+                "phase5_success_count": phase5_rpt.get("success_count", 0),
+                "phase5_fail_count": phase5_rpt.get("fail_count", 0),
+            }
+            batch_report["phase5_summary"] = phase5_summary
+            # Re-write batch report with Phase5 info
+            with open(out_root / "batch_report.json", "w", encoding="utf-8") as f:
+                json.dump(batch_report, f, indent=2, ensure_ascii=False, default=str)
+        logger.info("[batch] Phase5 done: rc=%d", ret)
+
     summary = {"ok": batch_report["ok"], "total": processing_count,
                "success": batch_report["success_count"], "fail": batch_report["failed_count"]}
+    if phase5_summary:
+        summary["phase5_summary"] = phase5_summary
     print(json.dumps(summary, ensure_ascii=False))
     return 0 if batch_report["ok"] else 1
 

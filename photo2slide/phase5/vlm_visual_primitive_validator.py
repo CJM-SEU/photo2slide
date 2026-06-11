@@ -162,6 +162,9 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
 
         z_order = int(rp.get("z_order", 0))
 
+        # v8.4: role-based z_order normalization
+        z_order = _normalize_z_order(role, ptype, z_order)
+
         # -- geometry (DYNAMIC conversion — Fix 4) --
         if ptype == "line":
             sp = rp.get("start_px") or rp.get("start", [])
@@ -205,13 +208,7 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
                 z_order = 1
                 report["background_z_order_clamped_count"] += 1
 
-        # Final z_order adjustments
-        if role in ("background_block", "section_header_bg"):
-            z_order = max(z_order, 0)  # keep z_order within reasonable range
-        elif ptype == "line":
-            z_order = max(z_order, 5)
-        elif role == "number_marker":
-            z_order = 10
+        # Final z_order adjustments (v8.4: already handled by _normalize_z_order)
 
         if drop:
             if drop == "bbox_out_of_bounds":
@@ -304,6 +301,43 @@ def _apply_background_gate(
         return True
 
     return False
+
+
+# ---------------------------------------------------------------------------
+# v8.4: role-based z_order normalization
+# ---------------------------------------------------------------------------
+
+# Image/text elements use default z_order if unspecified:
+#   image / table asset   → 50
+#   text                  → 100
+# Phase5 shapes use these normalized values:
+
+ROLE_Z_ORDER: dict[str, int] = {
+    "page_header_bg": 0,
+    "section_header_bg": 0,
+    "panel_background": 0,
+    "background_block": 0,
+    "decorative_block": 0,
+    "panel_border": 80,
+    "divider": 85,
+    "vertical_rule": 85,
+    "number_marker": 90,
+    "bullet_marker": 90,
+}
+
+
+def _normalize_z_order(role: str, ptype: str, z_order: int) -> int:
+    """Return the canonical z_order for a primitive based on its role.
+
+    This ensures:
+    - Background shapes (0) are below images (default 50)
+    - Panel borders (80) are above images but below text (default 100)
+    - Markers (90) are above images
+    """
+    if role in ROLE_Z_ORDER:
+        return ROLE_Z_ORDER[role]
+    # For unrecognised roles, keep original but clamp
+    return max(0, min(z_order, 100))
 
 
 def _empty_ir() -> dict[str, Any]:

@@ -1,0 +1,602 @@
+[
+  {
+    "element_id": "el_shape_rect_0000",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": "#6366F1",
+      "line": "#6366F1",
+      "line_width": 0.0,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 13.3333,
+      "h": 0.8333
+    }
+  },
+  {
+    "element_id": "el_shape_roundRect_0001",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#E0F2FE",
+      "line": "#E0F2FE",
+      "line_width": 0.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.4167,
+      "y": 2.9167,
+      "w": 8.75,
+      "h": 2.5
+    }
+  },
+  {
+    "element_id": "el_shape_roundRect_0002",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#F0F9FF",
+      "line": "#F0F9FF",
+      "line_width": 0.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 9.375,
+      "y": 2.5,
+      "w": 3.5417,
+      "h": 4.5833
+    }
+  },
+  {
+    "element_id": "el_shape_roundRect_0003",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#86EFAC",
+      "line": "#86EFAC",
+      "line_width": 0.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.625,
+      "y": 1.6667,
+      "w": 2.0833,
+      "h": 0.4167
+    }
+  },
+  {
+    "element_id": "el_shape_roundRect_0004",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#93C5FD",
+      "line": "#93C5FD",
+      "line_width": 0.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.625,
+      "y": 4.5833,
+      "w": 2.0833,
+      "h": 0.4167
+    }
+  },
+  {
+    "element_id": "el_0004",
+    "source_region_id": "r_0005",
+    "kind": "image",
+    "status": "rendered",
+    "bbox": {
+      "x": 4.813384646718146,
+      "y": 2.635135135135135,
+      "w": 0.3474903474903475,
+      "h": 0.3764478764478765
+    },
+    "ppt_shape_type": "picture",
+    "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+    "image_fit_mode": "contain",
+    "slot_bbox": {
+      "x": 4.813385,
+      "y": 2.635135,
+      "w": 0.34749,
+      "h": 0.376448
+    },
+    "rendered_bbox": {
+      "x": 4.814167,
+      "y": 2.635135,
+      "w": 0.345924,
+      "h": 0.376447
+    },
+    "asset_size": [
+      34,
+      37
+    ],
+    "asset_aspect_ratio": 0.9189,
+    "slot_aspect_ratio": 0.9231,
+    "rendered_aspect_ratio": 0.9189,
+    "aspect_error_pct": 0.0,
+    "aspect_preserved": true
+  },
+  {
+    "element_id": "el_0006",
+    "source_region_id": "r_0008",
+    "kind": "image",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.8462031795366787,
+      "y": 3.8803088803088803,
+      "w": 8.05019305019305,
+      "h": 0.666023166023166
+    },
+    "ppt_shape_type": "picture",
+    "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+    "image_fit_mode": "contain",
+    "slot_bbox": {
+      "x": 0.846203,
+      "y": 3.880309,
+      "w": 8.050193,
+      "h": 0.666023
+    },
+    "rendered_bbox": {
+      "x": 0.911027,
+      "y": 3.880308,
+      "w": 7.920545,
+      "h": 0.666023
+    },
+    "asset_size": [
+      773,
+      65
+    ],
+    "asset_aspect_ratio": 11.8923,
+    "slot_aspect_ratio": 12.087,
+    "rendered_aspect_ratio": 11.8923,
+    "aspect_error_pct": 0.0,
+    "aspect_preserved": true
+  },
+  {
+    "element_id": "el_0009",
+    "source_region_id": "r_0012",
+    "kind": "image",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.8462031795366787,
+      "y": 6.486486486486487,
+      "w": 8.05019305019305,
+      "h": 0.6370656370656371
+    },
+    "ppt_shape_type": "picture",
+    "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+    "image_fit_mode": "contain",
+    "slot_bbox": {
+      "x": 0.846203,
+      "y": 6.486486,
+      "w": 8.050193,
+      "h": 0.637066
+    },
+    "rendered_bbox": {
+      "x": 0.89992,
+      "y": 6.486486,
+      "w": 7.942758,
+      "h": 0.637065
+    },
+    "asset_size": [
+      773,
+      62
+    ],
+    "asset_aspect_ratio": 12.4677,
+    "slot_aspect_ratio": 12.6364,
+    "rendered_aspect_ratio": 12.4677,
+    "aspect_error_pct": 0.0,
+    "aspect_preserved": true
+  },
+  {
+    "element_id": "el_0010",
+    "source_region_id": "r_0014",
+    "kind": "image",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.9909908243243235,
+      "y": 7.239382239382239,
+      "w": 0.20270270270270271,
+      "h": 0.23166023166023167
+    },
+    "ppt_shape_type": "picture",
+    "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+    "image_fit_mode": "contain",
+    "slot_bbox": {
+      "x": 0.990991,
+      "y": 7.239382,
+      "w": 0.202703,
+      "h": 0.23166
+    },
+    "rendered_bbox": {
+      "x": 0.99162,
+      "y": 7.239382,
+      "w": 0.201444,
+      "h": 0.23166
+    },
+    "asset_size": [
+      20,
+      23
+    ],
+    "asset_aspect_ratio": 0.8696,
+    "slot_aspect_ratio": 0.875,
+    "rendered_aspect_ratio": 0.8696,
+    "aspect_error_pct": 0.0,
+    "aspect_preserved": true
+  },
+  {
+    "element_id": "el_0013",
+    "source_region_id": "r_0018",
+    "kind": "image",
+    "status": "rendered",
+    "bbox": {
+      "x": 10.199485032818533,
+      "y": 3.2142857142857144,
+      "w": 2.606177606177606,
+      "h": 3.359073359073359
+    },
+    "ppt_shape_type": "picture",
+    "asset_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg",
+    "image_fit_mode": "contain",
+    "slot_bbox": {
+      "x": 10.199485,
+      "y": 3.214286,
+      "w": 2.606178,
+      "h": 3.359073
+    },
+    "rendered_bbox": {
+      "x": 10.199485,
+      "y": 3.216939,
+      "w": 2.606177,
+      "h": 3.353764
+    },
+    "asset_size": [
+      251,
+      323
+    ],
+    "asset_aspect_ratio": 0.7771,
+    "slot_aspect_ratio": 0.7759,
+    "rendered_aspect_ratio": 0.7771,
+    "aspect_error_pct": 0.0,
+    "aspect_preserved": true
+  },
+  {
+    "element_id": "el_0001",
+    "source_region_id": "r_0001",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.46975530308880226,
+      "y": 0.752895752895753,
+      "w": 6.196911196911197,
+      "h": 0.46332046332046334
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 23.2,
+    "text_length": 35,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 24.71,
+      "by_width": 23.18,
+      "explicit_line_count": 1,
+      "max_line_len": 35,
+      "total_len": 35,
+      "is_title": true,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 24.0,
+      "font_size_pt": 23.2
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0002",
+    "source_region_id": "r_0002",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.8462031795366787,
+      "y": 2.722007722007722,
+      "w": 0.4922779922779923,
+      "h": 0.17374517374517376
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 9.3,
+    "text_length": 4,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 9.27,
+      "by_width": 16.11,
+      "explicit_line_count": 1,
+      "max_line_len": 4,
+      "total_len": 4,
+      "is_title": false,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 16.0,
+      "font_size_pt": 9.3
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0003",
+    "source_region_id": "r_0003",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 1.5990989324324316,
+      "y": 2.635135135135135,
+      "w": 3.06949806949807,
+      "h": 0.3764478764478765
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 20.1,
+    "text_length": 16,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 20.08,
+      "by_width": 25.11,
+      "explicit_line_count": 1,
+      "max_line_len": 16,
+      "total_len": 16,
+      "is_title": true,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 24.0,
+      "font_size_pt": 20.1
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0005",
+    "source_region_id": "r_0006",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.8172456505791498,
+      "y": 3.1274131274131274,
+      "w": 8.455598455598455,
+      "h": 0.5791505791505792
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 8.8,
+    "text_length": 126,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 30.89,
+      "by_width": 8.79,
+      "explicit_line_count": 1,
+      "max_line_len": 126,
+      "total_len": 126,
+      "is_title": false,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": true,
+      "max_size": 14.0,
+      "font_size_pt": 8.8
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0007",
+    "source_region_id": "r_0009",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.7882881216216208,
+      "y": 5.27027027027027,
+      "w": 4.285714285714286,
+      "h": 0.4343629343629344
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 23.2,
+    "text_length": 24,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 23.17,
+      "by_width": 23.38,
+      "explicit_line_count": 1,
+      "max_line_len": 24,
+      "total_len": 24,
+      "is_title": true,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 24.0,
+      "font_size_pt": 23.2
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0008",
+    "source_region_id": "r_0010",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 0.8462031795366787,
+      "y": 5.7915057915057915,
+      "w": 8.07915057915058,
+      "h": 0.5501930501930502
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 7.6,
+    "text_length": 140,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 29.34,
+      "by_width": 7.55,
+      "explicit_line_count": 1,
+      "max_line_len": 140,
+      "total_len": 140,
+      "is_title": false,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": true,
+      "max_size": 14.0,
+      "font_size_pt": 7.6
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0011",
+    "source_region_id": "r_0015",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 1.2805661138996132,
+      "y": 7.239382239382239,
+      "w": 1.7374517374517375,
+      "h": 0.23166023166023167
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 11.4,
+    "text_length": 20,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 12.36,
+      "by_width": 11.37,
+      "explicit_line_count": 1,
+      "max_line_len": 20,
+      "total_len": 20,
+      "is_title": false,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 16.0,
+      "font_size_pt": 11.4
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0012",
+    "source_region_id": "r_0017",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 10.199485032818533,
+      "y": 2.722007722007722,
+      "w": 2.606177606177606,
+      "h": 0.3474903474903475
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 16.0,
+    "text_length": 20,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 18.53,
+      "by_width": 17.06,
+      "explicit_line_count": 1,
+      "max_line_len": 20,
+      "total_len": 20,
+      "is_title": false,
+      "is_caption": true,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 16.0,
+      "font_size_pt": 16.0
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0014",
+    "source_region_id": "r_0019",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 10.170527503861003,
+      "y": 6.776061776061776,
+      "w": 1.9980694980694982,
+      "h": 0.23166023166023167
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 10.9,
+    "text_length": 24,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 12.36,
+      "by_width": 10.9,
+      "explicit_line_count": 1,
+      "max_line_len": 24,
+      "total_len": 24,
+      "is_title": false,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": false,
+      "max_size": 16.0,
+      "font_size_pt": 10.9
+    },
+    "overflow_risk": false,
+    "large_font": false
+  },
+  {
+    "element_id": "el_0015",
+    "source_region_id": "r_0020",
+    "kind": "text",
+    "status": "rendered",
+    "bbox": {
+      "x": 10.170527503861003,
+      "y": 7.036679536679537,
+      "w": 2.4613899613899615,
+      "h": 0.4343629343629344
+    },
+    "ppt_shape_type": "textbox",
+    "font_face": "Arial",
+    "font_size_pt": 6.0,
+    "text_length": 59,
+    "line_count": 1,
+    "font_debug": {
+      "by_height": 23.17,
+      "by_width": 5.46,
+      "explicit_line_count": 1,
+      "max_line_len": 59,
+      "total_len": 59,
+      "is_title": false,
+      "is_caption": false,
+      "is_list": false,
+      "is_long_text": true,
+      "max_size": 14.0,
+      "font_size_pt": 6.0
+    },
+    "overflow_risk": false,
+    "large_font": false
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "12",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "style": {
+        "fill_color": "#6B5B95",
+        "line_color": "#6B5B95",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 0.95,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "purple header bar across top of slide",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          0,
+          0,
+          1280,
+          65
+        ]
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.6771
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8EEF5",
+        "line_color": "#7A8BA3",
+        "line_width": 1.5,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 1 with rounded corners",
+        "vlm_id": "vp_0002",
+        "bbox_px": [
+          40,
+          110,
+          620,
+          420
+        ]
+      },
+      "bbox": {
+        "x": 0.4167,
+        "y": 1.1458,
+        "w": 6.0417,
+        "h": 3.2292
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8EEF5",
+        "line_color": "#7A8BA3",
+        "line_width": 1.5,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 3 with rounded corners",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          660,
+          110,
+          1240,
+          420
+        ]
+      },
+      "bbox": {
+        "x": 6.875,
+        "y": 1.1458,
+        "w": 6.0417,
+        "h": 3.2292
+      },
+      "id": "vp_0003"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8EEF5",
+        "line_color": "#7A8BA3",
+        "line_width": 1.5,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 2 with rounded corners",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          40,
+          460,
+          620,
+          690
+        ]
+      },
+      "bbox": {
+        "x": 0.4167,
+        "y": 4.7917,
+        "w": 6.0417,
+        "h": 2.3958
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E8EEF5",
+        "line_color": "#7A8BA3",
+        "line_width": 1.5,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.9,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue panel for Impr. 4 with rounded corners",
+        "vlm_id": "vp_0005",
+        "bbox_px": [
+          660,
+          460,
+          1240,
+          690
+        ]
+      },
+      "bbox": {
+        "x": 6.875,
+        "y": 4.7917,
+        "w": 6.0417,
+        "h": 2.3958
+      },
+      "id": "vp_0005"
+    },
+    {
+      "id": "vp_fallback_pb_0003",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 1.1158,
+        "y": 2.8468,
+        "w": 5.8894,
+        "h": 1.8643
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_fallback",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0003",
+        "reason": "force_panel_border fallback"
+      }
+    },
+    {
+      "id": "vp_fallback_pb_0008",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 7.4864,
+        "y": 2.7599,
+        "w": 5.3971,
+        "h": 1.8933
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_fallback",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0008",
+        "reason": "force_panel_border fallback"
+      }
+    }
+  ]
+}

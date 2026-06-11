@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "schema_version": "slide_ir_v1",
+  "input_element_count": 10,
+  "visual_primitive_count": 7,
+  "shape_element_count": 7,
+  "output_element_count": 17,
+  "renderable_primitive_count": 7,
+  "dropped_primitive_count": 0,
+  "invalid_primitive_count": 0,
+  "unsupported_primitive_count": 0,
+  "bbox_out_of_bounds_count": 0,
+  "existing_image_bbox_modified_count": 0,
+  "existing_image_asset_modified_count": 0,
+  "z_order_normalized": true,
+  "role_z_order_histogram": {
+    "page_header_bg": 0,
+    "panel_background": 0,
+    "panel_border": 80
+  },
+  "shape_type_histogram": {
+    "rect": 3,
+    "roundRect": 4
+  },
+  "warnings": []
+}

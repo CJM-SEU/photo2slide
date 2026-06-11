@@ -1,5 +1,5 @@
-{"step": "batch", "event": "start", "level": "info", "discovered": 3, "valid": 3, "processing": 3, "skipped": 0, "ts": "2026-06-11T08:31:15.931", "phase": "batch"}
-{"step": "file", "event": "end", "level": "info", "run_id": "12", "ok": true, "structure_score": 1.0, "duration_ms": 5576.51, "ts": "2026-06-11T08:31:21.508", "phase": "batch"}
-{"step": "file", "event": "end", "level": "info", "run_id": "13", "ok": true, "structure_score": 1.0, "duration_ms": 4923.05, "ts": "2026-06-11T08:31:26.432", "phase": "batch"}
-{"step": "file", "event": "end", "level": "info", "run_id": "3", "ok": true, "structure_score": 1.0, "duration_ms": 5314.19, "ts": "2026-06-11T08:31:31.746", "phase": "batch"}
-{"step": "batch", "event": "end", "level": "info", "success": 3, "fail": 0, "ts": "2026-06-11T08:31:31.747", "phase": "batch"}
+{"step": "batch", "event": "start", "level": "info", "discovered": 3, "valid": 3, "processing": 3, "skipped": 0, "ts": "2026-06-11T08:40:03.255", "phase": "batch"}
+{"step": "file", "event": "end", "level": "info", "run_id": "12", "ok": true, "structure_score": 1.0, "duration_ms": 5432.15, "ts": "2026-06-11T08:40:08.688", "phase": "batch"}
+{"step": "file", "event": "end", "level": "info", "run_id": "13", "ok": true, "structure_score": 1.0, "duration_ms": 4933.77, "ts": "2026-06-11T08:40:13.622", "phase": "batch"}
+{"step": "file", "event": "end", "level": "info", "run_id": "3", "ok": true, "structure_score": 1.0, "duration_ms": 5064.9, "ts": "2026-06-11T08:40:18.688", "phase": "batch"}
+{"step": "batch", "event": "end", "level": "info", "success": 3, "fail": 0, "ts": "2026-06-11T08:40:18.688", "phase": "batch"}

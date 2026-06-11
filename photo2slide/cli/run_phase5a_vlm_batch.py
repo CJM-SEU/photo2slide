@@ -51,6 +51,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--continue-on-error", default="true", type=str)
     p.add_argument("--clean-phase5a-artifacts", action="store_true",
                    help="Remove stale Phase 5A artifacts before each run")
+    p.add_argument("--phase5-force-panel-border", default="false", type=str,
+                   help="Deterministic panel_border fallback when VLM doesn't propose (default: false)")
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -68,6 +70,7 @@ def main(argv: list[str] | None = None) -> int:
     continue_on_error = _bool_arg(args.continue_on_error)
     render_back = _bool_arg(args.render_back)
     render_back_required = _bool_arg(args.render_back_required)
+    force_panel_border = _bool_arg(args.phase5_force_panel_border)
 
     # Resolve run_ids
     if args.run_ids:
@@ -95,12 +98,18 @@ def main(argv: list[str] | None = None) -> int:
 
         try:
             _run_step("propose_vlm", rid, out_root, debug_dir, args)
+            # v8.4: optional deterministic panel_border fallback
+            if force_panel_border:
+                _apply_force_panel_border(rid, out_root, debug_dir)
             _run_step("merge_shapes", rid, out_root, debug_dir, args)
             _run_step("render_pptx", rid, out_root, debug_phase5, args)
             row = _collect_row(rid, out_root, debug_dir, debug_phase5, render_back, render_back_required, args.input_dir)
 
             # P0-2: check missing_asset regression vs baseline
             _check_asset_regression(row, out_root, rid)
+
+            # v8.4: no_box_reason diagnostics
+            _compute_no_box_reason(row, out_root, rid)
 
             # Fix 5: row.ok requires api_call_ok + parse_ok + render_ok + no asset regression
             api_ok = row.get("api_call_ok")
@@ -119,6 +128,9 @@ def main(argv: list[str] | None = None) -> int:
                 and not missing_asset_regression
                 and not rb_failed_required
             )
+
+            # v8.4: write selected_pptx
+            _finalize_selected_pptx(row, out_root, rid)
         except Exception as exc:
             row["error_message"] = str(exc); row["ok"] = False
             if not continue_on_error:
@@ -327,6 +339,179 @@ def _check_asset_regression(row: dict, out_root: Path, rid: str) -> None:
         if row["error_message"]:
             row["error_message"] += "; "
         row["error_message"] += f"missing_asset_regression: baseline={baseline_missing} phase5={phase5_missing}"
+
+
+# ---------------------------------------------------------------------------
+# v8.4: selected_pptx
+# ---------------------------------------------------------------------------
+
+
+def _finalize_selected_pptx(row: dict, out_root: Path, rid: str) -> None:
+    """Copy the best PPTX to <run_id>_selected.pptx."""
+    import shutil
+    phase5_pptx = out_root / rid / f"{rid}_phase5a_vlm.pptx"
+    baseline_pptx = out_root / rid / f"{rid}_v1.pptx"
+    selected_pptx = out_root / rid / f"{rid}_selected.pptx"
+
+    row["baseline_pptx"] = str(baseline_pptx)
+    row["phase5_pptx"] = str(phase5_pptx)
+    row["selected_pptx"] = str(selected_pptx)
+
+    if row["ok"] and phase5_pptx.exists():
+        shutil.copy2(phase5_pptx, selected_pptx)
+        row["selected_source"] = "phase5"
+        row["selected_reason"] = "phase5_render_ok"
+    elif baseline_pptx.exists():
+        shutil.copy2(baseline_pptx, selected_pptx)
+        row["selected_source"] = "baseline_fallback"
+        row["selected_reason"] = "phase5_failed_or_render_not_ok"
+    else:
+        row["selected_pptx"] = None
+        row["selected_source"] = "none"
+        row["selected_reason"] = "no_pptx_available"
+
+
+# ---------------------------------------------------------------------------
+# v8.4: no_box_reason diagnostics
+# ---------------------------------------------------------------------------
+
+
+def _compute_no_box_reason(row: dict, out_root: Path, rid: str) -> None:
+    """Determine why there is no panel_border in the final output."""
+    debug_dir = out_root / rid / "debug"
+    debug_phase5 = out_root / rid / "debug_phase5a_vlm"
+
+    def _load_json(path) -> dict:
+        try: return json.loads(Path(path).read_text(encoding="utf-8"))
+        except Exception: return {}
+
+    # Raw counts
+    panel_border_raw = 0
+    raw_json_path = debug_dir / "08_visual_primitives_vlm_raw.json"
+    if raw_json_path.exists():
+        raw = _load_json(raw_json_path)
+        panel_border_raw = sum(1 for p in raw.get("primitives", [])
+                               if (p.get("role") or "") in ("panel_border",))
+
+    # Kept counts (after validator)
+    panel_border_kept = 0
+    visual_ir_path = debug_dir / "08_visual_primitives.json"
+    if visual_ir_path.exists():
+        vp = _load_json(visual_ir_path)
+        panel_border_kept = sum(1 for p in vp.get("primitives", [])
+                                if p.get("role") in ("panel_border",))
+
+    # Applied counts (in enhanced SlideIR)
+    panel_border_applied = 0
+    enhanced_si_path = debug_dir / "08_enhanced_slide_ir.json"
+    if enhanced_si_path.exists():
+        esi = _load_json(enhanced_si_path)
+        panel_border_applied = sum(1 for e in esi.get("elements", [])
+                                   if e.get("kind") == "shape" and e.get("metadata", {}).get("role") == "panel_border")
+
+    # Rendered counts
+    panel_border_rendered = 0
+    render_rpt_path = debug_phase5 / "06_render_report.json"
+    if render_rpt_path.exists():
+        rr = _load_json(render_rpt_path)
+        failed_shapes = rr.get("failed_shape_count", 0)
+        rendered_shapes = rr.get("rendered_shape_count", 0)
+        if panel_border_applied > 0 and failed_shapes == 0 and rendered_shapes > 0:
+            panel_border_rendered = panel_border_applied
+
+    row["panel_border_raw_count"] = panel_border_raw
+    row["panel_border_kept_count"] = panel_border_kept
+    row["panel_border_applied_count"] = panel_border_applied
+    row["panel_border_rendered_count"] = panel_border_rendered
+
+    row["has_panel_border_raw"] = panel_border_raw > 0
+    row["has_panel_border_kept"] = panel_border_kept > 0
+    row["has_panel_border_applied"] = panel_border_applied > 0
+    row["has_panel_border_rendered"] = panel_border_rendered > 0
+
+    # Determine no_box_reason
+    if panel_border_rendered > 0:
+        row["no_box_reason"] = None
+    elif not row.get("render_ok"):
+        row["no_box_reason"] = "renderer_failed"
+    elif panel_border_applied == 0 and panel_border_kept > 0:
+        row["no_box_reason"] = "apply_did_not_create_shape"
+    elif panel_border_kept == 0 and panel_border_raw > 0:
+        row["no_box_reason"] = "validator_dropped"
+    elif panel_border_raw == 0:
+        row["no_box_reason"] = "vlm_did_not_propose"
+    elif not row.get("api_call_ok"):
+        row["no_box_reason"] = "phase5_not_run"
+    else:
+        row["no_box_reason"] = "unknown"
+
+
+# ---------------------------------------------------------------------------
+# v8.4: deterministic panel_border fallback
+# ---------------------------------------------------------------------------
+
+
+def _apply_force_panel_border(rid: str, out_root: Path, debug_dir: Path) -> None:
+    """Deterministic panel_border generation when VLM doesn't propose them."""
+    visual_ir_path = debug_dir / "08_visual_primitives.json"
+    slide_ir_path = debug_dir / "05_slide_ir.json"
+
+    if not visual_ir_path.exists() or not slide_ir_path.exists():
+        logger.warning("[force-border] missing input files, skip")
+        return
+
+    vp = json.loads(visual_ir_path.read_text(encoding="utf-8"))
+    si = json.loads(slide_ir_path.read_text(encoding="utf-8"))
+
+    # Check if panel_border already exists
+    existing = [p for p in vp.get("primitives", []) if p.get("role") in ("panel_border",)]
+    if existing:
+        logger.info("[force-border] %s: panel_border already present (%d), skip", rid, len(existing))
+        return
+
+    # Generate panel_border for each image/table element in SlideIR
+    generated = []
+    for i, el in enumerate(si.get("elements", [])):
+        if el.get("kind") not in ("image",):
+            continue
+        bbox = el.get("bbox", {})
+        if not bbox or float(bbox.get("w", 0)) <= 0:
+            continue
+
+        # Expand by 2px equivalent → ~0.02 inch padding
+        pad = 0.02
+        gid = f"vp_fallback_pb_{i+1:04d}"
+        prim = {
+            "id": gid,
+            "primitive_type": "rect",
+            "role": "panel_border",
+            "bbox": {
+                "x": round(max(0, float(bbox.get("x", 0)) - pad), 4),
+                "y": round(max(0, float(bbox.get("y", 0)) - pad), 4),
+                "w": round(float(bbox.get("w", 0)) + 2 * pad, 4),
+                "h": round(float(bbox.get("h", 0)) + 2 * pad, 4),
+            },
+            "style": {"fill_color": None, "line_color": "#999999",
+                      "line_width": 0.75, "dash": False, "opacity": 1.0},
+            "z_order": 80,
+            "confidence": 1.0,
+            "source": "deterministic_fallback",
+            "metadata": {"vlm_id": gid, "reason": "force_panel_border fallback"},
+        }
+        generated.append(prim)
+
+    if generated:
+        vp["primitives"] = list(vp.get("primitives", [])) + generated
+        visual_ir_path.write_text(json.dumps(vp, indent=2, ensure_ascii=False))
+        logger.info("[force-border] %s: generated %d panel_border primitives", rid, len(generated))
+
+    # Track in a sidecar report
+    fallback_report = {
+        "force_panel_border": True,
+        "fallback_panel_border_generated_count": len(generated),
+    }
+    (debug_dir / "08_force_panel_border_report.json").write_text(
+        json.dumps(fallback_report, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

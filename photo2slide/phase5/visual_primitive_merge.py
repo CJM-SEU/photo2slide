@@ -165,8 +165,27 @@ def merge_visual_primitives_into_slide_ir(
         shape_count += 1
         shape_type_hist[ptype] = shape_type_hist.get(ptype, 0) + 1
 
+    # v8.4: assign default z_order to text/image elements
+    for el in elements:
+        if "z_order" not in el:
+            kind = el.get("kind", "")
+            if kind == "image":
+                el["z_order"] = 50
+            elif kind == "text":
+                el["z_order"] = 100
+            else:
+                el["z_order"] = 0
+
     # Sort by z_order
     elements.sort(key=lambda e: e.get("z_order", 100))
+
+    # v8.4: z_order histogram for report
+    role_z_order_hist: dict[str, int] = {}
+    for el in elements:
+        if el.get("kind") == "shape":
+            role = el.get("metadata", {}).get("role", "?")
+            z = el.get("z_order", 0)
+            role_z_order_hist[role] = z
 
     enriched["elements"] = elements
     enriched.setdefault("metadata", {})["phase5a_visual_primitives_applied"] = True
@@ -205,6 +224,8 @@ def merge_visual_primitives_into_slide_ir(
         "bbox_out_of_bounds_count": oob_count,
         "existing_image_bbox_modified_count": image_bbox_modified,
         "existing_image_asset_modified_count": image_asset_modified,
+        "z_order_normalized": True,
+        "role_z_order_histogram": role_z_order_hist,
         "shape_type_histogram": shape_type_hist,
         "warnings": warnings,
     }

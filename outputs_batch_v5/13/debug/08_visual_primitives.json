@@ -1,0 +1,167 @@
+{
+  "schema_version": "visual_primitive_ir_v1",
+  "run_id": "13",
+  "coord_space": "slide",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "primitives": [
+    {
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "style": {
+        "fill_color": "#6366F1",
+        "line_color": "#6366F1",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 0,
+      "confidence": 0.95,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "purple gradient header bar across top of slide",
+        "vlm_id": "vp_0001",
+        "bbox_px": [
+          0,
+          0,
+          1280,
+          80
+        ]
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 13.3333,
+        "h": 0.8333
+      },
+      "id": "vp_0001"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#E0F2FE",
+        "line_color": "#E0F2FE",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.75,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "light blue rounded panel behind Competitive Mode section",
+        "vlm_id": "vp_0002",
+        "bbox_px": [
+          40,
+          280,
+          880,
+          520
+        ]
+      },
+      "bbox": {
+        "x": 0.4167,
+        "y": 2.9167,
+        "w": 8.75,
+        "h": 2.5
+      },
+      "id": "vp_0002"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#F0F9FF",
+        "line_color": "#F0F9FF",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.7,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "very light blue subtle panel behind Mode Switching Logic section",
+        "vlm_id": "vp_0003",
+        "bbox_px": [
+          900,
+          240,
+          1240,
+          680
+        ]
+      },
+      "bbox": {
+        "x": 9.375,
+        "y": 2.5,
+        "w": 3.5417,
+        "h": 4.5833
+      },
+      "id": "vp_0003"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#86EFAC",
+        "line_color": "#86EFAC",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "green rounded pill badge for Mode I label",
+        "vlm_id": "vp_0004",
+        "bbox_px": [
+          60,
+          160,
+          260,
+          200
+        ]
+      },
+      "bbox": {
+        "x": 0.625,
+        "y": 1.6667,
+        "w": 2.0833,
+        "h": 0.4167
+      },
+      "id": "vp_0004"
+    },
+    {
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "style": {
+        "fill_color": "#93C5FD",
+        "line_color": "#93C5FD",
+        "line_width": 0.0,
+        "dash": false,
+        "opacity": 0.35
+      },
+      "z_order": 0,
+      "confidence": 0.85,
+      "source": "vlm_visual_primitive_proposal",
+      "metadata": {
+        "reason": "blue rounded pill badge for Mode II label",
+        "vlm_id": "vp_0005",
+        "bbox_px": [
+          60,
+          440,
+          260,
+          480
+        ]
+      },
+      "bbox": {
+        "x": 0.625,
+        "y": 4.5833,
+        "w": 2.0833,
+        "h": 0.4167
+      },
+      "id": "vp_0005"
+    }
+  ]
+}

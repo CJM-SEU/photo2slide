@@ -1,0 +1,261 @@
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "bbox_px": [
+        0,
+        60,
+        1280,
+        100
+      ],
+      "style": {
+        "fill_color": "#E8E8E8",
+        "line_color": "#D4A84B",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.9,
+      "reason": "light gray header bar with gold bottom border"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "rect",
+      "role": "panel_background",
+      "bbox_px": [
+        0,
+        100,
+        640,
+        720
+      ],
+      "style": {
+        "fill_color": "#F5F5F5",
+        "line_color": "#CCCCCC",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "left panel background for AI Hardware Verification Context"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "rect",
+      "role": "panel_background",
+      "bbox_px": [
+        640,
+        100,
+        1280,
+        400
+      ],
+      "style": {
+        "fill_color": "#F0F0F0",
+        "line_color": "#999999",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.85,
+      "reason": "upper right panel for Project Scope"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "rect",
+      "role": "panel_background",
+      "bbox_px": [
+        640,
+        400,
+        1280,
+        720
+      ],
+      "style": {
+        "fill_color": "#FFF8E7",
+        "line_color": "#C4A35A",
+        "line_width": 2.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 2,
+      "confidence": 0.9,
+      "reason": "warm yellow/cream panel for Core Challenge section"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "line",
+      "role": "vertical_rule",
+      "start_px": [
+        640,
+        100
+      ],
+      "end_px": [
+        640,
+        720
+      ],
+      "style": {
+        "fill_color": "#999999",
+        "line_color": "#999999",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.85,
+      "reason": "vertical divider between left and right panels"
+    },
+    {
+      "id": "vp_0006",
+      "primitive_type": "line",
+      "role": "divider",
+      "start_px": [
+        640,
+        400
+      ],
+      "end_px": [
+        1280,
+        400
+      ],
+      "style": {
+        "fill_color": "#999999",
+        "line_color": "#999999",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 3,
+      "confidence": 0.85,
+      "reason": "horizontal divider between Project Scope and Core Challenge panels"
+    },
+    {
+      "id": "vp_0007",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        20,
+        140,
+        55,
+        175
+      ],
+      "style": {
+        "fill_color": "#D4A84B",
+        "line_color": "#B8953F",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 4,
+      "confidence": 0.9,
+      "reason": "gold circle marker for item ①"
+    },
+    {
+      "id": "vp_0008",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        20,
+        260,
+        55,
+        295
+      ],
+      "style": {
+        "fill_color": "#D4A84B",
+        "line_color": "#B8953F",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 4,
+      "confidence": 0.9,
+      "reason": "gold circle marker for item ②"
+    },
+    {
+      "id": "vp_0009",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        20,
+        380,
+        55,
+        415
+      ],
+      "style": {
+        "fill_color": "#D4A84B",
+        "line_color": "#B8953F",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 4,
+      "confidence": 0.9,
+      "reason": "gold circle marker for item ③"
+    },
+    {
+      "id": "vp_0010",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
+      "bbox_px": [
+        20,
+        500,
+        55,
+        535
+      ],
+      "style": {
+        "fill_color": "#D4A84B",
+        "line_color": "#B8953F",
+        "line_width": 1.0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 4,
+      "confidence": 0.9,
+      "reason": "gold circle marker for item ④"
+    }
+  ],
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 60, 1280, 100],\n      \"style\": {\n        \"fill_color\": \"#E8E8E8\",\n        \"line_color\": \"#D4A84B\",\n        \"line_width\": 2.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.90,\n      \"reason\": \"light gray header bar with gold bottom border\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [0, 100, 640, 720],\n      \"style\": {\n        \"fill_color\": \"#F5F5F5\",\n        \"line_color\": \"#CCCCCC\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"left panel background for AI Hardware Verification Context\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [640, 100, 1280, 400],\n      \"style\": {\n        \"fill_color\": \"#F0F0F0\",\n        \"line_color\": \"#999999\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.85,\n      \"reason\": \"upper right panel for Project Scope\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [640, 400, 1280, 720],\n      \"style\": {\n        \"fill_color\": \"#FFF8E7\",\n        \"line_color\": \"#C4A35A\",\n        \"line_width\": 2.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"warm yellow/cream panel for Core Challenge section\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"line\",\n      \"role\": \"vertical_rule\",\n      \"start_px\": [640, 100],\n      \"end_px\": [640, 720],\n      \"style\": {\n        \"fill_color\": \"#999999\",\n        \"line_color\": \"#999999\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.85,\n      \"reason\": \"vertical divider between left and right panels\"\n    },\n    {\n      \"id\": \"vp_0006\",\n      \"primitive_type\": \"line\",\n      \"role\": \"divider\",\n      \"start_px\": [640, 400],\n      \"end_px\": [1280, 400],\n      \"style\": {\n        \"fill_color\": \"#999999\",\n        \"line_color\": \"#999999\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 3,\n      \"confidence\": 0.85,\n      \"reason\": \"horizontal divider between Project Scope and Core Challenge panels\"\n    },\n    {\n      \"id\": \"vp_0007\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [20, 140, 55, 175],\n      \"style\": {\n        \"fill_color\": \"#D4A84B\",\n        \"line_color\": \"#B8953F\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 4,\n      \"confidence\": 0.90,\n      \"reason\": \"gold circle marker for item ①\"\n    },\n    {\n      \"id\": \"vp_0008\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [20, 260, 55, 295],\n      \"style\": {\n        \"fill_color\": \"#D4A84B\",\n        \"line_color\": \"#B8953F\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 4,\n      \"confidence\": 0.90,\n      \"reason\": \"gold circle marker for item ②\"\n    },\n    {\n      \"id\": \"vp_0009\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [20, 380, 55, 415],\n      \"style\": {\n        \"fill_color\": \"#D4A84B\",\n        \"line_color\": \"#B8953F\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 4,\n      \"confidence\": 0.90,\n      \"reason\": \"gold circle marker for item ③\"\n    },\n    {\n      \"id\": \"vp_0010\",\n      \"primitive_type\": \"ellipse\",\n      \"role\": \"number_marker\",\n      \"bbox_px\": [20, 500, 55, 535],\n      \"style\": {\n        \"fill_color\": \"#D4A84B\",\n        \"line_color\": \"#B8953F\",\n        \"line_width\": 1.0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 4,\n      \"confidence\": 0.90,\n      \"reason\": \"gold circle marker for item ④\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 21574.97,
+  "_vlm_response": {
+    "status_code": 200,
+    "headers": {
+      "Date": "Thu, 11 Jun 2026 00:48:45 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Vary": "Accept-Encoding, Origin",
+      "Msh-Context-Cache-Token-Saved": "2278",
+      "Msh-Gid": "free",
+      "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
+      "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
+      "Msh-Request-Id": "415af234-652f-11f1-b6b9-5ee5b0126c28",
+      "Msh-Trace-Mode": "on",
+      "Msh-Uid": "d8honagg95gl6p1k7650",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Content-Encoding": "gzip"
+    },
+    "model": "kimi-k2.5",
+    "provider": "kimi",
+    "usage": {
+      "prompt_tokens": 2278,
+      "completion_tokens": 1379,
+      "total_tokens": 3657,
+      "cached_tokens": 2278,
+      "prompt_tokens_details": {
+        "cached_tokens": 2278
+      }
+    },
+    "id": "chatcmpl-6a2a05dad8ce863b32b4638d",
+    "message_summary": {
+      "role": "assistant",
+      "content_length": 4281,
+      "reasoning_length": 0
+    }
+  }
+}

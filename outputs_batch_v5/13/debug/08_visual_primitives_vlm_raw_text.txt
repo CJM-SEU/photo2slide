@@ -1,0 +1,88 @@
+```json
+{
+  "schema_version": "vlm_visual_primitive_proposal_v1",
+  "image_size": {"width": 1280, "height": 720},
+  "primitives": [
+    {
+      "id": "vp_0001",
+      "primitive_type": "rect",
+      "role": "page_header_bg",
+      "bbox_px": [0, 0, 1280, 80],
+      "style": {
+        "fill_color": "#6366F1",
+        "line_color": "#6366F1",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 1,
+      "confidence": 0.95,
+      "reason": "purple gradient header bar across top of slide"
+    },
+    {
+      "id": "vp_0002",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [40, 280, 880, 520],
+      "style": {
+        "fill_color": "#E0F2FE",
+        "line_color": "#E0F2FE",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.6
+      },
+      "z_order": 2,
+      "confidence": 0.75,
+      "reason": "light blue rounded panel behind Competitive Mode section"
+    },
+    {
+      "id": "vp_0003",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [900, 240, 1240, 680],
+      "style": {
+        "fill_color": "#F0F9FF",
+        "line_color": "#F0F9FF",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.5
+      },
+      "z_order": 2,
+      "confidence": 0.70,
+      "reason": "very light blue subtle panel behind Mode Switching Logic section"
+    },
+    {
+      "id": "vp_0004",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [60, 160, 260, 200],
+      "style": {
+        "fill_color": "#86EFAC",
+        "line_color": "#86EFAC",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.9
+      },
+      "z_order": 3,
+      "confidence": 0.85,
+      "reason": "green rounded pill badge for Mode I label"
+    },
+    {
+      "id": "vp_0005",
+      "primitive_type": "roundRect",
+      "role": "panel_background",
+      "bbox_px": [60, 440, 260, 480],
+      "style": {
+        "fill_color": "#93C5FD",
+        "line_color": "#93C5FD",
+        "line_width": 0,
+        "dash": false,
+        "opacity": 0.9
+      },
+      "z_order": 3,
+      "confidence": 0.85,
+      "reason": "blue rounded pill badge for Mode II label"
+    }
+  ]
+}
+```

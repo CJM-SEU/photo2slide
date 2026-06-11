@@ -267,7 +267,11 @@ def main(argv: list[str] | None = None) -> int:
             aspect_ratio_label=aspect_label,
         )
         crop_info["coordinate_mode"] = "full_slide"
+        crop_info["mineru_page_bbox"] = [0.0, 0.0, float(page_size[0]), float(page_size[1])]
+        crop_info["mineru_page_size"] = [float(page_size[0]), float(page_size[1])]
         crop_info["source_image_size"] = source_img_size or [int(page_size[0]), int(page_size[1])]
+        crop_info["crop_bbox_source"] = "full_slide_mineru_page_bbox"
+        crop_info["note"] = "full_slide mode uses the full MinerU page coordinate system, which may differ from source image pixel size."
         crop_info["reason"] = "Raw_photos is already a full PPT page after preprocessing"
 
     kept = apply_crop_norm(kept, content_bbox_mineru)

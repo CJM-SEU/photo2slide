@@ -1,0 +1,36 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Thu, 11 Jun 2026 00:48:45 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Vary": "Accept-Encoding, Origin",
+    "Msh-Context-Cache-Token-Saved": "2278",
+    "Msh-Gid": "free",
+    "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
+    "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
+    "Msh-Request-Id": "415af234-652f-11f1-b6b9-5ee5b0126c28",
+    "Msh-Trace-Mode": "on",
+    "Msh-Uid": "d8honagg95gl6p1k7650",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Content-Encoding": "gzip"
+  },
+  "model": "kimi-k2.5",
+  "provider": "kimi",
+  "usage": {
+    "prompt_tokens": 2278,
+    "completion_tokens": 1379,
+    "total_tokens": 3657,
+    "cached_tokens": 2278,
+    "prompt_tokens_details": {
+      "cached_tokens": 2278
+    }
+  },
+  "id": "chatcmpl-6a2a05dad8ce863b32b4638d",
+  "message_summary": {
+    "role": "assistant",
+    "content_length": 4281,
+    "reasoning_length": 0
+  }
+}
