@@ -278,12 +278,14 @@ def test_force_panel_border_generates_when_no_panel_border(tmp_path: Path):
 
     vp = json.loads((debug / "08_visual_primitives.json").read_text())
     borders = [p for p in vp["primitives"] if p.get("role") == "panel_border"]
-    assert len(borders) == 1
-    assert borders[0]["source"] == "deterministic_fallback"
+    # v8.5: both image and text clusters get borders
+    assert len(borders) == 2
+    assert borders[0]["source"] == "deterministic_panel_cluster"
     assert borders[0]["confidence"] == 1.0
 
 
-def test_force_panel_border_does_not_generate_inside_text(tmp_path: Path):
+def test_force_panel_border_generates_from_text_cluster(tmp_path: Path):
+    """v8.5: text-only slides also get panel_border from clustering."""
     from photo2slide.cli.run_phase5a_vlm_batch import _apply_force_panel_border
     out_root = tmp_path / "outputs"
     rid = "test"
@@ -291,7 +293,6 @@ def test_force_panel_border_does_not_generate_inside_text(tmp_path: Path):
     debug.mkdir(parents=True)
 
     (debug / "08_visual_primitives.json").write_text(json.dumps({"primitives": []}))
-    # Only text elements, no images
     (debug / "05_slide_ir.json").write_text(json.dumps({
         "slide": {"width": 13.333, "height": 7.5},
         "elements": [
@@ -304,8 +305,10 @@ def test_force_panel_border_does_not_generate_inside_text(tmp_path: Path):
 
     vp = json.loads((debug / "08_visual_primitives.json").read_text())
     borders = [p for p in vp["primitives"] if p.get("role") == "panel_border"]
-    # No image elements → no panel_border generated
-    assert len(borders) == 0
+    # v8.5: text cluster also generates panel_border
+    assert len(borders) == 1
+    assert borders[0]["source"] == "deterministic_panel_cluster"
+    assert borders[0]["metadata"]["element_ids"] == ["el_1"]
 
 
 # ============================================================================

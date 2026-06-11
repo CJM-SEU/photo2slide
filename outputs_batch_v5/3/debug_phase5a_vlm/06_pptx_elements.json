@@ -6,7 +6,7 @@
     "status": "rendered",
     "style": {
       "fill": "#E8E8E8",
-      "line": "#D4A84B",
+      "line": "#C8A050",
       "line_width": 2.0,
       "dash": false,
       "opacity": 1.0
@@ -16,7 +16,47 @@
       "x": 0.0,
       "y": 0.625,
       "w": 13.3333,
-      "h": 0.4167
+      "h": 0.5208
+    }
+  },
+  {
+    "element_id": "el_shape_roundRect_0001",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#F0F0F0",
+      "line": "#D0D0D0",
+      "line_width": 1.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 6.7783,
+      "y": 1.4617,
+      "w": 5.8867,
+      "h": 2.6654
+    }
+  },
+  {
+    "element_id": "el_shape_roundRect_0002",
+    "kind": "shape",
+    "shape_type": "roundRect",
+    "status": "rendered",
+    "style": {
+      "fill": "#F5F0E8",
+      "line": "#C8A050",
+      "line_width": 2.0,
+      "dash": false,
+      "opacity": 0.35
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 6.8362,
+      "y": 5.1393,
+      "w": 4.6126,
+      "h": 0.899
     }
   },
   {
@@ -56,67 +96,285 @@
     "aspect_preserved": true
   },
   {
-    "element_id": "el_shape_line_0001",
+    "element_id": "el_shape_rect_0008",
     "kind": "shape",
-    "shape_type": "line",
+    "shape_type": "rect",
     "status": "rendered",
     "style": {
-      "fill": "#999999",
+      "fill": null,
       "line": "#999999",
-      "line_width": 1.0,
-      "dash": false,
-      "opacity": 1.0
-    },
-    "style_warnings": 0,
-    "start": {
-      "x": 6.6667,
-      "y": 1.0417
-    },
-    "end": {
-      "x": 6.6667,
-      "y": 7.5
-    }
-  },
-  {
-    "element_id": "el_shape_line_0002",
-    "kind": "shape",
-    "shape_type": "line",
-    "status": "rendered",
-    "style": {
-      "fill": "#999999",
-      "line": "#999999",
-      "line_width": 1.0,
-      "dash": false,
-      "opacity": 1.0
-    },
-    "style_warnings": 0,
-    "start": {
-      "x": 6.6667,
-      "y": 4.1667
-    },
-    "end": {
-      "x": 13.3333,
-      "y": 4.1667
-    }
-  },
-  {
-    "element_id": "el_shape_ellipse_0003",
-    "kind": "shape",
-    "shape_type": "ellipse",
-    "status": "rendered",
-    "style": {
-      "fill": "#D4A84B",
-      "line": "#B8953F",
-      "line_width": 1.0,
+      "line_width": 0.75,
       "dash": false,
       "opacity": 1.0
     },
     "style_warnings": 0,
     "bbox": {
-      "x": 0.2083,
-      "y": 1.4583,
-      "w": 0.3646,
-      "h": 0.3646
+      "x": 0.176,
+      "y": 0.7667,
+      "w": 3.5701,
+      "h": 0.5225
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0009",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.3208,
+      "y": 1.4907,
+      "w": 5.0759,
+      "h": 1.2175
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0010",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.2918,
+      "y": 3.2571,
+      "w": 0.6164,
+      "h": 0.5804
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0011",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.7841,
+      "y": 3.1412,
+      "w": 5.0759,
+      "h": 0.8411
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0012",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.2629,
+      "y": 4.5891,
+      "w": 0.5585,
+      "h": 0.5515
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0013",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.7262,
+      "y": 4.4443,
+      "w": 4.4968,
+      "h": 0.899
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0014",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.2339,
+      "y": 5.8922,
+      "w": 0.5875,
+      "h": 0.5804
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0015",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.6972,
+      "y": 5.7764,
+      "w": 5.5392,
+      "h": 0.87
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0016",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 6.7783,
+      "y": 1.4617,
+      "w": 5.8867,
+      "h": 2.6654
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0017",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 6.8652,
+      "y": 4.3575,
+      "w": 0.5875,
+      "h": 0.5804
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0018",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 7.3285,
+      "y": 4.3864,
+      "w": 4.6415,
+      "h": 0.5515
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0019",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 6.8362,
+      "y": 5.1393,
+      "w": 4.6126,
+      "h": 0.899
+    }
+  },
+  {
+    "element_id": "el_shape_rect_0020",
+    "kind": "shape",
+    "shape_type": "rect",
+    "status": "rendered",
+    "style": {
+      "fill": null,
+      "line": "#999999",
+      "line_width": 0.75,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 6.8652,
+      "y": 6.2397,
+      "w": 4.7284,
+      "h": 1.2603
+    }
+  },
+  {
+    "element_id": "el_shape_line_0003",
+    "kind": "shape",
+    "shape_type": "line",
+    "status": "rendered",
+    "style": {
+      "fill": "#C8A050",
+      "line": "#C8A050",
+      "line_width": 3.0,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "start": {
+      "x": 0.5208,
+      "y": 2.9167
+    },
+    "end": {
+      "x": 0.5208,
+      "y": 6.4583
     }
   },
   {
@@ -125,18 +383,18 @@
     "shape_type": "ellipse",
     "status": "rendered",
     "style": {
-      "fill": "#D4A84B",
-      "line": "#B8953F",
-      "line_width": 1.0,
+      "fill": "#F5F0E8",
+      "line": "#C8A050",
+      "line_width": 2.0,
       "dash": false,
       "opacity": 1.0
     },
     "style_warnings": 0,
     "bbox": {
-      "x": 0.2083,
-      "y": 2.7083,
-      "w": 0.3646,
-      "h": 0.3646
+      "x": 0.3646,
+      "y": 1.6146,
+      "w": 0.3125,
+      "h": 0.3125
     }
   },
   {
@@ -145,18 +403,18 @@
     "shape_type": "ellipse",
     "status": "rendered",
     "style": {
-      "fill": "#D4A84B",
-      "line": "#B8953F",
-      "line_width": 1.0,
+      "fill": "#F5F0E8",
+      "line": "#C8A050",
+      "line_width": 2.0,
       "dash": false,
       "opacity": 1.0
     },
     "style_warnings": 0,
     "bbox": {
-      "x": 0.2083,
-      "y": 3.9583,
-      "w": 0.3646,
-      "h": 0.3646
+      "x": 0.3646,
+      "y": 2.7604,
+      "w": 0.3125,
+      "h": 0.3125
     }
   },
   {
@@ -165,18 +423,38 @@
     "shape_type": "ellipse",
     "status": "rendered",
     "style": {
-      "fill": "#D4A84B",
-      "line": "#B8953F",
-      "line_width": 1.0,
+      "fill": "#F5F0E8",
+      "line": "#C8A050",
+      "line_width": 2.0,
       "dash": false,
       "opacity": 1.0
     },
     "style_warnings": 0,
     "bbox": {
-      "x": 0.2083,
-      "y": 5.2083,
-      "w": 0.3646,
-      "h": 0.3646
+      "x": 0.3646,
+      "y": 4.375,
+      "w": 0.3125,
+      "h": 0.3125
+    }
+  },
+  {
+    "element_id": "el_shape_ellipse_0007",
+    "kind": "shape",
+    "shape_type": "ellipse",
+    "status": "rendered",
+    "style": {
+      "fill": "#F5F0E8",
+      "line": "#C8A050",
+      "line_width": 2.0,
+      "dash": false,
+      "opacity": 1.0
+    },
+    "style_warnings": 0,
+    "bbox": {
+      "x": 0.3646,
+      "y": 5.9375,
+      "w": 0.3125,
+      "h": 0.3125
     }
   },
   {

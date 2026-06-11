@@ -4,8 +4,8 @@
   "api_call_ok": true,
   "parse_ok": true,
   "validator_ok": true,
-  "raw_primitive_count": 10,
-  "kept_primitive_count": 9,
+  "raw_primitive_count": 9,
+  "kept_primitive_count": 8,
   "dropped_primitive_count": 1,
   "validator_drop_count": 1,
   "gate_drop_count": 0,
@@ -21,14 +21,14 @@
   "fill_removed_count": 0,
   "text_overlap_adjust_count": 0,
   "shape_type_histogram": {
-    "rect": 3,
-    "line": 2,
+    "rect": 1,
+    "roundRect": 2,
+    "line": 1,
     "ellipse": 4
   },
   "role_histogram": {
     "page_header_bg": 1,
     "panel_background": 2,
-    "vertical_rule": 1,
     "divider": 1,
     "number_marker": 4
   },
@@ -36,13 +36,13 @@
     {
       "type": "background_area_drop",
       "primitive_id": "vp_0002",
-      "primitive_type": "rect",
-      "detail": "area_ratio=0.43 > 0.35"
+      "primitive_type": "roundRect",
+      "detail": "area_ratio=0.36 > 0.35"
     }
   ],
   "vlm_error": null,
   "vlm_error_type": null,
-  "vlm_duration_ms": 21574.97,
+  "vlm_duration_ms": 25425.51,
   "parse_error": null,
   "run_id": "3",
   "provider": "kimi",

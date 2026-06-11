@@ -52,7 +52,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--clean-phase5a-artifacts", action="store_true",
                    help="Remove stale Phase 5A artifacts before each run")
     p.add_argument("--phase5-force-panel-border", default="false", type=str,
-                   help="Deterministic panel_border fallback when VLM doesn't propose (default: false)")
+                   help="Deterministic panel_border fallback (default: false)")
+    p.add_argument("--panel-snap", default="true", type=str,
+                   help="Snap VLM bbox to element clusters (default: true)")
+    p.add_argument("--panel-padding", default="0.12", type=float,
+                   help="Padding around element clusters (default: 0.12 inch)")
+    p.add_argument("--panel-alignment-audit", default="true", type=str,
+                   help="Run panel alignment audit (default: true)")
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -98,9 +104,13 @@ def main(argv: list[str] | None = None) -> int:
 
         try:
             _run_step("propose_vlm", rid, out_root, debug_dir, args)
-            # v8.4: optional deterministic panel_border fallback
+            # v8.5: panel snap — snap VLM bbox to element clusters
+            if _bool_arg(args.panel_snap):
+                _run_panel_snap(rid, out_root, debug_dir, float(args.panel_padding))
+            # v8.4/v8.5: panel_border fallback using element clusters
             if force_panel_border:
-                _apply_force_panel_border(rid, out_root, debug_dir)
+                _apply_force_panel_border(rid, out_root, debug_dir,
+                                          float(args.panel_padding))
             _run_step("merge_shapes", rid, out_root, debug_dir, args)
             _run_step("render_pptx", rid, out_root, debug_phase5, args)
             row = _collect_row(rid, out_root, debug_dir, debug_phase5, render_back, render_back_required, args.input_dir)
@@ -451,67 +461,197 @@ def _compute_no_box_reason(row: dict, out_root: Path, rid: str) -> None:
 # ---------------------------------------------------------------------------
 
 
-def _apply_force_panel_border(rid: str, out_root: Path, debug_dir: Path) -> None:
-    """Deterministic panel_border generation when VLM doesn't propose them."""
+def _run_panel_snap(rid: str, out_root: Path, debug_dir: Path, pad: float) -> None:
+    """v8.5: Snap VLM primitive bboxes to deterministic element clusters."""
+    from photo2slide.phase5.panel_grouping import group_elements_into_panels
+    from photo2slide.phase5.panel_ir import build_panel_ir, dump_panel_ir
+    from photo2slide.phase5.panel_snap import snap_all_primitives
+    from photo2slide.phase5.panel_alignment_audit import audit_panel_alignment
+
     visual_ir_path = debug_dir / "08_visual_primitives.json"
     slide_ir_path = debug_dir / "05_slide_ir.json"
-
     if not visual_ir_path.exists() or not slide_ir_path.exists():
-        logger.warning("[force-border] missing input files, skip")
         return
 
-    vp = json.loads(visual_ir_path.read_text(encoding="utf-8"))
     si = json.loads(slide_ir_path.read_text(encoding="utf-8"))
+    vp = json.loads(visual_ir_path.read_text(encoding="utf-8"))
 
-    # Check if panel_border already exists
-    existing = [p for p in vp.get("primitives", []) if p.get("role") in ("panel_border",)]
-    if existing:
-        logger.info("[force-border] %s: panel_border already present (%d), skip", rid, len(existing))
+    panels = group_elements_into_panels(si, pad_lr=pad, pad_tb=pad * 0.85)
+    panel_ir = build_panel_ir(panels, run_id=rid)
+    dump_panel_ir(panel_ir, debug_dir / "09_panel_candidates.json")
+
+    snapped, snap_report = snap_all_primitives(vp.get("primitives", []), si, panels)
+    vp["primitives"] = snapped
+    visual_ir_path.write_text(json.dumps(vp, indent=2, ensure_ascii=False))
+
+    (debug_dir / "09_panel_snap_report.json").write_text(
+        json.dumps(snap_report, indent=2, ensure_ascii=False))
+
+    logger.info("[panel-snap] %s: %d borders snapped, %d no-snap, %d bg dropped",
+                rid, snap_report["panel_border_snap_count"],
+                snap_report["panel_border_no_snap_count"],
+                snap_report["panel_background_drop_no_snap_count"])
+
+    # write overlay
+    _draw_panel_overlay(rid, out_root, debug_dir, panels)
+
+
+def _draw_panel_overlay(rid: str, out_root: Path, debug_dir: Path,
+                        panels: list[dict]) -> None:
+    """v8.5: Draw panel candidates + element bboxes overlay."""
+    slide_ir_path = debug_dir / "05_slide_ir.json"
+    if not slide_ir_path.exists():
+        return
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+        si = json.loads(slide_ir_path.read_text(encoding="utf-8"))
+        elements = si.get("elements", [])
+        sw, sh = 1280, 720
+        slide_w = float(si.get("slide", {}).get("width", 13.333333))
+        slide_h = float(si.get("slide", {}).get("height", 7.5))
+        sx = sw / slide_w if slide_w > 0 else 1
+        sy = sh / slide_h if slide_h > 0 else 1
+
+        img = Image.new("RGB", (sw, sh), (255, 255, 255))
+        draw = ImageDraw.Draw(img)
+        try: font = ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc", 8)
+        except Exception: font = ImageFont.load_default()
+
+        # Text bboxes → blue
+        for el in elements:
+            if el.get("kind") != "text": continue
+            b = el.get("bbox", {})
+            if not b: continue
+            x0 = int(float(b["x"]) * sx); y0 = int(float(b["y"]) * sy)
+            x1 = int((float(b["x"]) + float(b.get("w", 0))) * sx)
+            y1 = int((float(b["y"]) + float(b.get("h", 0))) * sy)
+            draw.rectangle([x0, y0, x1, y1], outline=(0, 100, 255), width=1)
+
+        # Image bboxes → purple
+        for el in elements:
+            if el.get("kind") != "image": continue
+            b = el.get("bbox", {})
+            if not b: continue
+            x0 = int(float(b["x"]) * sx); y0 = int(float(b["y"]) * sy)
+            x1 = int((float(b["x"]) + float(b.get("w", 0))) * sx)
+            y1 = int((float(b["y"]) + float(b.get("h", 0))) * sy)
+            draw.rectangle([x0, y0, x1, y1], outline=(128, 0, 255), width=1)
+
+        # Panel bboxes → green
+        for pc in panels:
+            b = pc.get("bbox", {})
+            if not b: continue
+            x0 = int(float(b["x"]) * sx); y0 = int(float(b["y"]) * sy)
+            x1 = int((float(b["x"]) + float(b.get("w", 0))) * sx)
+            y1 = int((float(b["y"]) + float(b.get("h", 0))) * sy)
+            draw.rectangle([x0, y0, x1, y1], outline=(0, 200, 0), width=2)
+            draw.text((x0, max(0, y0 - 10)), pc.get("id", "?"),
+                      fill=(0, 180, 0), font=font)
+
+        out_path = debug_dir / "09_panel_alignment_overlay.png"
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        img.save(out_path)
+        logger.info("[panel-snap] overlay: %s", out_path)
+    except Exception as exc:
+        logger.warning("[panel-snap] overlay failed: %s", exc)
+
+
+def _apply_force_panel_border(rid: str, out_root: Path, debug_dir: Path,
+                               pad_lr: float = 0.12) -> None:
+    """v8.5: Panel_border fallback using deterministic element clusters."""
+    from photo2slide.phase5.panel_grouping import group_elements_into_panels
+    from photo2slide.phase5.panel_ir import dump_panel_ir, build_panel_ir
+
+    visual_ir_path = debug_dir / "08_visual_primitives.json"
+    slide_ir_path = debug_dir / "05_slide_ir.json"
+    if not visual_ir_path.exists() or not slide_ir_path.exists():
+        logger.warning("[force-border] missing files")
         return
 
-    # Generate panel_border for each image/table element in SlideIR
-    generated = []
-    for i, el in enumerate(si.get("elements", [])):
-        if el.get("kind") not in ("image",):
-            continue
-        bbox = el.get("bbox", {})
-        if not bbox or float(bbox.get("w", 0)) <= 0:
+    si = json.loads(slide_ir_path.read_text(encoding="utf-8"))
+    vp = json.loads(visual_ir_path.read_text(encoding="utf-8"))
+
+    # Group into panels (v8.5: full clustering, not just images)
+    panels = group_elements_into_panels(si, pad_lr=pad_lr, pad_tb=pad_lr * 0.85)
+
+    # Save panel candidates
+    panel_ir = build_panel_ir(panels, run_id=rid)
+    if not (debug_dir / "09_panel_candidates.json").exists():
+        dump_panel_ir(panel_ir, debug_dir / "09_panel_candidates.json")
+
+    existing = [p for p in vp.get("primitives", []) if p.get("role") == "panel_border"]
+
+    generated = 0
+    skipped_dup = 0
+    from_text = 0
+    from_image = 0
+    from_mixed = 0
+
+    for i, pc in enumerate(panels):
+        pb = pc["bbox"]
+
+        # Check IoU overlap with existing borders
+        dup = False
+        for ex in existing:
+            eb = ex.get("bbox", {})
+            if eb:
+                iou = _primitive_iou(pb, eb)
+                if iou > 0.65:
+                    dup = True
+                    break
+        if dup:
+            skipped_dup += 1
             continue
 
-        # Expand by 2px equivalent → ~0.02 inch padding
-        pad = 0.02
-        gid = f"vp_fallback_pb_{i+1:04d}"
         prim = {
-            "id": gid,
-            "primitive_type": "rect",
-            "role": "panel_border",
-            "bbox": {
-                "x": round(max(0, float(bbox.get("x", 0)) - pad), 4),
-                "y": round(max(0, float(bbox.get("y", 0)) - pad), 4),
-                "w": round(float(bbox.get("w", 0)) + 2 * pad, 4),
-                "h": round(float(bbox.get("h", 0)) + 2 * pad, 4),
-            },
+            "id": f"vp_fallback_pb_{(generated+1):04d}",
+            "primitive_type": "rect", "role": "panel_border",
+            "bbox": {k: round(float(v), 4) for k, v in pb.items()},
             "style": {"fill_color": None, "line_color": "#999999",
                       "line_width": 0.75, "dash": False, "opacity": 1.0},
-            "z_order": 80,
-            "confidence": 1.0,
-            "source": "deterministic_fallback",
-            "metadata": {"vlm_id": gid, "reason": "force_panel_border fallback"},
+            "z_order": 80, "confidence": 1.0,
+            "source": "deterministic_panel_cluster",
+            "metadata": {"vlm_id": f"vp_fallback_pb_{(generated+1):04d}",
+                         "reason": "force_panel_border from panel cluster",
+                         "element_ids": pc.get("element_ids", [])},
         }
-        generated.append(prim)
+        vp.setdefault("primitives", []).append(prim)
+        generated += 1
+        hint = pc.get("role", "text_panel")
+        if hint == "text_panel": from_text += 1
+        elif hint == "image_panel": from_image += 1
+        else: from_mixed += 1
 
-    if generated:
-        vp["primitives"] = list(vp.get("primitives", [])) + generated
-        visual_ir_path.write_text(json.dumps(vp, indent=2, ensure_ascii=False))
-        logger.info("[force-border] %s: generated %d panel_border primitives", rid, len(generated))
+    visual_ir_path.write_text(json.dumps(vp, indent=2, ensure_ascii=False))
 
-    # Track in a sidecar report
     fallback_report = {
         "force_panel_border": True,
-        "fallback_panel_border_generated_count": len(generated),
+        "fallback_panel_border_generated_count": generated,
+        "fallback_panel_border_skipped_duplicate_count": skipped_dup,
+        "fallback_panel_border_from_text_cluster_count": from_text,
+        "fallback_panel_border_from_image_cluster_count": from_image,
+        "fallback_panel_border_from_mixed_cluster_count": from_mixed,
     }
     (debug_dir / "08_force_panel_border_report.json").write_text(
         json.dumps(fallback_report, indent=2, ensure_ascii=False))
+    logger.info("[force-border] %s: %d panels → %d primitives (text=%d img=%d mixed=%d)",
+                rid, len(panels), generated, from_text, from_image, from_mixed)
+
+    # draw overlay
+    _draw_panel_overlay(rid, out_root, debug_dir, panels)
+
+
+def _primitive_iou(a: dict, b: dict) -> float:
+    ax, ay = float(a.get("x", 0)), float(a.get("y", 0))
+    aw, ah = float(a.get("w", 0)), float(a.get("h", 0))
+    bx, by = float(b.get("x", 0)), float(b.get("y", 0))
+    bw, bh = float(b.get("w", 0)), float(b.get("h", 0))
+    ix = max(ax, bx); iy = max(ay, by)
+    ix2 = min(ax + aw, bx + bw); iy2 = min(ay + ah, by + bh)
+    if ix2 <= ix or iy2 <= iy: return 0.0
+    inter = (ix2 - ix) * (iy2 - iy)
+    union = aw * ah + bw * bh - inter
+    return inter / union if union > 0 else 0.0
 
 
 if __name__ == "__main__":

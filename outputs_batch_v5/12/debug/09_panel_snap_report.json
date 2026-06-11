@@ -1,0 +1,9 @@
+{
+  "snap_enabled": true,
+  "panel_border_snap_count": 0,
+  "panel_border_no_snap_count": 0,
+  "panel_background_snap_count": 4,
+  "panel_background_drop_no_snap_count": 0,
+  "background_block_drop_no_snap_count": 0,
+  "decorative_block_drop_no_snap_count": 0
+}

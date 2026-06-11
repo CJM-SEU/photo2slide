@@ -92,6 +92,7 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
         "dropped_primitive_count": 0, "low_confidence_drop_count": 0,
         "unsupported_primitive_count": 0, "bbox_out_of_bounds_count": 0,
         "role_normalized_count": 0, "semantic_redraw_blocked_count": 0,
+        "bbox_clamped_count": 0,
         "forbidden_region_drop_count": 0,
         "background_area_drop_count": 0, "background_opacity_clamped_count": 0,
         "background_z_order_clamped_count": 0,
@@ -190,9 +191,13 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
                     drop = "bbox_out_of_bounds"
                 else:
                     bbox_inch = _px_to_inch_bbox(bpx, img_w=img_w, img_h=img_h, slide_w=slide_w, slide_h=slide_h)
+                    # v8.5: epsilon clamp near slide edges
+                    bbox_inch, clamp_ok = _epsilon_clamp_bbox(bbox_inch, slide_w, slide_h)
+                    if clamp_ok:
+                        report["bbox_clamped_count"] += 1
                     if (bbox_inch["x"] < 0 or bbox_inch["y"] < 0 or
-                        bbox_inch["x"] + bbox_inch["w"] > slide_w + 0.01 or
-                        bbox_inch["y"] + bbox_inch["h"] > slide_h + 0.01):
+                        bbox_inch["x"] + bbox_inch["w"] > slide_w + 0.001 or
+                        bbox_inch["y"] + bbox_inch["h"] > slide_h + 0.001):
                         drop = "bbox_out_of_bounds"
 
         # P1-3: conservative background gate (after bpx extraction, before keep)
@@ -258,6 +263,35 @@ def validate_and_convert_vlm_proposal_to_visual_ir(
     }
 
     return vp_ir, report
+
+
+# ---------------------------------------------------------------------------
+# v8.5: bbox epsilon clamp
+# ---------------------------------------------------------------------------
+
+BBOX_EPS = 1e-3
+
+
+def _epsilon_clamp_bbox(
+    bbox: dict[str, float], slide_w: float, slide_h: float,
+) -> tuple[dict[str, float], bool]:
+    """Clamp a bbox that only slightly exceeds slide bounds.
+
+    Returns ``(clamped_bbox, was_clamped)``.
+    """
+    clamped = False
+    x, y, w, h = float(bbox["x"]), float(bbox["y"]), float(bbox["w"]), float(bbox["h"])
+
+    if x < 0 and abs(x) <= BBOX_EPS:
+        w -= abs(x); x = 0.0; clamped = True
+    if y < 0 and abs(y) <= BBOX_EPS:
+        h -= abs(y); y = 0.0; clamped = True
+    if x + w > slide_w and x + w - slide_w <= BBOX_EPS:
+        w = slide_w - x; clamped = True
+    if y + h > slide_h and y + h - slide_h <= BBOX_EPS:
+        h = slide_h - y; clamped = True
+
+    return {"x": x, "y": y, "w": max(0.0, w), "h": max(0.0, h)}, clamped
 
 
 # ---------------------------------------------------------------------------

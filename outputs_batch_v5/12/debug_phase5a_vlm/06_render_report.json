@@ -7,17 +7,17 @@
     "height": 7.5,
     "aspect_ratio": "16:9"
   },
-  "input_element_count": 17,
-  "rendered_element_count": 17,
+  "input_element_count": 19,
+  "rendered_element_count": 19,
   "text_element_count": 8,
   "image_element_count": 2,
-  "shape_element_count": 7,
-  "rendered_shape_count": 7,
+  "shape_element_count": 9,
+  "rendered_shape_count": 9,
   "failed_shape_count": 0,
   "unsupported_shape_type_count": 0,
   "style_warning_count": 0,
   "shape_type_histogram": {
-    "rect": 3,
+    "rect": 5,
     "roundRect": 4
   },
   "missing_asset_count": 0,
@@ -39,8 +39,8 @@
       "shape_type": "rect",
       "status": "rendered",
       "style": {
-        "fill": "#6B5B95",
-        "line": "#6B5B95",
+        "fill": "#7B68B0",
+        "line": "#7B68B0",
         "line_width": 0.0,
         "dash": false,
         "opacity": 1.0
@@ -50,7 +50,7 @@
         "x": 0.0,
         "y": 0.0,
         "w": 13.3333,
-        "h": 0.6771
+        "h": 0.8333
       }
     },
     {
@@ -59,18 +59,18 @@
       "shape_type": "roundRect",
       "status": "rendered",
       "style": {
-        "fill": "#E8EEF5",
-        "line": "#7A8BA3",
+        "fill": "#E8F0F8",
+        "line": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 0.35
       },
       "style_warnings": 0,
       "bbox": {
-        "x": 0.4167,
-        "y": 1.1458,
-        "w": 6.0417,
-        "h": 3.2292
+        "x": 1.0158,
+        "y": 1.7802,
+        "w": 6.0894,
+        "h": 3.0129
       }
     },
     {
@@ -79,18 +79,18 @@
       "shape_type": "roundRect",
       "status": "rendered",
       "style": {
-        "fill": "#E8EEF5",
-        "line": "#7A8BA3",
+        "fill": "#E8F0F8",
+        "line": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 0.35
       },
       "style_warnings": 0,
       "bbox": {
-        "x": 6.875,
-        "y": 1.1458,
-        "w": 6.0417,
-        "h": 3.2292
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
       }
     },
     {
@@ -99,18 +99,18 @@
       "shape_type": "roundRect",
       "status": "rendered",
       "style": {
-        "fill": "#E8EEF5",
-        "line": "#7A8BA3",
+        "fill": "#E8F0F8",
+        "line": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 0.35
       },
       "style_warnings": 0,
       "bbox": {
-        "x": 0.4167,
-        "y": 4.7917,
-        "w": 6.0417,
-        "h": 2.3958
+        "x": 7.2996,
+        "y": 2.3015,
+        "w": 5.684,
+        "h": 2.4337
       }
     },
     {
@@ -119,18 +119,18 @@
       "shape_type": "roundRect",
       "status": "rendered",
       "style": {
-        "fill": "#E8EEF5",
-        "line": "#7A8BA3",
+        "fill": "#E8F0F8",
+        "line": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 0.35
       },
       "style_warnings": 0,
       "bbox": {
-        "x": 6.875,
-        "y": 4.7917,
-        "w": 6.0417,
-        "h": 2.3958
+        "x": 7.2996,
+        "y": 5.3999,
+        "w": 5.3944,
+        "h": 1.3044
       }
     },
     {
@@ -219,10 +219,10 @@
       },
       "style_warnings": 0,
       "bbox": {
-        "x": 1.1158,
-        "y": 2.8468,
-        "w": 5.8894,
-        "h": 1.8643
+        "x": 1.0158,
+        "y": 1.7802,
+        "w": 6.0894,
+        "h": 3.0129
       }
     },
     {
@@ -239,10 +239,50 @@
       },
       "style_warnings": 0,
       "bbox": {
-        "x": 7.4864,
-        "y": 2.7599,
-        "w": 5.3971,
-        "h": 1.8933
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
+      }
+    },
+    {
+      "element_id": "el_shape_rect_0007",
+      "kind": "shape",
+      "shape_type": "rect",
+      "status": "rendered",
+      "style": {
+        "fill": null,
+        "line": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "style_warnings": 0,
+      "bbox": {
+        "x": 7.2996,
+        "y": 2.3015,
+        "w": 5.684,
+        "h": 2.4337
+      }
+    },
+    {
+      "element_id": "el_shape_rect_0008",
+      "kind": "shape",
+      "shape_type": "rect",
+      "status": "rendered",
+      "style": {
+        "fill": null,
+        "line": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "style_warnings": 0,
+      "bbox": {
+        "x": 7.2996,
+        "y": 5.3999,
+        "w": 5.3944,
+        "h": 1.3044
       }
     },
     {

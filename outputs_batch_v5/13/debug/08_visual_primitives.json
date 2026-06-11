@@ -12,8 +12,8 @@
       "primitive_type": "rect",
       "role": "page_header_bg",
       "style": {
-        "fill_color": "#6366F1",
-        "line_color": "#6366F1",
+        "fill_color": "#6B5DD3",
+        "line_color": "#6B5DD3",
         "line_width": 0.0,
         "dash": false,
         "opacity": 1.0
@@ -22,7 +22,7 @@
       "confidence": 0.95,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "purple gradient header bar across top of slide",
+        "reason": "purple gradient header bar at top",
         "vlm_id": "vp_0001",
         "bbox_px": [
           0,
@@ -43,9 +43,9 @@
       "primitive_type": "roundRect",
       "role": "panel_background",
       "style": {
-        "fill_color": "#E0F2FE",
-        "line_color": "#E0F2FE",
-        "line_width": 0.0,
+        "fill_color": "#E8F4F8",
+        "line_color": "#B8D4E3",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
@@ -53,20 +53,29 @@
       "confidence": 0.75,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "light blue rounded panel behind Competitive Mode section",
+        "reason": "light blue panel behind Cooperative Mode section",
         "vlm_id": "vp_0002",
         "bbox_px": [
           40,
-          280,
-          880,
-          520
+          160,
+          680,
+          380
+        ],
+        "snapped_to": "panel_0002",
+        "snap_source": "panel_candidate",
+        "element_ids": [
+          "el_0002",
+          "el_0003",
+          "el_0004",
+          "el_0005",
+          "el_0006"
         ]
       },
       "bbox": {
-        "x": 0.4167,
-        "y": 2.9167,
-        "w": 8.75,
-        "h": 2.5
+        "x": 0.6972,
+        "y": 2.5331,
+        "w": 8.6956,
+        "h": 2.1152
       },
       "id": "vp_0002"
     },
@@ -74,30 +83,38 @@
       "primitive_type": "roundRect",
       "role": "panel_background",
       "style": {
-        "fill_color": "#F0F9FF",
-        "line_color": "#F0F9FF",
-        "line_width": 0.0,
+        "fill_color": "#E8F4F8",
+        "line_color": "#B8D4E3",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
       "z_order": 0,
-      "confidence": 0.7,
+      "confidence": 0.75,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "very light blue subtle panel behind Mode Switching Logic section",
+        "reason": "light blue panel behind Competitive Mode section",
         "vlm_id": "vp_0003",
         "bbox_px": [
-          900,
-          240,
-          1240,
+          40,
+          400,
+          680,
           680
+        ],
+        "snapped_to": "panel_0003",
+        "snap_source": "panel_candidate",
+        "element_ids": [
+          "el_0007",
+          "el_0008",
+          "el_0009",
+          "el_0011"
         ]
       },
       "bbox": {
-        "x": 9.375,
-        "y": 2.5,
-        "w": 3.5417,
-        "h": 4.5833
+        "x": 0.6683,
+        "y": 5.1683,
+        "w": 8.3771,
+        "h": 2.3317
       },
       "id": "vp_0003"
     },
@@ -105,63 +122,193 @@
       "primitive_type": "roundRect",
       "role": "panel_background",
       "style": {
-        "fill_color": "#86EFAC",
-        "line_color": "#86EFAC",
-        "line_width": 0.0,
+        "fill_color": "#F0F8FF",
+        "line_color": "#C0D0E0",
+        "line_width": 1.0,
         "dash": false,
         "opacity": 0.35
       },
       "z_order": 0,
-      "confidence": 0.85,
+      "confidence": 0.7,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "green rounded pill badge for Mode I label",
+        "reason": "light panel background for Mode Switching Logic section",
         "vlm_id": "vp_0004",
         "bbox_px": [
-          60,
+          720,
           160,
-          260,
-          200
+          1240,
+          680
+        ],
+        "snapped_to": "panel_0004",
+        "snap_source": "panel_candidate",
+        "element_ids": [
+          "el_0012",
+          "el_0013",
+          "el_0014",
+          "el_0015"
         ]
       },
       "bbox": {
-        "x": 0.625,
-        "y": 1.6667,
-        "w": 2.0833,
-        "h": 0.4167
+        "x": 10.0505,
+        "y": 2.62,
+        "w": 2.8751,
+        "h": 4.88
       },
       "id": "vp_0004"
     },
     {
-      "primitive_type": "roundRect",
-      "role": "panel_background",
+      "primitive_type": "ellipse",
+      "role": "number_marker",
       "style": {
-        "fill_color": "#93C5FD",
-        "line_color": "#93C5FD",
+        "fill_color": "#7BC67E",
+        "line_color": "#7BC67E",
         "line_width": 0.0,
         "dash": false,
-        "opacity": 0.35
+        "opacity": 1.0
       },
-      "z_order": 0,
-      "confidence": 0.85,
+      "z_order": 90,
+      "confidence": 0.8,
       "source": "vlm_visual_primitive_proposal",
       "metadata": {
-        "reason": "blue rounded pill badge for Mode II label",
+        "reason": "green Mode I badge ellipse",
         "vlm_id": "vp_0005",
         "bbox_px": [
           60,
-          440,
-          260,
-          480
+          165,
+          110,
+          195
         ]
       },
       "bbox": {
         "x": 0.625,
-        "y": 4.5833,
-        "w": 2.0833,
-        "h": 0.4167
+        "y": 1.7188,
+        "w": 0.5208,
+        "h": 0.3125
       },
       "id": "vp_0005"
+    },
+    {
+      "id": "vp_fallback_pb_0001",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 0.3498,
+        "y": 0.6509,
+        "w": 6.4369,
+        "h": 0.6673
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_panel_cluster",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0001",
+        "reason": "force_panel_border from panel cluster",
+        "element_ids": [
+          "el_0001"
+        ]
+      }
+    },
+    {
+      "id": "vp_fallback_pb_0002",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 0.6972,
+        "y": 2.5331,
+        "w": 8.6956,
+        "h": 2.1152
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_panel_cluster",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0002",
+        "reason": "force_panel_border from panel cluster",
+        "element_ids": [
+          "el_0002",
+          "el_0003",
+          "el_0004",
+          "el_0005",
+          "el_0006"
+        ]
+      }
+    },
+    {
+      "id": "vp_fallback_pb_0003",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 0.6683,
+        "y": 5.1683,
+        "w": 8.3771,
+        "h": 2.3317
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_panel_cluster",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0003",
+        "reason": "force_panel_border from panel cluster",
+        "element_ids": [
+          "el_0007",
+          "el_0008",
+          "el_0009",
+          "el_0011"
+        ]
+      }
+    },
+    {
+      "id": "vp_fallback_pb_0004",
+      "primitive_type": "rect",
+      "role": "panel_border",
+      "bbox": {
+        "x": 10.0505,
+        "y": 2.62,
+        "w": 2.8751,
+        "h": 4.88
+      },
+      "style": {
+        "fill_color": null,
+        "line_color": "#999999",
+        "line_width": 0.75,
+        "dash": false,
+        "opacity": 1.0
+      },
+      "z_order": 80,
+      "confidence": 1.0,
+      "source": "deterministic_panel_cluster",
+      "metadata": {
+        "vlm_id": "vp_fallback_pb_0004",
+        "reason": "force_panel_border from panel cluster",
+        "element_ids": [
+          "el_0012",
+          "el_0013",
+          "el_0014",
+          "el_0015"
+        ]
+      }
     }
   ]
 }

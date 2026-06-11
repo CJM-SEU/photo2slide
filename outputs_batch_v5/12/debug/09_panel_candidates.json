@@ -1,0 +1,109 @@
+{
+  "schema_version": "panel_ir_v1",
+  "run_id": "12",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "panels": [
+    {
+      "id": "panel_0001",
+      "role": "mixed_content_panel",
+      "element_ids": [
+        "el_0001",
+        "el_0002",
+        "el_0003"
+      ],
+      "bbox": {
+        "x": 1.0158,
+        "y": 1.7802,
+        "w": 6.0894,
+        "h": 3.0129
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 2,
+      "image_count": 1
+    },
+    {
+      "id": "panel_0002",
+      "role": "text_panel",
+      "element_ids": [
+        "el_0004",
+        "el_0005",
+        "el_0006"
+      ],
+      "bbox": {
+        "x": 1.1606,
+        "y": 5.4289,
+        "w": 5.3944,
+        "h": 1.7098
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 3,
+      "image_count": 0
+    },
+    {
+      "id": "panel_0003",
+      "role": "mixed_content_panel",
+      "element_ids": [
+        "el_0007",
+        "el_0008"
+      ],
+      "bbox": {
+        "x": 7.2996,
+        "y": 2.3015,
+        "w": 5.684,
+        "h": 2.4337
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 1,
+      "image_count": 1
+    },
+    {
+      "id": "panel_0004",
+      "role": "text_panel",
+      "element_ids": [
+        "el_0009",
+        "el_0010"
+      ],
+      "bbox": {
+        "x": 7.2996,
+        "y": 5.3999,
+        "w": 5.3944,
+        "h": 1.3044
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 2,
+      "image_count": 0
+    }
+  ]
+}

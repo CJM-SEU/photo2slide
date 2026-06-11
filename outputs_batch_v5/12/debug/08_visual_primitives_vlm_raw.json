@@ -13,81 +13,81 @@
         0,
         0,
         1280,
-        65
+        80
       ],
       "style": {
-        "fill_color": "#6B5B95",
-        "line_color": "#6B5B95",
+        "fill_color": "#7B68B0",
+        "line_color": "#7B68B0",
         "line_width": 0,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 1,
       "confidence": 0.95,
-      "reason": "purple header bar across top of slide"
+      "reason": "purple header bar across full width"
     },
     {
       "id": "vp_0002",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        40,
-        110,
+        50,
+        160,
         620,
         420
       ],
       "style": {
-        "fill_color": "#E8EEF5",
-        "line_color": "#7A8BA3",
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 1 with rounded corners"
+      "reason": "light blue panel for Impr. 1, rounded corners"
     },
     {
       "id": "vp_0003",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        660,
-        110,
-        1240,
-        420
+        50,
+        480,
+        620,
+        700
       ],
       "style": {
-        "fill_color": "#E8EEF5",
-        "line_color": "#7A8BA3",
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 3 with rounded corners"
+      "reason": "light blue panel for Impr. 2, rounded corners"
     },
     {
       "id": "vp_0004",
       "primitive_type": "roundRect",
       "role": "panel_background",
       "bbox_px": [
-        40,
-        460,
-        620,
-        690
+        660,
+        160,
+        1230,
+        420
       ],
       "style": {
-        "fill_color": "#E8EEF5",
-        "line_color": "#7A8BA3",
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 2 with rounded corners"
+      "reason": "light blue panel for Impr. 3, rounded corners"
     },
     {
       "id": "vp_0005",
@@ -95,28 +95,28 @@
       "role": "panel_background",
       "bbox_px": [
         660,
-        460,
-        1240,
-        690
+        480,
+        1230,
+        700
       ],
       "style": {
-        "fill_color": "#E8EEF5",
-        "line_color": "#7A8BA3",
+        "fill_color": "#E8F0F8",
+        "line_color": "#B0C0D0",
         "line_width": 1.5,
         "dash": false,
         "opacity": 1.0
       },
       "z_order": 2,
       "confidence": 0.9,
-      "reason": "light blue panel for Impr. 4 with rounded corners"
+      "reason": "light blue panel for Impr. 4, rounded corners"
     }
   ],
-  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 65],\n      \"style\": {\n        \"fill_color\": \"#6B5B95\",\n        \"line_color\": \"#6B5B95\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple header bar across top of slide\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 110, 620, 420],\n      \"style\": {\n        \"fill_color\": \"#E8EEF5\",\n        \"line_color\": \"#7A8BA3\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 1 with rounded corners\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 110, 1240, 420],\n      \"style\": {\n        \"fill_color\": \"#E8EEF5\",\n        \"line_color\": \"#7A8BA3\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 3 with rounded corners\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [40, 460, 620, 690],\n      \"style\": {\n        \"fill_color\": \"#E8EEF5\",\n        \"line_color\": \"#7A8BA3\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 2 with rounded corners\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 460, 1240, 690],\n      \"style\": {\n        \"fill_color\": \"#E8EEF5\",\n        \"line_color\": \"#7A8BA3\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 4 with rounded corners\"\n    }\n  ]\n}\n```",
-  "_vlm_duration_ms": 13751.62,
+  "_vlm_raw_text": "```json\n{\n  \"schema_version\": \"vlm_visual_primitive_proposal_v1\",\n  \"image_size\": {\"width\": 1280, \"height\": 720},\n  \"primitives\": [\n    {\n      \"id\": \"vp_0001\",\n      \"primitive_type\": \"rect\",\n      \"role\": \"page_header_bg\",\n      \"bbox_px\": [0, 0, 1280, 80],\n      \"style\": {\n        \"fill_color\": \"#7B68B0\",\n        \"line_color\": \"#7B68B0\",\n        \"line_width\": 0,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 1,\n      \"confidence\": 0.95,\n      \"reason\": \"purple header bar across full width\"\n    },\n    {\n      \"id\": \"vp_0002\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [50, 160, 620, 420],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 1, rounded corners\"\n    },\n    {\n      \"id\": \"vp_0003\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [50, 480, 620, 700],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 2, rounded corners\"\n    },\n    {\n      \"id\": \"vp_0004\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 160, 1230, 420],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 3, rounded corners\"\n    },\n    {\n      \"id\": \"vp_0005\",\n      \"primitive_type\": \"roundRect\",\n      \"role\": \"panel_background\",\n      \"bbox_px\": [660, 480, 1230, 700],\n      \"style\": {\n        \"fill_color\": \"#E8F0F8\",\n        \"line_color\": \"#B0C0D0\",\n        \"line_width\": 1.5,\n        \"dash\": false,\n        \"opacity\": 1.0\n      },\n      \"z_order\": 2,\n      \"confidence\": 0.90,\n      \"reason\": \"light blue panel for Impr. 4, rounded corners\"\n    }\n  ]\n}\n```",
+  "_vlm_duration_ms": 15254.38,
   "_vlm_response": {
     "status_code": 200,
     "headers": {
-      "Date": "Thu, 11 Jun 2026 00:49:43 GMT",
+      "Date": "Thu, 11 Jun 2026 01:08:59 GMT",
       "Content-Type": "application/json; charset=utf-8",
       "Transfer-Encoding": "chunked",
       "Connection": "keep-alive",
@@ -125,7 +125,7 @@
       "Msh-Gid": "free",
       "Msh-Org-Id": "org-1d09b77ed8fc47c4a0df9b9700bdbedc",
       "Msh-Project-Id": "proj-9975e06f5f6c4817bf5a4072d0af4767",
-      "Msh-Request-Id": "67e0c88a-652f-11f1-a5b9-7aa66357c4f1",
+      "Msh-Request-Id": "18e6a714-6532-11f1-a5b9-7aa66357c4f1",
       "Msh-Trace-Mode": "on",
       "Msh-Uid": "d8honagg95gl6p1k7650",
       "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
@@ -135,17 +135,17 @@
     "provider": "kimi",
     "usage": {
       "prompt_tokens": 1962,
-      "completion_tokens": 741,
-      "total_tokens": 2703,
+      "completion_tokens": 748,
+      "total_tokens": 2710,
       "cached_tokens": 1962,
       "prompt_tokens_details": {
         "cached_tokens": 1962
       }
     },
-    "id": "chatcmpl-6a2a061be9cba2b273a90f14",
+    "id": "chatcmpl-6a2a0a9e2ae0827d4e4b1861",
     "message_summary": {
       "role": "assistant",
-      "content_length": 2240,
+      "content_length": 2222,
       "reasoning_length": 0
     }
   }

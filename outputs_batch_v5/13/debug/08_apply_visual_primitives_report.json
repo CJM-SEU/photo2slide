@@ -2,10 +2,10 @@
   "ok": true,
   "schema_version": "slide_ir_v1",
   "input_element_count": 15,
-  "visual_primitive_count": 5,
-  "shape_element_count": 5,
-  "output_element_count": 20,
-  "renderable_primitive_count": 5,
+  "visual_primitive_count": 9,
+  "shape_element_count": 9,
+  "output_element_count": 24,
+  "renderable_primitive_count": 9,
   "dropped_primitive_count": 0,
   "invalid_primitive_count": 0,
   "unsupported_primitive_count": 0,
@@ -15,11 +15,14 @@
   "z_order_normalized": true,
   "role_z_order_histogram": {
     "page_header_bg": 0,
-    "panel_background": 0
+    "panel_background": 0,
+    "panel_border": 80,
+    "number_marker": 90
   },
   "shape_type_histogram": {
-    "rect": 1,
-    "roundRect": 4
+    "rect": 5,
+    "roundRect": 3,
+    "ellipse": 1
   },
   "warnings": []
 }

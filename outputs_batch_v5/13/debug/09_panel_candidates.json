@@ -1,0 +1,113 @@
+{
+  "schema_version": "panel_ir_v1",
+  "run_id": "13",
+  "slide_size": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch"
+  },
+  "panels": [
+    {
+      "id": "panel_0001",
+      "role": "text_panel",
+      "element_ids": [
+        "el_0001"
+      ],
+      "bbox": {
+        "x": 0.3498,
+        "y": 0.6509,
+        "w": 6.4369,
+        "h": 0.6673
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 1,
+      "image_count": 0
+    },
+    {
+      "id": "panel_0002",
+      "role": "mixed_content_panel",
+      "element_ids": [
+        "el_0002",
+        "el_0003",
+        "el_0004",
+        "el_0005",
+        "el_0006"
+      ],
+      "bbox": {
+        "x": 0.6972,
+        "y": 2.5331,
+        "w": 8.6956,
+        "h": 2.1152
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 3,
+      "image_count": 2
+    },
+    {
+      "id": "panel_0003",
+      "role": "mixed_content_panel",
+      "element_ids": [
+        "el_0007",
+        "el_0008",
+        "el_0009",
+        "el_0011"
+      ],
+      "bbox": {
+        "x": 0.6683,
+        "y": 5.1683,
+        "w": 8.3771,
+        "h": 2.3317
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 3,
+      "image_count": 1
+    },
+    {
+      "id": "panel_0004",
+      "role": "mixed_content_panel",
+      "element_ids": [
+        "el_0012",
+        "el_0013",
+        "el_0014",
+        "el_0015"
+      ],
+      "bbox": {
+        "x": 10.0505,
+        "y": 2.62,
+        "w": 2.8751,
+        "h": 4.88
+      },
+      "padding": {
+        "left": 0.12,
+        "right": 0.12,
+        "top": 0.102,
+        "bottom": 0.102
+      },
+      "source": "deterministic_cluster",
+      "confidence": 1.0,
+      "text_count": 3,
+      "image_count": 1
+    }
+  ]
+}
