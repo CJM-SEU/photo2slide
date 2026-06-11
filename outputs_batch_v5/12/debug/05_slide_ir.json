@@ -1,0 +1,296 @@
+{
+  "slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "unit": "inch",
+    "aspect_ratio": "16:9",
+    "coord_system": "slide_inch",
+    "source": {
+      "manifest_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/manifest.json",
+      "regions_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/debug/01_raw_regions.json",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "source_image_size": [
+        1280,
+        720
+      ],
+      "content_bbox_mineru": [
+        0.0,
+        0.0,
+        460.0,
+        259.0
+      ]
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "elements": [
+    {
+      "id": "el_0001",
+      "source_region_id": "r_0001",
+      "kind": "text",
+      "text": "• Four key improvements",
+      "bbox": {
+        "x": 1.1357784691119683,
+        "y": 1.8822393822393824,
+        "w": 4.140926640926641,
+        "h": 0.40540540540540543
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0002",
+      "source_region_id": "r_0003",
+      "kind": "text",
+      "text": "Impr. 1: Fine-grained Parallelism",
+      "bbox": {
+        "x": 1.2516085849420842,
+        "y": 2.4324324324324325,
+        "w": 4.401544401544402,
+        "h": 0.3764478764478765
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0003",
+      "source_region_id": "r_0004",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 1.1357784691119683,
+        "y": 2.8667953667953667,
+        "w": 5.8494208494208495,
+        "h": 1.8243243243243243
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/a68b592c8d6029749a9cc501fbd4c6352c31de486fdb1876dfa391dbb3704b38.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/extracted/images/a68b592c8d6029749a9cc501fbd4c6352c31de486fdb1876dfa391dbb3704b38.jpg"
+    },
+    {
+      "id": "el_0004",
+      "source_region_id": "r_0007",
+      "kind": "text",
+      "text": "Impr. 2: New Cut Evaluation Metric",
+      "bbox": {
+        "x": 1.2805661138996132,
+        "y": 5.530888030888031,
+        "w": 4.691119691119692,
+        "h": 0.3764478764478765
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0005",
+      "source_region_id": "r_0009",
+      "kind": "text",
+      "text": "■ Data race in computation of the old metric",
+      "bbox": {
+        "x": 1.2805661138996132,
+        "y": 5.9652509652509655,
+        "w": 5.154440154440155,
+        "h": 0.2895752895752896
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0006",
+      "source_region_id": "r_0010",
+      "kind": "text",
+      "text": "- Data-race-free and effective new metric provably equivalent to previous one",
+      "bbox": {
+        "x": 1.2805661138996132,
+        "y": 6.341698841698842,
+        "w": 4.864864864864865,
+        "h": 0.694980694980695
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    },
+    {
+      "id": "el_0007",
+      "source_region_id": "r_0012",
+      "kind": "text",
+      "text": "Impr. 3: Dedicated Memory Management",
+      "bbox": {
+        "x": 7.419562252895752,
+        "y": 2.4034749034749034,
+        "w": 5.444015444015444,
+        "h": 0.3474903474903475
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_caption",
+        "region_type": "caption"
+      }
+    },
+    {
+      "id": "el_0008",
+      "source_region_id": "r_0013",
+      "kind": "image",
+      "text": null,
+      "bbox": {
+        "x": 7.506434839768339,
+        "y": 2.77992277992278,
+        "w": 5.357142857142858,
+        "h": 1.8532818532818534
+      },
+      "policy": "image_asset",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "image_body",
+        "region_type": "image"
+      },
+      "asset_path": "extracted/images/7008067f2de70851cc842a4dd58a96abcd431a79f82c0810db8753cf0be9ac53.jpg",
+      "asset_abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/12/mineru/12/extracted/images/7008067f2de70851cc842a4dd58a96abcd431a79f82c0810db8753cf0be9ac53.jpg"
+    },
+    {
+      "id": "el_0009",
+      "source_region_id": "r_0015",
+      "kind": "text",
+      "text": "Impr. 4: Fully-parallel Mapping Engine",
+      "bbox": {
+        "x": 7.419562252895752,
+        "y": 5.501930501930502,
+        "w": 5.154440154440155,
+        "h": 0.3474903474903475
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "title",
+        "region_type": "title"
+      }
+    },
+    {
+      "id": "el_0010",
+      "source_region_id": "r_0016",
+      "kind": "text",
+      "text": "- All subroutines in LUT mapping are parallelized",
+      "bbox": {
+        "x": 7.448519781853281,
+        "y": 5.9073359073359075,
+        "w": 4.372586872586873,
+        "h": 0.694980694980695
+      },
+      "policy": "editable_text",
+      "style": {
+        "font_size": null,
+        "font_face": null,
+        "bold": null,
+        "color": null
+      },
+      "metadata": {
+        "source_type": "text",
+        "region_type": "text"
+      }
+    }
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "metadata": {
+    "coordinate_mode": "full_slide",
+    "crop_to_content": false,
+    "source_image_size": [
+      1280,
+      720
+    ],
+    "slide_size": [
+      13.333333,
+      7.5
+    ],
+    "bbox_mapping": {
+      "mode": "full_slide",
+      "source_bbox_mineru": [
+        0.0,
+        0.0,
+        460.0,
+        259.0
+      ],
+      "slide_size_in": [
+        13.333333,
+        7.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "run_id": "3",
+  "input": {
+    "path": "input/3.jpeg",
+    "file_name": "3.jpeg",
+    "sha256": "ef9a7c6453967687e62abcd5dbecae05d6131266df459cd0194ab434400cac1d",
+    "size_bytes": 232724,
+    "suffix": ".jpeg"
+  },
+  "mineru": {
+    "api_mode": "precise_file_upload",
+    "model_version": "vlm",
+    "language": "en",
+    "enable_formula": true,
+    "enable_table": true,
+    "is_ocr": true,
+    "batch_id": "648bf042-a478-45d8-9080-5ffa1fd8d760",
+    "data_id": "3",
+    "state": "done",
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-06-11/c52a6632-6ceb-408c-877b-9096184648a4.zip"
+  },
+  "outputs": {
+    "root_dir": "outputs_batch_v5/3/mineru/3",
+    "zip_path": "outputs_batch_v5/3/mineru/3/raw/full.zip",
+    "extract_dir": "outputs_batch_v5/3/mineru/3/extracted",
+    "markdown_files": [
+      "extracted/full.md"
+    ],
+    "json_files": [
+      "extracted/f97943fe-43e4-4c28-9880-38d0122cfefd_content_list.json",
+      "extracted/f97943fe-43e4-4c28-9880-38d0122cfefd_content_list_v2.json",
+      "extracted/f97943fe-43e4-4c28-9880-38d0122cfefd_model.json",
+      "extracted/layout.json"
+    ],
+    "asset_files": [
+      "extracted/images/e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg"
+    ],
+    "primary_json": "extracted/f97943fe-43e4-4c28-9880-38d0122cfefd_content_list.json",
+    "middle_json": "extracted/layout.json",
+    "model_json": "extracted/f97943fe-43e4-4c28-9880-38d0122cfefd_model.json",
+    "full_md": "extracted/full.md"
+  },
+  "debug": {
+    "request_json": "outputs_batch_v5/3/mineru/3/debug/00_request.json",
+    "apply_upload_response": "outputs_batch_v5/3/mineru/3/debug/01_apply_upload_response.json",
+    "upload_result": "outputs_batch_v5/3/mineru/3/debug/02_upload_result.json",
+    "poll_history": "outputs_batch_v5/3/mineru/3/debug/03_poll_history.jsonl",
+    "final_result": "outputs_batch_v5/3/mineru/3/debug/04_final_result.json",
+    "file_index": "outputs_batch_v5/3/mineru/3/debug/05_file_index.json",
+    "warnings": "outputs_batch_v5/3/mineru/3/debug/warnings.jsonl"
+  }
+}

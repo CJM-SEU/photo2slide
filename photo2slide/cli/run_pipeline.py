@@ -128,7 +128,8 @@ def _run_phase2(args: Any, run_id: str, out_root: Path, debug_dir: Path) -> dict
         "--output-dir", str(debug_dir),
         "--slide-width", str(args.slide_width), "--slide-height", str(args.slide_height),
         "--fit-mode", args.fit_mode,
-        "--drop-header-footer", "true", "--crop-to-content", str(args.crop_to_content),
+        "--drop-header-footer", "true",
+        "--coordinate-mode", args.coordinate_mode,
     ]
     if args.verbose: cmd.append("--verbose")
 
@@ -176,6 +177,7 @@ def _run_phase3(args: Any, run_id: str, out_root: Path, debug_dir: Path) -> dict
         "--debug-dir", str(debug_dir),
         "--render-back", str(args.render_back),
         "--render-back-required", str(args.render_back_required),
+        "--image-fit-mode", args.image_fit_mode,
     ]
     cmd = [c for c in cmd if c is not None]
     if args.verbose: cmd.append("--verbose")
@@ -369,7 +371,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--render-back-required", default="false", type=str)
     p.add_argument("--slide-width", default=13.333333, type=float)
     p.add_argument("--slide-height", default=7.5, type=float)
-    p.add_argument("--crop-to-content", default="true", type=str)
+    p.add_argument("--coordinate-mode", default="full_slide", type=str,
+                   choices=["full_slide", "content_crop"])
+    p.add_argument("--crop-to-content", default="false", type=str)
+    p.add_argument("--image-fit-mode", default="contain", type=str,
+                   choices=["contain", "stretch"])
     p.add_argument("--fit-mode", default="contain", type=str)
     p.add_argument("--verbose", action="store_true")
     return p

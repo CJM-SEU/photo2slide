@@ -1,0 +1,8 @@
+{"step": "phase2", "event": "start", "level": "info", "manifest": "/Users/mac/Desktop/P2S/outputs_batch_v5/3/mineru/3/manifest.json", "output_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/3/debug", "ts": "2026-06-11T08:31:31.002", "phase": "phase2"}
+{"step": "filter_regions", "event": "start", "level": "info", "ts": "2026-06-11T08:31:31.002", "phase": "phase2"}
+{"step": "filter_regions", "event": "end", "level": "info", "duration_ms": 0.09, "ts": "2026-06-11T08:31:31.002", "phase": "phase2"}
+{"step": "filter_regions", "event": "summary", "level": "info", "kept": 21, "dropped": 2, "ts": "2026-06-11T08:31:31.002", "phase": "phase2"}
+{"step": "content_crop", "event": "start", "level": "info", "ts": "2026-06-11T08:31:31.003", "phase": "phase2"}
+{"step": "content_crop", "event": "end", "level": "info", "content_bbox": [0.0, 0.0, 460.0, 259.0], "crop_to_content": false, "ts": "2026-06-11T08:31:31.003", "phase": "phase2"}
+{"step": "build_slide_ir", "event": "end", "level": "info", "elements": 21, "ts": "2026-06-11T08:31:31.005", "phase": "phase2"}
+{"step": "phase2", "event": "end", "level": "info", "duration_ms": 693.93, "ok": true, "elements": 21, "kept": 21, "dropped": 2, "ts": "2026-06-11T08:31:31.696", "phase": "phase2"}

@@ -48,6 +48,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--render-back", default="true", type=str)
     p.add_argument("--render-back-required", default="false", type=str,
                    help="Fail the pipeline if render-back fails (default: false)")
+    p.add_argument("--image-fit-mode", default="contain", type=str,
+                   choices=["contain", "stretch"])
     p.add_argument("--verbose", action="store_true")
     return p
 
@@ -76,6 +78,7 @@ def main(argv: list[str] | None = None) -> int:
         debug_dir=debug_dir,
         allow_non_16_9=_bool_arg(args.allow_non_16_9),
         default_font_face=args.default_font_face,
+        image_fit_mode=args.image_fit_mode,
     )
 
     renderer = PptxRenderer(config)

@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "msg": "ok",
+  "trace_id": "77d82f628dd30839986e8655b5e7b741",
+  "data": {
+    "batch_id": "8e23fda8-e445-4e5b-8cd4-19e2a732fa05",
+    "file_urls": [
+      "https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-06-11/8e23fda8-e445-4e5b-8cd4-19e2a732fa05/541a52ec-b720-4dec-8026-a94928e2cecc.jpeg?Expires=1781224276&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=ydw5naMuhsxO2aU%2Bzm7HoNKACVA%3D"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "run_id": "13",
+  "input": {
+    "path": "input/13.jpeg",
+    "file_name": "13.jpeg",
+    "sha256": "6e0f794b0664cf2fa6106dd962e131dd85eb2ead0b9a995f02b997b0aecab18f",
+    "size_bytes": 133557,
+    "suffix": ".jpeg"
+  },
+  "mineru": {
+    "api_mode": "precise_file_upload",
+    "model_version": "vlm",
+    "language": "en",
+    "enable_formula": true,
+    "enable_table": true,
+    "is_ocr": true,
+    "batch_id": "7e8c2447-f7ef-4201-859d-11a525ba5ed7",
+    "data_id": "13",
+    "state": "done",
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-06-11/c6e6ac96-3dc3-4715-8d42-8edbaf84fc17.zip"
+  },
+  "outputs": {
+    "root_dir": "outputs_batch_v5/13/mineru/13",
+    "zip_path": "outputs_batch_v5/13/mineru/13/raw/full.zip",
+    "extract_dir": "outputs_batch_v5/13/mineru/13/extracted",
+    "markdown_files": [
+      "extracted/full.md"
+    ],
+    "json_files": [
+      "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list.json",
+      "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list_v2.json",
+      "extracted/6c092080-f959-430a-b0a6-921035bee006_model.json",
+      "extracted/layout.json"
+    ],
+    "asset_files": [
+      "extracted/images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+      "extracted/images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+      "extracted/images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+      "extracted/images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+      "extracted/images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg"
+    ],
+    "primary_json": "extracted/6c092080-f959-430a-b0a6-921035bee006_content_list.json",
+    "middle_json": "extracted/layout.json",
+    "model_json": "extracted/6c092080-f959-430a-b0a6-921035bee006_model.json",
+    "full_md": "extracted/full.md"
+  },
+  "debug": {
+    "request_json": "outputs_batch_v5/13/mineru/13/debug/00_request.json",
+    "apply_upload_response": "outputs_batch_v5/13/mineru/13/debug/01_apply_upload_response.json",
+    "upload_result": "outputs_batch_v5/13/mineru/13/debug/02_upload_result.json",
+    "poll_history": "outputs_batch_v5/13/mineru/13/debug/03_poll_history.jsonl",
+    "final_result": "outputs_batch_v5/13/mineru/13/debug/04_final_result.json",
+    "file_index": "outputs_batch_v5/13/mineru/13/debug/05_file_index.json",
+    "warnings": "outputs_batch_v5/13/mineru/13/debug/warnings.jsonl"
+  }
+}

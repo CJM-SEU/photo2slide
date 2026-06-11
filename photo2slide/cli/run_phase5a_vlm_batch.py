@@ -46,6 +46,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--render-back", default="false", type=str)
     p.add_argument("--render-back-required", default="false", type=str,
                    help="Fail run if render-back fails (default: false)")
+    p.add_argument("--image-fit-mode", default="contain", type=str,
+                   choices=["contain", "stretch"])
     p.add_argument("--continue-on-error", default="true", type=str)
     p.add_argument("--clean-phase5a-artifacts", action="store_true",
                    help="Remove stale Phase 5A artifacts before each run")
@@ -217,6 +219,7 @@ def _run_step(step: str, rid: str, out_root: Path, debug_dir: Path, args) -> Non
             "--output", str(out_root / rid / f"{rid}_phase5a_vlm.pptx"),
             "--debug-dir", str(out_root / rid / "debug_phase5a_vlm"),
             "--render-back", str(args.render_back),
+            "--image-fit-mode", args.image_fit_mode,
         ] + manifest_arg
     else:
         return

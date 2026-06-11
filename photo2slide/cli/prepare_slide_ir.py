@@ -143,7 +143,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--slide-height", default=7.5, type=float)
     p.add_argument("--allow-non-16-9", default="false", type=str)
     p.add_argument("--drop-header-footer", default="true", type=str)
-    p.add_argument("--crop-to-content", default="true", type=str)
+    p.add_argument("--crop-to-content", default="false", type=str)
+    p.add_argument("--coordinate-mode", default="full_slide", type=str,
+                   choices=["full_slide", "content_crop"])
     p.add_argument("--fit-mode", default="contain", type=str,
                    choices=["contain", "fill"])
     p.add_argument("--verbose", action="store_true")
@@ -207,7 +209,19 @@ def main(argv: list[str] | None = None) -> int:
         # P1-2: use None, not [0,0]
 
     drop_hf = _bool_arg(args.drop_header_footer)
-    crop_enabled = _bool_arg(args.crop_to_content)
+
+    # v8.3: coordinate_mode takes precedence; --crop-to-content is a backward-compat alias
+    coordinate_mode = args.coordinate_mode
+    crop_explicit = _bool_arg(args.crop_to_content)
+    if crop_explicit and coordinate_mode == "full_slide":
+        logger.warning("[phase2] --crop-to-content=true ignored: --coordinate-mode=full_slide takes precedence")
+        crop_enabled = False
+    elif not crop_explicit and coordinate_mode == "content_crop":
+        crop_enabled = True
+    elif coordinate_mode == "full_slide":
+        crop_enabled = False
+    else:
+        crop_enabled = True
 
     aspect_label = "16:9" if _check_aspect(sw, sh) else f"{sw/sh:.4f}"
 
@@ -227,7 +241,7 @@ def main(argv: list[str] | None = None) -> int:
     with open(out_dir / "02_filter_report.json", "w", encoding="utf-8") as f:
         json.dump(filter_report, f, indent=2, ensure_ascii=False)
 
-    # -- Step 2: Content crop ------------------------------------------------
+    # -- Step 2: Content crop / full_slide coordinate base ------------------
     plog.event("content_crop", "start")
     if crop_enabled:
         raw_cb = compute_content_bbox(kept, page_size=page_size)
@@ -240,8 +254,9 @@ def main(argv: list[str] | None = None) -> int:
             slide_width=sw, slide_height=sh,
             aspect_ratio_label=aspect_label,
         )
+        crop_info["coordinate_mode"] = "content_crop"
     else:
-        # P0-3: use build_crop_info for consistency
+        # v8.3: full_slide mode — use entire page as coordinate base
         content_bbox_mineru = [0.0, 0.0, float(page_size[0]), float(page_size[1])]
         crop_info = build_crop_info(
             crop_to_content=False,
@@ -251,6 +266,9 @@ def main(argv: list[str] | None = None) -> int:
             slide_width=sw, slide_height=sh,
             aspect_ratio_label=aspect_label,
         )
+        crop_info["coordinate_mode"] = "full_slide"
+        crop_info["source_image_size"] = source_img_size or [int(page_size[0]), int(page_size[1])]
+        crop_info["reason"] = "Raw_photos is already a full PPT page after preprocessing"
 
     kept = apply_crop_norm(kept, content_bbox_mineru)
     plog.event("content_crop", "end", content_bbox=content_bbox_mineru,
@@ -359,6 +377,18 @@ def main(argv: list[str] | None = None) -> int:
         },
         "elements": elements,
         "background": {"type": "solid", "color": "#FFFFFF"},
+        "metadata": {
+            "coordinate_mode": coordinate_mode,
+            "crop_to_content": crop_enabled,
+            "source_image_size": source_img_size,
+            "slide_size": [sw, sh],
+            "bbox_mapping": {
+                "mode": coordinate_mode,
+                "source_bbox_mineru": [float(content_bbox_mineru[0]), float(content_bbox_mineru[1]),
+                                       float(content_bbox_mineru[2]), float(content_bbox_mineru[3])],
+                "slide_size_in": [sw, sh],
+            },
+        },
     }
 
     errors = validate_slide_ir(slide_ir)

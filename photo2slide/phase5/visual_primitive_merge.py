@@ -56,6 +56,18 @@ def merge_visual_primitives_into_slide_ir(
     elements: list[dict[str, Any]] = list(enriched.get("elements", []))
     primitives = visual_primitives.get("primitives", [])
 
+    # v8.3: snapshot existing image elements for protection audit
+    existing_images_before: dict[str, dict[str, Any]] = {}
+    for el in elements:
+        if el.get("kind") == "image":
+            eid = el.get("id", "?")
+            existing_images_before[eid] = {
+                "id": eid,
+                "bbox": dict(el.get("bbox", {})),
+                "asset_path": el.get("asset_path"),
+                "asset_abs_path": el.get("asset_abs_path"),
+            }
+
     input_count = len(elements)
     vp_count = len(primitives)
     shape_count = 0
@@ -159,8 +171,28 @@ def merge_visual_primitives_into_slide_ir(
     enriched["elements"] = elements
     enriched.setdefault("metadata", {})["phase5a_visual_primitives_applied"] = True
 
+    # v8.3: verify no existing image element was modified
+    image_bbox_modified = 0
+    image_asset_modified = 0
+    for el in elements:
+        if el.get("kind") == "image":
+            eid = el.get("id", "?")
+            before = existing_images_before.get(eid)
+            if before:
+                bbox_now = el.get("bbox", {})
+                bbox_before = before["bbox"]
+                if (abs(float(bbox_now.get("x", 0)) - float(bbox_before.get("x", 0))) > 1e-6 or
+                    abs(float(bbox_now.get("y", 0)) - float(bbox_before.get("y", 0))) > 1e-6 or
+                    abs(float(bbox_now.get("w", 0)) - float(bbox_before.get("w", 0))) > 1e-6 or
+                    abs(float(bbox_now.get("h", 0)) - float(bbox_before.get("h", 0))) > 1e-6):
+                    image_bbox_modified += 1
+                if (el.get("asset_path") != before["asset_path"] or
+                    el.get("asset_abs_path") != before["asset_abs_path"]):
+                    image_asset_modified += 1
+
     report: dict[str, Any] = {
-        "ok": (invalid_count == 0 and dropped_count == 0),
+        "ok": (invalid_count == 0 and dropped_count == 0
+               and image_bbox_modified == 0 and image_asset_modified == 0),
         "schema_version": output_schema_version,
         "input_element_count": input_count,
         "visual_primitive_count": vp_count,
@@ -171,6 +203,8 @@ def merge_visual_primitives_into_slide_ir(
         "invalid_primitive_count": invalid_count,
         "unsupported_primitive_count": unsupported_count,
         "bbox_out_of_bounds_count": oob_count,
+        "existing_image_bbox_modified_count": image_bbox_modified,
+        "existing_image_asset_modified_count": image_asset_modified,
         "shape_type_histogram": shape_type_hist,
         "warnings": warnings,
     }

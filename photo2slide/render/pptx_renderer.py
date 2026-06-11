@@ -88,6 +88,7 @@ class PptxRenderConfig:
     default_font_face: str = "Arial"
     default_font_size: float | None = None
     render_background: bool = True
+    image_fit_mode: str = "contain"  # v8.3: contain | stretch
 
     def __post_init__(self) -> None:
         self.slide_ir_path = Path(self.slide_ir_path).resolve()
@@ -526,17 +527,68 @@ class PptxRenderer:
     # Image element
     # ------------------------------------------------------------------
 
+    # ------------------------------------------------------------------
+    # Image element (v8.3: contain fit + aspect audit)
+    # ------------------------------------------------------------------
+
     def _render_image_element(self, slide, element: dict[str, Any],
                               slide_ir: dict[str, Any], manifest: dict[str, Any]|None) -> dict[str, Any]:
         bbox = element.get("bbox", {})
+        slot_left = float(bbox.get("x", 0))
+        slot_top = float(bbox.get("y", 0))
+        slot_w = float(bbox.get("w", 0))
+        slot_h = float(bbox.get("h", 0))
         left, top, width, height = bbox_to_emu(bbox)
         asset_path = self._resolve_asset_path(element, slide_ir, manifest)
 
+        fit_mode = self.config.image_fit_mode
+
         if asset_path and asset_path.exists():
-            slide.shapes.add_picture(str(asset_path), left, top, width, height)
-            return {"element_id": element["id"], "source_region_id": element.get("source_region_id"),
-                    "kind": "image", "status": "rendered", "bbox": bbox,
-                    "ppt_shape_type": "picture", "asset_path": str(asset_path)}
+            # Read asset dimensions for aspect audit
+            asset_w_px, asset_h_px = 1, 1
+            try:
+                from PIL import Image as _PILImg
+                with _PILImg.open(asset_path) as _asset_img:
+                    asset_w_px, asset_h_px = _asset_img.size
+            except Exception:
+                pass
+
+            # Compute actual render bbox based on fit mode
+            render_left, render_top, render_w, render_h = left, top, width, height
+            if fit_mode == "contain" and asset_w_px > 0 and asset_h_px > 0:
+                render_left, render_top, render_w, render_h = _fit_image_contain(
+                    slot_x=left, slot_y=top, slot_w=width, slot_h=height,
+                    image_w_px=asset_w_px, image_h_px=asset_h_px,
+                )
+
+            slide.shapes.add_picture(str(asset_path), render_left, render_top, render_w, render_h)
+
+            # Aspect audit
+            slot_ar = slot_w / slot_h if slot_h > 0 else 1.0
+            asset_ar = asset_w_px / asset_h_px if asset_h_px > 0 else 1.0
+            render_w_in = render_w / 914400.0
+            render_h_in = render_h / 914400.0
+            rendered_ar = render_w_in / render_h_in if render_h_in > 0 else 1.0
+            aspect_error_pct = abs(rendered_ar - asset_ar) / asset_ar * 100.0 if asset_ar > 0 else 0.0
+            aspect_preserved = aspect_error_pct < 0.5
+
+            return {
+                "element_id": element["id"], "source_region_id": element.get("source_region_id"),
+                "kind": "image", "status": "rendered", "bbox": bbox,
+                "ppt_shape_type": "picture", "asset_path": str(asset_path),
+                "image_fit_mode": fit_mode,
+                "slot_bbox": {"x": round(slot_left, 6), "y": round(slot_top, 6),
+                              "w": round(slot_w, 6), "h": round(slot_h, 6)},
+                "rendered_bbox": {"x": round(render_left / 914400.0, 6),
+                                  "y": round(render_top / 914400.0, 6),
+                                  "w": round(render_w_in, 6), "h": round(render_h_in, 6)},
+                "asset_size": [asset_w_px, asset_h_px],
+                "asset_aspect_ratio": round(asset_ar, 4),
+                "slot_aspect_ratio": round(slot_ar, 4),
+                "rendered_aspect_ratio": round(rendered_ar, 4),
+                "aspect_error_pct": round(aspect_error_pct, 2),
+                "aspect_preserved": aspect_preserved,
+            }
 
         self._add_warning("missing_asset", f"{element['id']}: asset not found")
         shape = slide.shapes.add_shape(1, left, top, width, height)
@@ -546,7 +598,10 @@ class PptxRenderer:
             run.font.size = Pt(10)
         return {"element_id": element["id"], "source_region_id": element.get("source_region_id"),
                 "kind": "image", "status": "missing_asset_placeholder", "bbox": bbox,
-                "ppt_shape_type": "placeholder_rectangle"}
+                "ppt_shape_type": "placeholder_rectangle",
+                "image_fit_mode": fit_mode,
+                "slot_bbox": {"x": round(slot_left, 6), "y": round(slot_top, 6),
+                              "w": round(slot_w, 6), "h": round(slot_h, 6)}}
 
     # ------------------------------------------------------------------
     # Asset path resolution
@@ -590,6 +645,9 @@ class PptxRenderer:
         else:
             fmin = fmax = favg = 0
 
+        # v8.3: image aspect audit
+        image_aspect_audit = _build_image_aspect_audit(self._element_results)
+
         return {
             "ok": ok, "slide_ir_path": str(cfg.slide_ir_path),
             "output_pptx": str(cfg.output_path),
@@ -611,6 +669,7 @@ class PptxRenderer:
             "max_font_size_pt": round(fmax,1) if font_sizes else None,
             "font_size_stats": {"min": round(fmin,1), "max": round(fmax,1), "avg": round(favg,1)} if font_sizes else None,
             "warnings": list(self._warnings), "elements": self._element_results,
+            "image_aspect_audit": image_aspect_audit,
             "outputs": {"pptx": str(cfg.output_path),
                          "pptx_elements": str(cfg.debug_dir/"06_pptx_elements.json"),
                          "render_report": str(cfg.debug_dir/"06_render_report.json")},
@@ -627,3 +686,46 @@ class PptxRenderer:
     def _write_json(self, path: Path, data: Any) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+
+
+def _fit_image_contain(slot_x: int, slot_y: int, slot_w: int, slot_h: int,
+                       image_w_px: int, image_h_px: int) -> tuple[int, int, int, int]:
+    """Compute EMU coordinates that fit an image into a slot, preserving aspect ratio.
+
+    v8.3: image content is centered in the slot, scaled to fit without stretching.
+    """
+    slot_ar = slot_w / slot_h if slot_h > 0 else 1.0
+    image_ar = image_w_px / image_h_px if image_h_px > 0 else 1.0
+
+    if image_ar > slot_ar:
+        # Image wider than slot → fill slot width, letterbox vertically
+        render_w = slot_w
+        render_h = int(slot_w / image_ar)
+    else:
+        # Image taller than slot → fill slot height, letterbox horizontally
+        render_h = slot_h
+        render_w = int(slot_h * image_ar)
+
+    render_x = slot_x + (slot_w - render_w) // 2
+    render_y = slot_y + (slot_h - render_h) // 2
+
+    return render_x, render_y, max(1, render_w), max(1, render_h)
+
+
+def _build_image_aspect_audit(elements: list[dict[str, Any]]) -> dict[str, Any]:
+    """v8.3: Build image aspect audit from element results."""
+    images = [e for e in elements if e.get("kind") == "image" and e.get("status") == "rendered"]
+    if not images:
+        return {"image_count": 0, "image_fit_mode": None}
+
+    errors = [img.get("aspect_error_pct", 0) for img in images]
+    distorted = sum(1 for img in images if img.get("aspect_error_pct", 0) > 3.0)
+    fit_mode = images[0].get("image_fit_mode", "?")
+
+    return {
+        "image_count": len(images),
+        "image_fit_mode": fit_mode,
+        "max_aspect_error_pct": round(max(errors), 2) if errors else None,
+        "mean_aspect_error_pct": round(sum(errors) / len(errors), 2) if errors else None,
+        "distorted_image_count": distorted,
+    }

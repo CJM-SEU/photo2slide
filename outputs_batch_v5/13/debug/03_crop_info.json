@@ -1,0 +1,28 @@
+{
+  "crop_to_content": false,
+  "page_size": [
+    460.0,
+    259.0
+  ],
+  "content_bbox_mineru": [
+    0.0,
+    0.0,
+    460.0,
+    259.0
+  ],
+  "padding_ratio": 0.0,
+  "content_width": 460.0,
+  "content_height": 259.0,
+  "content_aspect_ratio": 1.776061776061776,
+  "target_slide": {
+    "width": 13.333333,
+    "height": 7.5,
+    "aspect_ratio": "16:9"
+  },
+  "coordinate_mode": "full_slide",
+  "source_image_size": [
+    1280,
+    720
+  ],
+  "reason": "Raw_photos is already a full PPT page after preprocessing"
+}

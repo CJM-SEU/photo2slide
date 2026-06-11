@@ -1,5 +1,0 @@
-{"step": "batch", "event": "start", "level": "info", "discovered": 3, "valid": 3, "processing": 3, "skipped": 0, "ts": "2026-06-11T07:17:37.768", "phase": "batch"}
-{"step": "file", "event": "end", "level": "info", "run_id": "12", "ok": true, "structure_score": 1.0, "duration_ms": 15214.29, "ts": "2026-06-11T07:17:52.983", "phase": "batch"}
-{"step": "file", "event": "end", "level": "info", "run_id": "13", "ok": true, "structure_score": 1.0, "duration_ms": 11483.11, "ts": "2026-06-11T07:18:04.467", "phase": "batch"}
-{"step": "file", "event": "end", "level": "info", "run_id": "3", "ok": true, "structure_score": 1.0, "duration_ms": 11596.76, "ts": "2026-06-11T07:18:16.065", "phase": "batch"}
-{"step": "batch", "event": "end", "level": "info", "success": 3, "fail": 0, "ts": "2026-06-11T07:18:16.066", "phase": "batch"}

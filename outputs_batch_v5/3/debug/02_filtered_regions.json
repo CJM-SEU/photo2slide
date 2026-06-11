@@ -1,0 +1,1008 @@
+[
+  {
+    "id": "r_0001",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      10.0,
+      30.0,
+      125.0,
+      41.0
+    ],
+    "text": "Background & Motivation",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 5,
+      "mineru_path": "pdf_info/0/preproc_blocks/0",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0002",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      15.0,
+      55.0,
+      149.0,
+      65.0
+    ],
+    "text": "AI Hardware Verification Context",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 6,
+      "mineru_path": "pdf_info/0/preproc_blocks/1",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0003",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      15.0,
+      71.0,
+      27.0,
+      84.0
+    ],
+    "text": "①",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 7,
+      "mineru_path": "pdf_info/0/preproc_blocks/2",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0004",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      31.0,
+      67.0,
+      182.0,
+      90.0
+    ],
+    "text": "Deep learning accelerators use mixed-precision MAC: FP16, BF16, FP8, INT8",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 8,
+      "mineru_path": "pdf_info/0/preproc_blocks/3",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0005",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      14.0,
+      116.0,
+      27.0,
+      129.0
+    ],
+    "text": "②",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 9,
+      "mineru_path": "pdf_info/0/preproc_blocks/4",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0006",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      31.0,
+      112.0,
+      198.0,
+      134.0
+    ],
+    "text": "PPA optimization → Wallace trees, custom FPx format",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 10,
+      "mineru_path": "pdf_info/0/preproc_blocks/5",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0007",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      13.0,
+      162.0,
+      24.0,
+      174.0
+    ],
+    "text": "③",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 11,
+      "mineru_path": "pdf_info/0/preproc_blocks/6",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0008",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      29.0,
+      157.0,
+      176.0,
+      181.0
+    ],
+    "text": "JasperGold C2RTL: exhaustive formal equivalence: RTL  \\leftrightarrow  C model",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 12,
+      "mineru_path": "pdf_info/0/preproc_blocks/7",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 3
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0009",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      12.0,
+      207.0,
+      24.0,
+      220.0
+    ],
+    "text": "4",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 13,
+      "mineru_path": "pdf_info/0/preproc_blocks/8",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0010",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      28.0,
+      203.0,
+      211.0,
+      226.0
+    ],
+    "text": "Structural heterogeneity → state explosion → inconclusive",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 14,
+      "mineru_path": "pdf_info/0/preproc_blocks/9",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0011",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      238.0,
+      54.0,
+      399.0,
+      64.0
+    ],
+    "text": "Project Scope — Two MPE Generations",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 15,
+      "mineru_path": "pdf_info/0/preproc_blocks/10",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0012",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      238.0,
+      66.0,
+      433.0,
+      90.0
+    ],
+    "text": "Project 1: FP16/FP8/BF16×INT8, INT16×INT16, INT8×INT8 (4/8-lane)",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 16,
+      "mineru_path": "pdf_info/0/preproc_blocks/11",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0013",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      238.0,
+      94.0,
+      424.0,
+      108.0
+    ],
+    "text": "Project 2: All features at doubled lane count",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 17,
+      "mineru_path": "pdf_info/0/preproc_blocks/12",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0014",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      238.0,
+      116.0,
+      419.0,
+      139.0
+    ],
+    "text": "Total: 17 features; all challenging ones inconclusive before optimization",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 18,
+      "mineru_path": "pdf_info/0/preproc_blocks/13",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0016",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image_body",
+    "region_type": "image",
+    "bbox_px": [
+      241.0,
+      154.0,
+      253.0,
+      167.0
+    ],
+    "text": null,
+    "children": [],
+    "asset": {
+      "kind": "image",
+      "base_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/3/mineru/3",
+      "original_image_path": "e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg",
+      "path": "extracted/images/e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/3/mineru/3/extracted/images/e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg",
+      "exists": true
+    },
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 19,
+      "mineru_path": "pdf_info/0/preproc_blocks/14/blocks/0",
+      "raw_block_type": "image_body",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "image_path": "e00eded9f7c0cf6b9e437c7b669ef56b950d16fa3448f571553fdce3ca7cbf41.jpg",
+      "parent_id": "r_0015"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0017",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      257.0,
+      155.0,
+      409.0,
+      167.0
+    ],
+    "text": "Core Challenge: The Verification Gap",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 20,
+      "mineru_path": "pdf_info/0/preproc_blocks/15",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0018",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      240.0,
+      181.0,
+      369.0,
+      191.0
+    ],
+    "text": "RTL: Wallace trees · custom FPx",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 21,
+      "mineru_path": "pdf_info/0/preproc_blocks/16",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0019",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      240.0,
+      193.0,
+      391.0,
+      205.0
+    ],
+    "text": "C model: clean IEEE 754 step-by-step",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 22,
+      "mineru_path": "pdf_info/0/preproc_blocks/17",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0021",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      241.0,
+      219.0,
+      396.0,
+      231.0
+    ],
+    "text": "→ No automatic equivalence mapping",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 24,
+      "mineru_path": "pdf_info/0/preproc_blocks/18/blocks/0",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text_child",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "parent_id": "r_0020",
+      "list_parent_replaced": true,
+      "parent_region_id": "r_0020"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "list_child_fallback"
+    }
+  },
+  {
+    "id": "r_0022",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      241.0,
+      232.0,
+      339.0,
+      243.0
+    ],
+    "text": "→ State space explosion",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 25,
+      "mineru_path": "pdf_info/0/preproc_blocks/18/blocks/1",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text_child",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "parent_id": "r_0020",
+      "list_parent_replaced": true,
+      "parent_region_id": "r_0020"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "list_child_fallback"
+    }
+  },
+  {
+    "id": "r_0023",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      241.0,
+      245.0,
+      320.0,
+      256.0
+    ],
+    "text": "→Timeout (>120h)",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 26,
+      "mineru_path": "pdf_info/0/preproc_blocks/18/blocks/2",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text_child",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "parent_id": "r_0020",
+      "list_parent_replaced": true,
+      "parent_region_id": "r_0020"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "list_child_fallback"
+    }
+  },
+  {
+    "id": "r_0015",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image",
+    "region_type": "image",
+    "bbox_px": [
+      241.0,
+      154.0,
+      253.0,
+      167.0
+    ],
+    "text": null,
+    "children": [
+      "r_0016"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 19,
+      "mineru_path": "pdf_info/0/preproc_blocks/14",
+      "raw_block_type": "image",
+      "policy_hint": "image_asset",
+      "render_role": "container",
+      "render_candidate": false,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "render_candidate_false"
+    }
+  },
+  {
+    "id": "r_0020",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "list",
+    "region_type": "list",
+    "bbox_px": [
+      241.0,
+      219.0,
+      396.0,
+      256.0
+    ],
+    "text": "→ No automatic equivalence mapping\n→ State space explosion\n→Timeout (>120h)",
+    "children": [
+      "r_0021",
+      "r_0022",
+      "r_0023"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 23,
+      "mineru_path": "pdf_info/0/preproc_blocks/18",
+      "raw_block_type": "list",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "sub_type": "text",
+      "angle": 0,
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "list_parent_replaced_by_children"
+    }
+  }
+]

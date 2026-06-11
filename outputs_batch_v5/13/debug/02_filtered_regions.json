@@ -1,0 +1,899 @@
+[
+  {
+    "id": "r_0001",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      16.0,
+      26.0,
+      230.0,
+      42.0
+    ],
+    "text": "Dynamic Task Scheduling – Two Modes",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 0,
+      "mineru_path": "pdf_info/0/preproc_blocks/0",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0002",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      29.0,
+      94.0,
+      46.0,
+      100.0
+    ],
+    "text": "Mode",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 1,
+      "mineru_path": "pdf_info/0/preproc_blocks/1",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0003",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      55.0,
+      91.0,
+      161.0,
+      104.0
+    ],
+    "text": "Cooperative Mode",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 2,
+      "mineru_path": "pdf_info/0/preproc_blocks/2",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0005",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image_body",
+    "region_type": "image",
+    "bbox_px": [
+      166.0,
+      91.0,
+      178.0,
+      104.0
+    ],
+    "text": null,
+    "children": [],
+    "asset": {
+      "kind": "image",
+      "base_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13",
+      "original_image_path": "a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+      "path": "extracted/images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+      "exists": true
+    },
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 3,
+      "mineru_path": "pdf_info/0/preproc_blocks/3/blocks/0",
+      "raw_block_type": "image_body",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "image_path": "a394d8937bc426b234cf0b0f02c20fc84bb6de0ae4e0f7c62f38522ecc1eebbc.jpg",
+      "parent_id": "r_0004"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0006",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      28.0,
+      108.0,
+      320.0,
+      128.0
+    ],
+    "text": "GPU handles simulation-friendly pairs level by level; simulation-resistant pairs are pipelined to CPU SAT solvers in parallel.",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 4,
+      "mineru_path": "pdf_info/0/preproc_blocks/4",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0008",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "table_body",
+    "region_type": "table",
+    "bbox_px": [
+      29.0,
+      134.0,
+      307.0,
+      157.0
+    ],
+    "text": null,
+    "children": [],
+    "asset": {
+      "kind": "image",
+      "base_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13",
+      "original_image_path": "ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+      "path": "extracted/images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+      "exists": true
+    },
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 5,
+      "mineru_path": "pdf_info/0/preproc_blocks/5/blocks/0",
+      "raw_block_type": "table_body",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "image_path": "ccd8d7bed462c545dcb38c4f735edbd4bffea0e846f94bd31b1b2ecb1d157b32.jpg",
+      "has_asset_image": true,
+      "asset_source": "mineru_table_body_image",
+      "parent_id": "r_0007"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0009",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "title",
+    "region_type": "title",
+    "bbox_px": [
+      27.0,
+      182.0,
+      175.0,
+      197.0
+    ],
+    "text": "Mode II Competitive Mode",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 6,
+      "mineru_path": "pdf_info/0/preproc_blocks/6",
+      "raw_block_type": "title",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "level": 2,
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0010",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      29.0,
+      200.0,
+      308.0,
+      219.0
+    ],
+    "text": "Both engines race on the same candidate pairs; result accepted from whichever finishes first — maximizes utilization when simulation stalls.",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 7,
+      "mineru_path": "pdf_info/0/preproc_blocks/7",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0012",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image_body",
+    "region_type": "image",
+    "bbox_px": [
+      29.0,
+      224.0,
+      307.0,
+      246.0
+    ],
+    "text": null,
+    "children": [],
+    "asset": {
+      "kind": "image",
+      "base_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13",
+      "original_image_path": "ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+      "path": "extracted/images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+      "exists": true
+    },
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 8,
+      "mineru_path": "pdf_info/0/preproc_blocks/8/blocks/0",
+      "raw_block_type": "image_body",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "image_path": "ac50a68008d00f371348ae64b57f34b168d83fe3878af570bac05254deabc2e9.jpg",
+      "parent_id": "r_0011"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0014",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image_body",
+    "region_type": "image",
+    "bbox_px": [
+      34.0,
+      250.0,
+      41.0,
+      258.0
+    ],
+    "text": null,
+    "children": [],
+    "asset": {
+      "kind": "image",
+      "base_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13",
+      "original_image_path": "ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+      "path": "extracted/images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+      "exists": true
+    },
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 9,
+      "mineru_path": "pdf_info/0/preproc_blocks/9/blocks/0",
+      "raw_block_type": "image_body",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "image_path": "ae4dd5bb68d26b8de296f842878ed6db6c8d97f1bd55b8ecc3123f00f29476c4.jpg",
+      "parent_id": "r_0013"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0015",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      44.0,
+      250.0,
+      104.0,
+      258.0
+    ],
+    "text": "First-to-finish wins",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 10,
+      "mineru_path": "pdf_info/0/preproc_blocks/10",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0017",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image_caption",
+    "region_type": "caption",
+    "bbox_px": [
+      352.0,
+      94.0,
+      442.0,
+      106.0
+    ],
+    "text": "Mode Switching Logic",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 11,
+      "mineru_path": "pdf_info/0/preproc_blocks/11/blocks/0",
+      "raw_block_type": "image_caption",
+      "policy_hint": "editable_text",
+      "render_role": "caption",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "parent_id": "r_0016"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0018",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image_body",
+    "region_type": "image",
+    "bbox_px": [
+      352.0,
+      111.0,
+      442.0,
+      227.0
+    ],
+    "text": null,
+    "children": [],
+    "asset": {
+      "kind": "image",
+      "base_dir": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13",
+      "original_image_path": "faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg",
+      "path": "extracted/images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg",
+      "abs_path": "/Users/mac/Desktop/P2S/outputs_batch_v5/13/mineru/13/extracted/images/faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg",
+      "exists": true
+    },
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 12,
+      "mineru_path": "pdf_info/0/preproc_blocks/11/blocks/1",
+      "raw_block_type": "image_body",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": true,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1,
+      "image_path": "faaa9b85cceaa1a390762c5341a829f455d13c85ec88b3963b83f2166d654099.jpg",
+      "mermaid": "```mermaid\ngraph TD\n  A[\"Cooperative (Mode I)\"] -->|0 new EQ in this pass| B[\"Competitive (Mode II)\"]\n  B -->|New EQ found!| A\n```",
+      "raw_content": "```mermaid\ngraph TD\n  A[\"Cooperative (Mode I)\"] -->|0 new EQ in this pass| B[\"Competitive (Mode II)\"]\n  B -->|New EQ found!| A\n```",
+      "parent_id": "r_0016"
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0019",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      351.0,
+      234.0,
+      420.0,
+      242.0
+    ],
+    "text": "System starts in Mode I.",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 13,
+      "mineru_path": "pdf_info/0/preproc_blocks/12",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0020",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "text",
+    "region_type": "text",
+    "bbox_px": [
+      351.0,
+      243.0,
+      436.0,
+      258.0
+    ],
+    "text": "Switches adaptively based on whether the last pass discount",
+    "children": [],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 14,
+      "mineru_path": "pdf_info/0/preproc_blocks/13",
+      "raw_block_type": "text",
+      "policy_hint": "editable_text",
+      "render_role": "text",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "angle": 0,
+      "merge_prev": false,
+      "raw_text_sources": [
+        "lines.spans.content"
+      ],
+      "line_count": 1,
+      "span_count": 1
+    },
+    "phase2": {
+      "filter_action": "keep",
+      "filter_reason": "render_candidate_true"
+    }
+  },
+  {
+    "id": "r_0004",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image",
+    "region_type": "image",
+    "bbox_px": [
+      166.0,
+      91.0,
+      178.0,
+      104.0
+    ],
+    "text": null,
+    "children": [
+      "r_0005"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 3,
+      "mineru_path": "pdf_info/0/preproc_blocks/3",
+      "raw_block_type": "image",
+      "policy_hint": "image_asset",
+      "render_role": "container",
+      "render_candidate": false,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "render_candidate_false"
+    }
+  },
+  {
+    "id": "r_0007",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "table",
+    "region_type": "table",
+    "bbox_px": [
+      29.0,
+      134.0,
+      307.0,
+      157.0
+    ],
+    "text": null,
+    "children": [
+      "r_0008"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 5,
+      "mineru_path": "pdf_info/0/preproc_blocks/5",
+      "raw_block_type": "table",
+      "policy_hint": "image_asset",
+      "render_role": "content",
+      "render_candidate": true,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "empty_no_asset"
+    }
+  },
+  {
+    "id": "r_0011",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image",
+    "region_type": "image",
+    "bbox_px": [
+      29.0,
+      224.0,
+      307.0,
+      246.0
+    ],
+    "text": null,
+    "children": [
+      "r_0012"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 8,
+      "mineru_path": "pdf_info/0/preproc_blocks/8",
+      "raw_block_type": "image",
+      "policy_hint": "image_asset",
+      "render_role": "container",
+      "render_candidate": false,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "sub_type": "text_image",
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "render_candidate_false"
+    }
+  },
+  {
+    "id": "r_0013",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image",
+    "region_type": "image",
+    "bbox_px": [
+      34.0,
+      250.0,
+      41.0,
+      258.0
+    ],
+    "text": null,
+    "children": [
+      "r_0014"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 9,
+      "mineru_path": "pdf_info/0/preproc_blocks/9",
+      "raw_block_type": "image",
+      "policy_hint": "image_asset",
+      "render_role": "container",
+      "render_candidate": false,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "render_candidate_false"
+    }
+  },
+  {
+    "id": "r_0016",
+    "page_idx": 0,
+    "source": "mineru",
+    "source_type": "image",
+    "region_type": "image",
+    "bbox_px": [
+      352.0,
+      111.0,
+      442.0,
+      227.0
+    ],
+    "text": null,
+    "children": [
+      "r_0017",
+      "r_0018"
+    ],
+    "asset": null,
+    "confidence": null,
+    "metadata": {
+      "mineru_index": 12,
+      "mineru_path": "pdf_info/0/preproc_blocks/11",
+      "raw_block_type": "image",
+      "policy_hint": "image_asset",
+      "render_role": "container",
+      "render_candidate": false,
+      "is_child": false,
+      "bbox_coord_space": "mineru_page",
+      "bbox_semantics": "bbox_px stores MinerU layout page coordinates, not original source image pixels",
+      "page_size": [
+        460.0,
+        259.0
+      ],
+      "sub_type": "flowchart",
+      "raw_text_sources": [],
+      "line_count": 0,
+      "span_count": 0
+    },
+    "phase2": {
+      "filter_action": "drop",
+      "filter_reason": "render_candidate_false"
+    }
+  }
+]

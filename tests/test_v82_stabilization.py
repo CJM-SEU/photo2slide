@@ -61,7 +61,7 @@ def test_phase5a_batch_passes_manifest_to_render_pptx(tmp_path: Path):
 
         # Check --manifest was in the command
         call_args = mock_run.call_args[0][0]
-        cmd_str = " ".join(call_args)
+        cmd_str = " ".join(str(a) for a in call_args)
         assert "--manifest" in cmd_str
         assert "manifest.json" in cmd_str
 

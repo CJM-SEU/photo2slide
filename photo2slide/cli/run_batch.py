@@ -67,6 +67,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--output-root", default="outputs_batch", type=str)
     p.add_argument("--skip-mineru-existing", default="true", type=str)
     p.add_argument("--render-back", default="false", type=str)
+    p.add_argument("--coordinate-mode", default="full_slide", type=str,
+                   choices=["full_slide", "content_crop"])
+    p.add_argument("--image-fit-mode", default="contain", type=str,
+                   choices=["contain", "stretch"])
     p.add_argument("--max-files", default=None, type=int)
     p.add_argument("--continue-on-error", default="true", type=str)
     p.add_argument("--clean-output", default="false", type=str)
@@ -177,6 +181,8 @@ def main(argv: list[str] | None = None) -> int:
                 "--skip-mineru-existing", args.skip_mineru_existing,
                 "--render-back", args.render_back,
                 "--stop-at", "eval",
+                "--coordinate-mode", args.coordinate_mode,
+                "--image-fit-mode", args.image_fit_mode,
             ]
             if args.verbose: pipe_argv.append("--verbose")
             run_one(pipe_argv)
